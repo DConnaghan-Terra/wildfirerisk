@@ -1,0 +1,13 @@
+[2026-11-04 14:34:25] WORKFLOW STARTED
+[2026-11-04 14:34:25] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-04 14:34:25] ------------------------------------------------------------
+[2026-11-04 14:34:25] Starting process: 010101_process.py
+'\"C:\Program Files\QGIS 3.40.14\bin\python-qgis-ltr.bat\"' is not recognized as an internal or external command,
+operable program or batch file.
+
+[2026-11-04 14:34:25] FAILED: 010101_process.py (exit code 1)
+[2026-11-04 14:34:25] Workflow stopped because a process failed.
+[2026-11-04 14:34:25] ------------------------------------------------------------
+[2026-11-04 14:34:25] Successful processes: 0
+[2026-11-04 14:34:25] Failed processes: 1
+[2026-11-04 14:34:25] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,27 @@
+[2026-11-19 10:04:38] WORKFLOW STARTED
+[2026-11-19 10:04:38] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-19 10:04:38] ------------------------------------------------------------
+[2026-11-19 10:04:38] Starting process: stage5_process.py
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Processing: kent_firerisk_stage4_ras_2001-20.tif
+Created: kent_firerisk_stage5_ras_2001-20_reclassified.tif | Time: 2.0 seconds
+
+Processing: kent_firerisk_stage4_ras_2021-40.tif
+Created: kent_firerisk_stage5_ras_2021-40_reclassified.tif | Time: 2.0 seconds
+
+Processing: kent_firerisk_stage4_ras_2041-60.tif
+Created: kent_firerisk_stage5_ras_2041-60_reclassified.tif | Time: 2.1 seconds
+
+Processing: kent_firerisk_stage4_ras_2061-80.tif
+Created: kent_firerisk_stage5_ras_2061-80_reclassified.tif | Time: 2.1 seconds
+
+Stage 5 completed successfully. Time: 8.2 seconds
+
+[2026-11-19 10:04:48] SUCCESS: stage5_process.py
+[2026-11-19 10:04:48] ------------------------------------------------------------
+[2026-11-19 10:04:48] Successful processes: 1
+[2026-11-19 10:04:48] Failed processes: 0
+[2026-11-19 10:04:48] WORKFLOW COMPLETED SUCCESSFULLY

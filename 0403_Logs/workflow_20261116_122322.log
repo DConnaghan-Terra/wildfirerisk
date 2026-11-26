@@ -1,0 +1,35 @@
+[2026-11-16 12:23:22] WORKFLOW STARTED
+[2026-11-16 12:23:22] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-16 12:23:22] ------------------------------------------------------------
+[2026-11-16 12:23:22] Starting process: stage3_process.py
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+
+Processing: kent_firerisk_stage3p90-50m_ras_combined.tif
+Window size: 11
+Quantile: 0.9
+Created temporary raster | Time: 138.9 seconds
+
+Processing: kent_firerisk_stage3p75-100m_ras_combined.tif
+Window size: 21
+Quantile: 0.75
+Created temporary raster | Time: 457.4 seconds
+
+Processing: kent_firerisk_stage3p50-250m_ras_combined.tif
+Window size: 51
+Quantile: 0.5
+Created temporary raster | Time: 2728.2 seconds
+
+Calculating cell-by-cell maximum...
+Created final raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage3_ras_maximum.tif
+
+Stage 3 completed successfully. Time: 3329.5 seconds
+
+Application path not initialized
+
+[2026-11-16 13:18:55] SUCCESS: stage3_process.py
+[2026-11-16 13:18:55] ------------------------------------------------------------
+[2026-11-16 13:18:55] Successful processes: 1
+[2026-11-16 13:18:55] Failed processes: 0
+[2026-11-16 13:18:55] WORKFLOW COMPLETED SUCCESSFULLY

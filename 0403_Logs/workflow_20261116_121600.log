@@ -1,0 +1,16 @@
+[2026-11-16 12:16:00] WORKFLOW STARTED
+[2026-11-16 12:16:00] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-16 12:16:00] ------------------------------------------------------------
+[2026-11-16 12:16:00] Starting process: stage1_process.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage1_process.py", line 20, in <module>
+    print(RESU_DIR)
+          ^^^^^^^^
+NameError: name 'RESU_DIR' is not defined
+
+[2026-11-16 12:16:01] FAILED: stage1_process.py (exit code 1)
+[2026-11-16 12:16:01] Workflow stopped because a process failed.
+[2026-11-16 12:16:01] ------------------------------------------------------------
+[2026-11-16 12:16:01] Successful processes: 0
+[2026-11-16 12:16:01] Failed processes: 1
+[2026-11-16 12:16:01] WORKFLOW COMPLETED WITH ERRORS

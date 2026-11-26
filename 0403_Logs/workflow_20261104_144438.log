@@ -1,0 +1,60 @@
+[2026-11-04 14:44:38] WORKFLOW STARTED
+[2026-11-04 14:44:38] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-04 14:44:38] ------------------------------------------------------------
+[2026-11-04 14:44:38] Starting process: 010101_process.py
+
+FIRE WEATHER RASTERS
+Source folder: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+Files found: 4
+
+OUTPUT SETTINGS
+CRS: EPSG:27700
+Cell size: 10 m
+Extent: 540000, 116000, 643000, 179000
+Dimensions: 10300 x 6300
+Resampling: Bilinear
+Output type: Float32
+
+--------------------------------------------------
+INPUT:  2001-2020_FW_p95_Median.tif
+OUTPUT: kent_2001-2020_FW_p95_Median.tif
+Dimensions: 10300 x 6300
+Data type: Float32
+NoData: -9999.0
+PROCESS COMPLETED
+
+--------------------------------------------------
+INPUT:  2021-2040_FW_p95_Median.tif
+OUTPUT: kent_2021-2040_FW_p95_Median.tif
+Dimensions: 10300 x 6300
+Data type: Float32
+NoData: -9999.0
+PROCESS COMPLETED
+
+--------------------------------------------------
+INPUT:  2041-2060_FW_p95_Median.tif
+OUTPUT: kent_2041-2060_FW_p95_Median.tif
+Dimensions: 10300 x 6300
+Data type: Float32
+NoData: -9999.0
+PROCESS COMPLETED
+
+--------------------------------------------------
+INPUT:  2061-2080_FW_p95_Median.tif
+OUTPUT: kent_2061-2080_FW_p95_Median.tif
+Dimensions: 10300 x 6300
+Data type: Float32
+NoData: -9999.0
+PROCESS COMPLETED
+
+==================================================
+FIRE WEATHER PROCESS SUMMARY
+Successful: 4
+Failed:     0
+==================================================
+
+[2026-11-04 14:46:03] SUCCESS: 010101_process.py
+[2026-11-04 14:46:03] ------------------------------------------------------------
+[2026-11-04 14:46:03] Successful processes: 1
+[2026-11-04 14:46:03] Failed processes: 0
+[2026-11-04 14:46:03] WORKFLOW COMPLETED SUCCESSFULLY

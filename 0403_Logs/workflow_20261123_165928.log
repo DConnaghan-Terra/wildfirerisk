@@ -1,0 +1,79 @@
+[2026-11-23 16:59:28] WORKFLOW STARTED
+[2026-11-23 16:59:28] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 16:59:28] Starting process: stage2_process.py
+Application path not initialized
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage1_ras_combined.tif
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_treecover_density_ras_copernicus.tif
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_land_cover_ras_ceh.tif
+QGIS prefix:   C:\Program Files\QGIS 3.40.14\apps\qgis-ltr
+Prefix exists: True
+
+STAGE 2: VALIDATING OUTPUT
+--------------------------------------------------
+Dimensions:   (10300, 6300)
+CRS:          EPSG:27700
+Pixel size:   10.0 m
+Data type:    Float32
+NoData value: -3.4028234663852886e+38
+All structural checks passed
+
+Created: kent_firerisk_stage2_ras_combined.tif | Time: 10.1 seconds
+Stage 2: completed successfully
+
+[2026-11-23 16:59:41] SUCCESS: stage2_process.py
+[2026-11-23 16:59:41] Starting process: stage3_process.py
+Application path not initialized
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Processing:     kent_firerisk_stage3p90-30m_ras_combined.tif
+Window size:    7
+Quantile:       0.9
+Running GRASS r.neighbors ...
+GRASS returned: kent_firerisk_stage3p90-30m_ras_combined.tif
+Created temporary raster | Time: 66.8 seconds
+Processing:     kent_firerisk_stage3p75-100m_ras_combined.tif
+Window size:    21
+Quantile:       0.75
+Running GRASS r.neighbors ...
+GRASS returned: kent_firerisk_stage3p75-100m_ras_combined.tif
+Created temporary raster | Time: 452.6 seconds
+Processing:     kent_firerisk_stage3p50-200m_ras_combined.tif
+Window size:    41
+Quantile:       0.5
+Running GRASS r.neighbors ...
+GRASS returned: kent_firerisk_stage3p50-200m_ras_combined.tif
+Created temporary raster | Time: 1717.4 seconds
+
+Calculating cell-by-cell maximum...
+Maximum calculation: 512 / 6,300 rows
+Maximum calculation: 1,024 / 6,300 rows
+Maximum calculation: 1,536 / 6,300 rows
+Maximum calculation: 2,048 / 6,300 rows
+Maximum calculation: 2,560 / 6,300 rows
+Maximum calculation: 3,072 / 6,300 rows
+Maximum calculation: 3,584 / 6,300 rows
+Maximum calculation: 4,096 / 6,300 rows
+Maximum calculation: 4,608 / 6,300 rows
+Maximum calculation: 5,120 / 6,300 rows
+Maximum calculation: 5,632 / 6,300 rows
+Maximum calculation: 6,144 / 6,300 rows
+Maximum calculation: 6,300 / 6,300 rows
+Created final raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage3_ras_maximum_temp.tif
+
+Stage 3 completed successfully. Time: 2241.6 seconds
+[2026-11-23 17:37:05] SUCCESS: stage3_process.py
+[2026-11-23 17:37:05] Starting process: stage4_process.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 130, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 116, in main
+    raise FileNotFoundError(f"Stage 3 input not found: {FIRE_IN}")
+FileNotFoundError: Stage 3 input not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage3_ras_maximum.tif
+[2026-11-23 17:37:06] FAILED: stage4_process.py (exit code 1)
+[2026-11-23 17:37:06] Workflow stopped because a process failed.
+[2026-11-23 17:37:06] Failed processes: 1
+[2026-11-23 17:37:06] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,163 @@
+[2026-11-19 11:58:14] WORKFLOW STARTED
+[2026-11-19 11:58:14] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-19 11:58:14] 
+Starting process: 010101_process.py
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory:  202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+Output directory:  E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active
+Rasters found:     4
+Output dimensions: 10300 x 6300
+Output cell size:  10 m
+------------------------------------------------------------
+
+Processing: 2001-2020_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection:     ''
+GeoTransform:   (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions:     528 x 652
+Metadata:       {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 1,024 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2001-2020_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent:     OK
+  Data type:  Float32
+  NoData:     -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+Processing: 2021-2040_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection:     ''
+GeoTransform:   (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions:     528 x 652
+Metadata:       {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 1,024 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2021-2040_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent:     OK
+  Data type:  Float32
+  NoData:     -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+Processing: 2041-2060_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection:     ''
+GeoTransform:   (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions:     528 x 652
+Metadata:       {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 1,024 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2041-2060_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent:     OK
+  Data type:  Float32
+  NoData:     -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+Processing: 2061-2080_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection:     ''
+GeoTransform:   (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions:     528 x 652
+Metadata:       {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 1,024 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2061-2080_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent:     OK
+  Data type:  Float32
+  NoData:     -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+------------------------------------------------------------
+FIRE WEATHER PROCESSING COMPLETED
+Successful: 4
+------------------------------------------------------------
+
+[2026-11-19 11:58:23] ------------------------------------------------------------
+[2026-11-19 11:58:23] Successful processes: 1
+[2026-11-19 11:58:23] Failed processes: 0
+[2026-11-19 11:58:23] WORKFLOW COMPLETED SUCCESSFULLY

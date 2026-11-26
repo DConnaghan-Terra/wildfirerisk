@@ -1,0 +1,34 @@
+[2026-11-04 15:07:29] WORKFLOW STARTED
+[2026-11-04 15:07:33] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-04 15:07:33] ------------------------------------------------------------
+[2026-11-04 15:07:33] Starting process: 010101_process.py
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+Output directory: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active
+Rasters found: 4
+Output dimensions: 10300 x 6300
+Output cell size: 10 m
+------------------------------------------------------------
+
+Processing: 2001-2020_FW_p95_Median.tif
+
+FAILED: 2001-2020_FW_p95_Median.tif
+Reason: Unexpected source geotransform: (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\010101_process.py", line 324, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\010101_process.py", line 298, in main
+    process_raster(FIRE_IN, FIRE_DST)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\010101_process.py", line 71, in process_raster
+    raise ValueError(
+ValueError: Unexpected source geotransform: (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+
+[2026-11-04 15:07:34] FAILED: 010101_process.py (exit code 1)
+[2026-11-04 15:07:34] Workflow stopped because a process failed.
+[2026-11-04 15:07:34] ------------------------------------------------------------
+[2026-11-04 15:07:34] Successful processes: 0
+[2026-11-04 15:07:34] Failed processes: 1
+[2026-11-04 15:07:34] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,36 @@
+[2026-11-19 12:08:21] WORKFLOW STARTED
+[2026-11-19 12:08:22] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-19 12:08:22] 
+Starting process: 010102_process.py
+
+LAND COVER PROCESSING
+--------------------------------------------------
+
+CLIPPING SOURCE RASTER
+Clipping completed.
+
+RECLASSIFYING RASTER
+Completed rows: 512 of 6,300
+Completed rows: 1,024 of 6,300
+Completed rows: 1,536 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 2,560 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 3,584 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 4,608 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 5,632 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+
+VALIDATING OUTPUT
+Dimensions: 10300 x 6300
+Data type: Byte
+NoData: 255.0
+
+Output created: kent_fuel_reclass0-2_ras_ceh.tif
+PROCESS COMPLETED SUCCESSFULLY | 7.4 seconds
+
+[2026-11-19 12:08:30] Failed processes: 0
+[2026-11-19 12:08:30] WORKFLOW COMPLETED SUCCESSFULLY

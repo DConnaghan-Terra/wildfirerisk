@@ -1,0 +1,17 @@
+[2026-11-23 10:43:54] WORKFLOW STARTED
+[2026-11-23 10:43:54] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 10:43:54] Starting process: stage3_process.py
+Application path not initialized
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage3_process.py", line 237, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage3_process.py", line 154, in main
+    raise FileNotFoundError(FIRE_IN)
+FileNotFoundError: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage2_ras_combined_temp.tif
+[2026-11-23 10:44:04] FAILED: stage3_process.py (exit code 1)
+[2026-11-23 10:44:04] Workflow stopped because a process failed.
+[2026-11-23 10:44:04] Failed processes: 1
+[2026-11-23 10:44:04] WORKFLOW COMPLETED WITH ERRORS

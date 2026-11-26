@@ -1,0 +1,13 @@
+[2026-11-23 12:20:17] WORKFLOW STARTED
+[2026-11-23 12:20:17] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 12:20:17] Starting process: stage4_process.py
+Processing: kent_firerisk_stage3p90-30m_ras_combined.tif
+Created: kent_firerisk_stage4p90-30m_ras_combined.tif | Time: 3.2 seconds
+Processing: kent_firerisk_stage3p75-100m_ras_combined.tif
+Created: kent_firerisk_stage4p75-100m_ras_combined.tif | Time: 3.9 seconds
+Processing: kent_firerisk_stage3p50-200m_ras_combined.tif
+Created: kent_firerisk_stage4p50-200m_ras_combined.tif | Time: 3.0 seconds
+Stage 4 completed successfully.
+[2026-11-23 12:20:28] SUCCESS: stage4_process.py
+[2026-11-23 12:20:28] Failed processes: 0
+[2026-11-23 12:20:28] WORKFLOW COMPLETED SUCCESSFULLY

@@ -1,0 +1,231 @@
+[2026-11-19 10:33:17] WORKFLOW STARTED
+[2026-11-19 10:33:17] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-19 10:33:17] ------------------------------------------------------------
+[2026-11-19 10:33:17] Starting process: 010101_process.py
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+Output directory: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active
+Rasters found: 4
+Output dimensions: 10300 x 6300
+Output cell size: 10 m
+------------------------------------------------------------
+
+Processing: 2001-2020_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection: ''
+GeoTransform: (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions: 528 x 652
+Dataset metadata: {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 512 of 6,300
+Completed rows: 1,024 of 6,300
+Completed rows: 1,536 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 2,560 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 3,584 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 4,608 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 5,632 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2001-2020_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent: OK
+  Data type: Float32
+  NoData: -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+Processing: 2021-2040_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection: ''
+GeoTransform: (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions: 528 x 652
+Dataset metadata: {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 512 of 6,300
+Completed rows: 1,024 of 6,300
+Completed rows: 1,536 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 2,560 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 3,584 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 4,608 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 5,632 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2021-2040_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent: OK
+  Data type: Float32
+  NoData: -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+Processing: 2041-2060_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection: ''
+GeoTransform: (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions: 528 x 652
+Dataset metadata: {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 512 of 6,300
+Completed rows: 1,024 of 6,300
+Completed rows: 1,536 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 2,560 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 3,584 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 4,608 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 5,632 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2041-2060_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent: OK
+  Data type: Float32
+  NoData: -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+Processing: 2061-2080_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection: ''
+GeoTransform: (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions: 528 x 652
+Dataset metadata: {}
+GCP projection: ''
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+Completed rows: 512 of 6,300
+Completed rows: 1,024 of 6,300
+Completed rows: 1,536 of 6,300
+Completed rows: 2,048 of 6,300
+Completed rows: 2,560 of 6,300
+Completed rows: 3,072 of 6,300
+Completed rows: 3,584 of 6,300
+Completed rows: 4,096 of 6,300
+Completed rows: 4,608 of 6,300
+Completed rows: 5,120 of 6,300
+Completed rows: 5,632 of 6,300
+Completed rows: 6,144 of 6,300
+Completed rows: 6,300 of 6,300
+Output created: kent_2061-2080_FW_p95_Median.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent: OK
+  Data type: Float32
+  NoData: -9999.0
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+
+------------------------------------------------------------
+FIRE WEATHER PROCESSING COMPLETED
+Successful: 4
+------------------------------------------------------------
+
+[2026-11-19 10:33:26] SUCCESS: 010101_process.py
+[2026-11-19 10:33:26] ------------------------------------------------------------
+[2026-11-19 10:33:26] Starting process: 010102_process.py
+
+SOURCE RASTER
+File: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010102 Land cover\20261104\gblcm2024_10m_clipped.tif
+Dimensions: 9819 x 6176
+Data type: Byte
+NoData: None
+
+CLIP SETTINGS
+CRS: EPSG:27700
+Grid size: 10 m
+Extent: 540000, 116000, 643000, 179000
+Dimensions: 10300 x 6300
+
+CLIPPING SOURCE RASTER
+DEBUG: Starting GDAL Warp
+DEBUG: GDAL Warp completed
+Clipped raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\kent_land_cover_clip_intermediate.tif
+Clipping complete.
+
+RECLASSIFYING RASTER
+DEBUG: Starting native:reclassifybytable
+Temporary file exists: True
+QGIS layer valid: True
+Raster provider: gdal
+Raster CRS: EPSG:27700
+Reclassification complete.
+DEBUG: QGIS reclassification completed
+
+OUTPUT RASTER
+File: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_fuel_reclass0-2_ras_ceh.tif
+Dimensions: 10300 x 6300
+Data type: Byte
+NoData: 255.0
+Processing result: {'OUTPUT': 'E:\\Complete_Archive\\01_Employment\\02_Employers\\21_TerraIQ\\202610_Fire_Risk\\01_Data\\0103_Active\\kent_fuel_reclass0-2_ras_ceh.tif'}
+
+PROCESS COMPLETED SUCCESSFULLY
+DEBUG: Starting QGIS shutdown
+DEBUG: QGIS shutdown completed
+
+[2026-11-19 10:33:43] FAILED: 010102_process.py (exit code 3221225477)
+[2026-11-19 10:33:43] Workflow stopped because a process failed.
+[2026-11-19 10:33:43] ------------------------------------------------------------
+[2026-11-19 10:33:43] Successful processes: 1
+[2026-11-19 10:33:43] Failed processes: 1
+[2026-11-19 10:33:43] WORKFLOW COMPLETED WITH ERRORS

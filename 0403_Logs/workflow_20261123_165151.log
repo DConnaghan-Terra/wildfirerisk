@@ -1,0 +1,48 @@
+[2026-11-23 16:51:51] WORKFLOW STARTED
+[2026-11-23 16:51:51] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 16:51:51] Starting process: 010105_process.py
+
+COPERNICUS TREE COVER DENSITY
+--------------------------------------------------
+
+Merging source tiles...
+Merge completed.
+
+Reprojecting and aligning raster...
+Output created: kent_treecover_density_ras_copernicus.tif
+
+Validating output...
+  Dimensions: OK
+  Grid alignment: OK
+  CRS: EPSG:27700
+  Data type: Byte
+  NoData: 255
+
+Validation successful.
+Temporary VRT deleted.
+
+PROCESS COMPLETED
+[2026-11-23 16:51:55] SUCCESS: 010105_process.py
+[2026-11-23 16:51:55] Starting process: stage1_process.py
+
+STAGE 1: RASTER COPY
+--------------------------------------------------
+Created: kent_firerisk_stage1_ras_combined.tif | Time: 1.0 seconds
+Stage 1: completed successfully.
+
+[2026-11-23 16:51:56] SUCCESS: stage1_process.py
+[2026-11-23 16:51:56] Starting process: stage2_process.py
+Application path not initialized
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage2_process.py", line 156, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage2_process.py", line 99, in main
+    raise FileNotFoundError(f"Input raster not found: {src}")
+FileNotFoundError: Input raster not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_treecover_density_ras_ceh.tif
+[2026-11-23 16:51:58] FAILED: stage2_process.py (exit code 1)
+[2026-11-23 16:51:58] Workflow stopped because a process failed.
+[2026-11-23 16:51:58] Failed processes: 1
+[2026-11-23 16:51:58] WORKFLOW COMPLETED WITH ERRORS

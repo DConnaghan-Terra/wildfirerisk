@@ -1,0 +1,13 @@
+[2026-11-05 10:11:16] WORKFLOW STARTED
+[2026-11-05 10:11:16] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 10:11:16] ------------------------------------------------------------
+[2026-11-05 10:11:16] Starting process: stage3_process.py
+GRASS r.neighbors algorithm not found.
+
+Application path not initialized
+
+[2026-11-05 10:11:19] SUCCESS: stage3_process.py
+[2026-11-05 10:11:19] ------------------------------------------------------------
+[2026-11-05 10:11:19] Successful processes: 1
+[2026-11-05 10:11:19] Failed processes: 0
+[2026-11-05 10:11:19] WORKFLOW COMPLETED SUCCESSFULLY

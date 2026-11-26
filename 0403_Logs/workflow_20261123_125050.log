@@ -1,0 +1,50 @@
+[2026-11-23 12:50:50] WORKFLOW STARTED
+[2026-11-23 12:50:50] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 12:50:50] Starting process: stage4_process.py
+Starting Stage 4...
+
+Processing epoch: 2001-20
+2001-20: processed rows 1-512 of 6300
+2001-20: processed rows 513-1024 of 6300
+2001-20: processed rows 1025-1536 of 6300
+2001-20: processed rows 1537-2048 of 6300
+2001-20: processed rows 2049-2560 of 6300
+2001-20: processed rows 2561-3072 of 6300
+2001-20: processed rows 3073-3584 of 6300
+2001-20: processed rows 3585-4096 of 6300
+2001-20: processed rows 4097-4608 of 6300
+2001-20: processed rows 4609-5120 of 6300
+2001-20: processed rows 5121-5632 of 6300
+2001-20: processed rows 5633-6144 of 6300
+2001-20: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\kent_firerisk_fwp95-2001-20_ras_metoffice.tif
+
+Processing epoch: 2021-40
+2021-40: processed rows 1-512 of 6300
+2021-40: processed rows 513-1024 of 6300
+2021-40: processed rows 1025-1536 of 6300
+2021-40: processed rows 1537-2048 of 6300
+2021-40: processed rows 2049-2560 of 6300
+2021-40: processed rows 2561-3072 of 6300
+2021-40: processed rows 3073-3584 of 6300
+2021-40: processed rows 3585-4096 of 6300
+2021-40: processed rows 4097-4608 of 6300
+2021-40: processed rows 4609-5120 of 6300
+2021-40: processed rows 5121-5632 of 6300
+2021-40: processed rows 5633-6144 of 6300
+2021-40: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\kent_firerisk_fwp95-2021-40_ras_metoffice.tif
+
+Processing epoch: 2041-60
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 133, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 124, in main
+    process_epoch(epoch)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 27, in process_epoch
+    raise FileNotFoundError(f"FWP95 input not found: {fwp_in}")
+FileNotFoundError: FWP95 input not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_fwp95_2041-60_ras_metoffice.tif
+[2026-11-23 12:50:58] FAILED: stage4_process.py (exit code 1)
+[2026-11-23 12:50:58] Workflow stopped because a process failed.
+[2026-11-23 12:50:58] Failed processes: 1
+[2026-11-23 12:50:58] WORKFLOW COMPLETED WITH ERRORS

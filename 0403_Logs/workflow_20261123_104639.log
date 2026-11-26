@@ -1,0 +1,52 @@
+[2026-11-23 10:46:39] WORKFLOW STARTED
+[2026-11-23 10:46:40] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 10:46:40] Starting process: stage3_process.py
+Application path not initialized
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+
+Processing: kent_firerisk_stage3p90-30m_ras_combined.tif
+Window size:  7
+Quantile:     0.9
+Running GRASS r.neighbors...
+GRASS processing returned.
+Output: kent_firerisk_stage3p90-30m_ras_combined.tif
+Created temporary raster | Time: 63.7 seconds
+
+Processing: kent_firerisk_stage3p75-100m_ras_combined.tif
+Window size:  21
+Quantile:     0.75
+Running GRASS r.neighbors...
+GRASS processing returned.
+Output: kent_firerisk_stage3p75-100m_ras_combined.tif
+Created temporary raster | Time: 486.2 seconds
+
+Processing: kent_firerisk_stage3p50-200m_ras_combined.tif
+Window size:  41
+Quantile:     0.5
+Running GRASS r.neighbors...
+GRASS processing returned.
+Output: kent_firerisk_stage3p50-200m_ras_combined.tif
+Created temporary raster | Time: 1874.1 seconds
+
+Calculating cell-by-cell maximum...
+Maximum calculation: 512 / 6,300 rows
+Maximum calculation: 1,024 / 6,300 rows
+Maximum calculation: 1,536 / 6,300 rows
+Maximum calculation: 2,048 / 6,300 rows
+Maximum calculation: 2,560 / 6,300 rows
+Maximum calculation: 3,072 / 6,300 rows
+Maximum calculation: 3,584 / 6,300 rows
+Maximum calculation: 4,096 / 6,300 rows
+Maximum calculation: 4,608 / 6,300 rows
+Maximum calculation: 5,120 / 6,300 rows
+Maximum calculation: 5,632 / 6,300 rows
+Maximum calculation: 6,144 / 6,300 rows
+Maximum calculation: 6,300 / 6,300 rows
+Created final raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage3_ras_maximum_temp.tif
+
+Stage 3 completed successfully. Time: 2432.2 seconds
+[2026-11-23 11:27:15] SUCCESS: stage3_process.py
+[2026-11-23 11:27:15] Failed processes: 0
+[2026-11-23 11:27:15] WORKFLOW COMPLETED SUCCESSFULLY

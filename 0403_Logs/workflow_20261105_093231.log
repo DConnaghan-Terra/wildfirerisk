@@ -1,0 +1,12 @@
+[2026-11-05 09:32:31] WORKFLOW STARTED
+[2026-11-05 09:32:31] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 09:32:31] ------------------------------------------------------------
+[2026-11-05 09:32:31] Starting process: stage2_process.py
+Application path not initialized
+
+[2026-11-05 09:32:49] FAILED: stage2_process.py (exit code 3221225477)
+[2026-11-05 09:32:49] Workflow stopped because a process failed.
+[2026-11-05 09:32:49] ------------------------------------------------------------
+[2026-11-05 09:32:49] Successful processes: 0
+[2026-11-05 09:32:49] Failed processes: 1
+[2026-11-05 09:32:49] WORKFLOW COMPLETED WITH ERRORS

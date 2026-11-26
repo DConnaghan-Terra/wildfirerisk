@@ -1,0 +1,73 @@
+[2026-11-23 12:55:29] WORKFLOW STARTED
+[2026-11-23 12:55:30] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 12:55:30] Starting process: stage4_process.py
+Starting Stage 4...
+
+Processing epoch: 2001-20
+2001-20: processed rows 1-512 of 6300
+2001-20: processed rows 513-1024 of 6300
+2001-20: processed rows 1025-1536 of 6300
+2001-20: processed rows 1537-2048 of 6300
+2001-20: processed rows 2049-2560 of 6300
+2001-20: processed rows 2561-3072 of 6300
+2001-20: processed rows 3073-3584 of 6300
+2001-20: processed rows 3585-4096 of 6300
+2001-20: processed rows 4097-4608 of 6300
+2001-20: processed rows 4609-5120 of 6300
+2001-20: processed rows 5121-5632 of 6300
+2001-20: processed rows 5633-6144 of 6300
+2001-20: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2001-20_ras_metoffice.tif
+
+Processing epoch: 2021-40
+2021-40: processed rows 1-512 of 6300
+2021-40: processed rows 513-1024 of 6300
+2021-40: processed rows 1025-1536 of 6300
+2021-40: processed rows 1537-2048 of 6300
+2021-40: processed rows 2049-2560 of 6300
+2021-40: processed rows 2561-3072 of 6300
+2021-40: processed rows 3073-3584 of 6300
+2021-40: processed rows 3585-4096 of 6300
+2021-40: processed rows 4097-4608 of 6300
+2021-40: processed rows 4609-5120 of 6300
+2021-40: processed rows 5121-5632 of 6300
+2021-40: processed rows 5633-6144 of 6300
+2021-40: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2021-40_ras_metoffice.tif
+
+Processing epoch: 2041-60
+2041-60: processed rows 1-512 of 6300
+2041-60: processed rows 513-1024 of 6300
+2041-60: processed rows 1025-1536 of 6300
+2041-60: processed rows 1537-2048 of 6300
+2041-60: processed rows 2049-2560 of 6300
+2041-60: processed rows 2561-3072 of 6300
+2041-60: processed rows 3073-3584 of 6300
+2041-60: processed rows 3585-4096 of 6300
+2041-60: processed rows 4097-4608 of 6300
+2041-60: processed rows 4609-5120 of 6300
+2041-60: processed rows 5121-5632 of 6300
+2041-60: processed rows 5633-6144 of 6300
+2041-60: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2041-60_ras_metoffice.tif
+
+Processing epoch: 2061-80
+2061-80: processed rows 1-512 of 6300
+2061-80: processed rows 513-1024 of 6300
+2061-80: processed rows 1025-1536 of 6300
+2061-80: processed rows 1537-2048 of 6300
+2061-80: processed rows 2049-2560 of 6300
+2061-80: processed rows 2561-3072 of 6300
+2061-80: processed rows 3073-3584 of 6300
+2061-80: processed rows 3585-4096 of 6300
+2061-80: processed rows 4097-4608 of 6300
+2061-80: processed rows 4609-5120 of 6300
+2061-80: processed rows 5121-5632 of 6300
+2061-80: processed rows 5633-6144 of 6300
+2061-80: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2061-80_ras_metoffice.tif
+
+Stage 4 completed in 0.2 minutes.
+[2026-11-23 12:55:43] SUCCESS: stage4_process.py
+[2026-11-23 12:55:43] Failed processes: 0
+[2026-11-23 12:55:43] WORKFLOW COMPLETED SUCCESSFULLY

@@ -1,0 +1,18 @@
+[2026-11-23 16:56:37] WORKFLOW STARTED
+[2026-11-23 16:56:37] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 16:56:37] Starting process: stage2_process.py
+Application path not initialized
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage2_process.py", line 165, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage2_process.py", line 97, in main
+    for src in (FIRE_SRC):
+                ^^^^^^^^
+TypeError: 'WindowsPath' object is not iterable
+[2026-11-23 16:56:39] FAILED: stage2_process.py (exit code 1)
+[2026-11-23 16:56:39] Workflow stopped because a process failed.
+[2026-11-23 16:56:39] Failed processes: 1
+[2026-11-23 16:56:39] WORKFLOW COMPLETED WITH ERRORS

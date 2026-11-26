@@ -1,0 +1,12 @@
+[2026-11-02 11:07:48] WORKFLOW STARTED
+[2026-11-02 11:07:48] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-02 11:07:48] ------------------------------------------------------------
+[2026-11-02 11:07:48] Starting process: 010102_process.py
+The network path was not found.
+
+[2026-11-02 11:07:48] FAILED: 010102_process.py (exit code 1)
+[2026-11-02 11:07:48] Workflow stopped because a process failed.
+[2026-11-02 11:07:48] ------------------------------------------------------------
+[2026-11-02 11:07:48] Successful processes: 0
+[2026-11-02 11:07:48] Failed processes: 1
+[2026-11-02 11:07:48] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,15 @@
+[2026-11-05 10:28:05] WORKFLOW STARTED
+[2026-11-05 10:28:05] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 10:28:05] ------------------------------------------------------------
+[2026-11-05 10:28:05] Starting process: stage3_process.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage3_process.py", line 5, in <module>
+    import config
+ModuleNotFoundError: No module named 'config'
+
+[2026-11-05 10:28:05] FAILED: stage3_process.py (exit code 1)
+[2026-11-05 10:28:05] Workflow stopped because a process failed.
+[2026-11-05 10:28:05] ------------------------------------------------------------
+[2026-11-05 10:28:05] Successful processes: 0
+[2026-11-05 10:28:05] Failed processes: 1
+[2026-11-05 10:28:05] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,110 @@
+[2026-11-24 16:05:41] WORKFLOW STARTED
+[2026-11-24 16:05:41] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-24 16:05:41] Starting process: stage3_process.py
+Application path not initialized
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Processing:     kent_firerisk_stage3p90-30m_ras_combined.tif
+Window size:    7
+Quantile:       0.9
+Running GRASS r.neighbors ...
+GRASS returned: kent_firerisk_stage3p90-30m_ras_combined.tif
+Created temporary raster | Time: 71.3 seconds
+Processing:     kent_firerisk_stage3p75-100m_ras_combined.tif
+Window size:    21
+Quantile:       0.75
+Running GRASS r.neighbors ...
+GRASS returned: kent_firerisk_stage3p75-100m_ras_combined.tif
+Created temporary raster | Time: 493.5 seconds
+Processing:     kent_firerisk_stage3p50-200m_ras_combined.tif
+Window size:    41
+Quantile:       0.5
+Running GRASS r.neighbors ...
+GRASS returned: kent_firerisk_stage3p50-200m_ras_combined.tif
+Created temporary raster | Time: 1520.4 seconds
+
+Calculating cell-by-cell maximum...
+Maximum calculation: 512 / 6,300 rows
+Maximum calculation: 1,024 / 6,300 rows
+Maximum calculation: 1,536 / 6,300 rows
+Maximum calculation: 2,048 / 6,300 rows
+Maximum calculation: 2,560 / 6,300 rows
+Maximum calculation: 3,072 / 6,300 rows
+Maximum calculation: 3,584 / 6,300 rows
+Maximum calculation: 4,096 / 6,300 rows
+Maximum calculation: 4,608 / 6,300 rows
+Maximum calculation: 5,120 / 6,300 rows
+Maximum calculation: 5,632 / 6,300 rows
+Maximum calculation: 6,144 / 6,300 rows
+Maximum calculation: 6,300 / 6,300 rows
+Created final raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage3_ras_maximum.tif
+
+Stage 3: completed successfully | Time: 2090.4 seconds
+[2026-11-24 16:40:35] SUCCESS: stage3_process.py
+[2026-11-24 16:40:35] Starting process: stage4_process.py
+Starting Stage 4...
+
+Processing epoch: 2001-20
+2001-20: processed rows 1-1024 of 6300
+2001-20: processed rows 1025-2048 of 6300
+2001-20: processed rows 2049-3072 of 6300
+2001-20: processed rows 3073-4096 of 6300
+2001-20: processed rows 4097-5120 of 6300
+2001-20: processed rows 5121-6144 of 6300
+2001-20: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2001-20_ras_divide.tif
+
+Processing epoch: 2021-40
+2021-40: processed rows 1-1024 of 6300
+2021-40: processed rows 1025-2048 of 6300
+2021-40: processed rows 2049-3072 of 6300
+2021-40: processed rows 3073-4096 of 6300
+2021-40: processed rows 4097-5120 of 6300
+2021-40: processed rows 5121-6144 of 6300
+2021-40: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2021-40_ras_divide.tif
+
+Processing epoch: 2041-60
+2041-60: processed rows 1-1024 of 6300
+2041-60: processed rows 1025-2048 of 6300
+2041-60: processed rows 2049-3072 of 6300
+2041-60: processed rows 3073-4096 of 6300
+2041-60: processed rows 4097-5120 of 6300
+2041-60: processed rows 5121-6144 of 6300
+2041-60: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2041-60_ras_divide.tif
+
+Processing epoch: 2061-80
+2061-80: processed rows 1-1024 of 6300
+2061-80: processed rows 1025-2048 of 6300
+2061-80: processed rows 2049-3072 of 6300
+2061-80: processed rows 3073-4096 of 6300
+2061-80: processed rows 4097-5120 of 6300
+2061-80: processed rows 5121-6144 of 6300
+2061-80: processed rows 6145-6300 of 6300
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4-2061-80_ras_divide.tif
+
+Stage 4: Completed successfully | Time: 11.1 seconds
+[2026-11-24 16:40:47] SUCCESS: stage4_process.py
+[2026-11-24 16:40:47] Starting process: stage5_process.py
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Processing: kent_firerisk_stage4-2001-20_ras_divide.tif
+Created: kent_firerisk_stage5-2001-20_ras_reclassified.tif | Time: 1.8 seconds
+
+Processing: kent_firerisk_stage4-2021-40_ras_divide.tif
+Created: kent_firerisk_stage5-2021-40_ras_reclassified.tif | Time: 1.9 seconds
+
+Processing: kent_firerisk_stage4-2041-60_ras_divide.tif
+Created: kent_firerisk_stage5-2041-60_ras_reclassified.tif | Time: 1.9 seconds
+
+Processing: kent_firerisk_stage4-2061-80_ras_divide.tif
+Created: kent_firerisk_stage5-2061-80_ras_reclassified.tif | Time: 1.9 seconds
+
+Stage 5 completed successfully. Time: 7.5 seconds
+[2026-11-24 16:40:55] SUCCESS: stage5_process.py
+[2026-11-24 16:40:55] Failed processes: 0
+[2026-11-24 16:40:55] WORKFLOW COMPLETED SUCCESSFULLY

@@ -1,0 +1,30 @@
+[2026-11-05 09:36:03] WORKFLOW STARTED
+[2026-11-05 09:36:03] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 09:36:03] ------------------------------------------------------------
+[2026-11-05 09:36:03] Starting process: stage2_process.py
+
+STAGE 2 RASTER CALCULATION
+--------------------------------------------------
+QGIS prefix: C:\Program Files\QGIS 3.40.14\apps\qgis-ltr
+Prefix exists: True
+
+Application path not initialized
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage2_process.py", line 81, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage2_process.py", line 61, in main
+    processing.run("native:rastercalc", {
+  File "C:\Program Files\QGIS 3.40.14\apps\qgis-ltr\python\plugins\processing\tools\general.py", line 106, in run
+    return Processing.runAlgorithm(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\QGIS 3.40.14\apps\qgis-ltr\python\plugins\processing\core\Processing.py", line 205, in runAlgorithm
+    raise QgsProcessingException(msg)
+_core.QgsProcessingException: Unable to execute algorithm
+Incorrect parameter value for LAYERS
+
+[2026-11-05 09:36:05] FAILED: stage2_process.py (exit code 1)
+[2026-11-05 09:36:05] Workflow stopped because a process failed.
+[2026-11-05 09:36:05] ------------------------------------------------------------
+[2026-11-05 09:36:05] Successful processes: 0
+[2026-11-05 09:36:05] Failed processes: 1
+[2026-11-05 09:36:05] WORKFLOW COMPLETED WITH ERRORS

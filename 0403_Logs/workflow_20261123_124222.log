@@ -1,0 +1,18 @@
+[2026-11-23 12:42:22] WORKFLOW STARTED
+[2026-11-23 12:42:22] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 12:42:22] Starting process: stage4_process.py
+Starting Stage 4...
+
+Processing epoch: 2001-20
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 133, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 124, in main
+    process_epoch(epoch)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 51, in process_epoch
+    raise ValueError(f"Input grids do not match for {epoch}")
+ValueError: Input grids do not match for 2001-20
+[2026-11-23 12:42:23] FAILED: stage4_process.py (exit code 1)
+[2026-11-23 12:42:23] Workflow stopped because a process failed.
+[2026-11-23 12:42:23] Failed processes: 1
+[2026-11-23 12:42:23] WORKFLOW COMPLETED WITH ERRORS

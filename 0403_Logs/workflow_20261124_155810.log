@@ -1,0 +1,25 @@
+[2026-11-24 15:58:10] WORKFLOW STARTED
+[2026-11-24 15:58:10] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-24 15:58:10] Starting process: stage2_process.py
+Application path not initialized
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+QGIS prefix:   C:\Program Files\QGIS 3.40.14\apps\qgis-ltr
+Prefix exists: True
+
+STAGE 2: VALIDATING OUTPUT
+--------------------------------------------------
+Dimensions:   (10300, 6300)
+CRS:          EPSG:27700
+Pixel size:   10.0 m
+Data type:    Float32
+NoData value: -3.4028234663852886e+38
+All structural checks passed
+
+Created: kent_firerisk_stage2_ras_combined.tif
+Stage 2: Completed successfully | Time: {elapsed:.1f} seconds
+
+[2026-11-24 15:58:25] SUCCESS: stage2_process.py
+[2026-11-24 15:58:25] Failed processes: 0
+[2026-11-24 15:58:25] WORKFLOW COMPLETED SUCCESSFULLY

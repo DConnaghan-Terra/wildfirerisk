@@ -1,0 +1,34 @@
+[2026-11-04 15:53:43] WORKFLOW STARTED
+[2026-11-04 15:53:43] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-04 15:53:43] ------------------------------------------------------------
+[2026-11-04 15:53:43] Starting process: 010105_process.py
+
+COPERNICUS TREE COVER DENSITY
+--------------------------------------------------
+
+Merging source tiles...
+Merge completed.
+
+Reprojecting and aligning raster...
+Output created: kent_tree_cover_density_ras_ceh.tif
+
+Validating output...
+  Dimensions: OK
+  Grid alignment: OK
+  CRS: EPSG:27700
+  Data type: Byte
+  NoData: 255
+
+Validation successful.
+Temporary VRT deleted.
+
+PROCESS COMPLETED
+
+C:\PROGRA~1\QGIS34~1.14\apps\Python312\Lib\site-packages\osgeo\gdal.py:606: FutureWarning: Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+  warnings.warn(
+
+[2026-11-04 15:53:46] SUCCESS: 010105_process.py
+[2026-11-04 15:53:46] ------------------------------------------------------------
+[2026-11-04 15:53:46] Successful processes: 1
+[2026-11-04 15:53:46] Failed processes: 0
+[2026-11-04 15:53:46] WORKFLOW COMPLETED SUCCESSFULLY

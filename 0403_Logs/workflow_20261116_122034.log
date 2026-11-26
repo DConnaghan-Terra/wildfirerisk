@@ -1,0 +1,23 @@
+[2026-11-16 12:20:34] WORKFLOW STARTED
+[2026-11-16 12:20:34] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-16 12:20:34] ------------------------------------------------------------
+[2026-11-16 12:20:34] Starting process: stage1_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage1_ras_combined.tif
+
+STAGE 1 RASTER COPY
+--------------------------------------------------
+
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage1_process.py", line 54, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage1_process.py", line 37, in main
+    if FIRE_OUT.exists():
+       ^^^^^^^^
+NameError: name 'FIRE_OUT' is not defined
+
+[2026-11-16 12:20:34] FAILED: stage1_process.py (exit code 1)
+[2026-11-16 12:20:34] Workflow stopped because a process failed.
+[2026-11-16 12:20:34] ------------------------------------------------------------
+[2026-11-16 12:20:34] Successful processes: 0
+[2026-11-16 12:20:34] Failed processes: 1
+[2026-11-16 12:20:34] WORKFLOW COMPLETED WITH ERRORS

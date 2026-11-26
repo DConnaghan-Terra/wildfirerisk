@@ -1,0 +1,7 @@
+[2026-11-09 10:47:00] WORKFLOW STARTED
+[2026-11-09 10:47:00] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-09 10:47:00] ------------------------------------------------------------
+[2026-11-09 10:47:00] Starting process: stage3_process.py
+Application path not initialized
+QTemporaryDir: Unable to remove "C:\\Users\\Mapaction\\AppData\\Local\\Temp\\processing_tyUNmM" most likely due to the presence of read-only files.
+^C

@@ -1,0 +1,16 @@
+[2026-11-05 10:08:53] WORKFLOW STARTED
+[2026-11-05 10:08:53] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 10:08:53] ------------------------------------------------------------
+[2026-11-05 10:08:53] Starting process: stage3_process.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage3_process.py", line 1, in <module>
+    Processing.initialize()
+    ^^^^^^^^^^
+NameError: name 'Processing' is not defined
+
+[2026-11-05 10:08:53] FAILED: stage3_process.py (exit code 1)
+[2026-11-05 10:08:53] Workflow stopped because a process failed.
+[2026-11-05 10:08:53] ------------------------------------------------------------
+[2026-11-05 10:08:53] Successful processes: 0
+[2026-11-05 10:08:53] Failed processes: 1
+[2026-11-05 10:08:53] WORKFLOW COMPLETED WITH ERRORS

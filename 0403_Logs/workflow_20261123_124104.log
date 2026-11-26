@@ -1,0 +1,18 @@
+[2026-11-23 12:41:04] WORKFLOW STARTED
+[2026-11-23 12:41:04] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-23 12:41:04] Starting process: stage4_process.py
+Starting Stage 4...
+
+Processing epoch: 2001-20
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 133, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 124, in main
+    process_epoch(epoch)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 27, in process_epoch
+    raise FileNotFoundError(f"FWP95 input not found: {fwp_in}")
+FileNotFoundError: FWP95 input not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_fwp95_2001-20_ras_metoffice.tif
+[2026-11-23 12:41:05] FAILED: stage4_process.py (exit code 1)
+[2026-11-23 12:41:05] Workflow stopped because a process failed.
+[2026-11-23 12:41:05] Failed processes: 1
+[2026-11-23 12:41:05] WORKFLOW COMPLETED WITH ERRORS

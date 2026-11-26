@@ -1,0 +1,42 @@
+[2026-11-04 15:16:04] WORKFLOW STARTED
+[2026-11-04 15:16:04] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-04 15:16:04] ------------------------------------------------------------
+[2026-11-04 15:16:04] Starting process: 010101_process.py
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+Output directory: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active
+Rasters found: 4
+Output dimensions: 10300 x 6300
+Output cell size: 10 m
+------------------------------------------------------------
+
+Processing: 2001-2020_FW_p95_Median.tif
+
+SOURCE CRS CHECK
+Projection WKT: ''
+Projection length: 0
+GDAL driver: GTiff
+
+FAILED: 2001-2020_FW_p95_Median.tif
+Reason: OGR Error: Corrupt data
+
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\010101_process.py", line 463, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\010101_process.py", line 435, in main
+    process_raster(FIRE_IN, FIRE_DST)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\010101_process.py", line 87, in process_raster
+    FIRE_CRS.ImportFromWkt(FIRE_DS.GetProjection())
+  File "C:\PROGRA~1\QGIS34~1.14\apps\Python312\Lib\site-packages\osgeo\osr.py", line 1703, in ImportFromWkt
+    return _osr.SpatialReference_ImportFromWkt(self, *args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: OGR Error: Corrupt data
+
+[2026-11-04 15:16:05] FAILED: 010101_process.py (exit code 1)
+[2026-11-04 15:16:05] Workflow stopped because a process failed.
+[2026-11-04 15:16:05] ------------------------------------------------------------
+[2026-11-04 15:16:05] Successful processes: 0
+[2026-11-04 15:16:05] Failed processes: 1
+[2026-11-04 15:16:05] WORKFLOW COMPLETED WITH ERRORS

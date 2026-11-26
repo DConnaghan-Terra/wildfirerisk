@@ -1,0 +1,29 @@
+[2026-11-05 10:50:59] WORKFLOW STARTED
+[2026-11-05 10:50:59] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 10:50:59] ------------------------------------------------------------
+[2026-11-05 10:50:59] Starting process: stage3_process.py
+
+Processing: kent_firerisk_stage2p90-50m_ras_combined.tif
+Window size: 11
+Quantile: 0.9
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage2p90-50m_ras_combined.tif
+
+Processing: kent_firerisk_stage2p75-100m_ras_combined.tif
+Window size: 21
+Quantile: 0.75
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage2p75-100m_ras_combined.tif
+
+Processing: kent_firerisk_stage2p50-250m_ras_combined.tif
+Window size: 51
+Quantile: 0.5
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage2p50-250m_ras_combined.tif
+
+Stage 3 completed successfully.
+
+Application path not initialized
+
+[2026-11-05 12:15:25] SUCCESS: stage3_process.py
+[2026-11-05 12:15:25] ------------------------------------------------------------
+[2026-11-05 12:15:25] Successful processes: 1
+[2026-11-05 12:15:25] Failed processes: 0
+[2026-11-05 12:15:25] WORKFLOW COMPLETED SUCCESSFULLY

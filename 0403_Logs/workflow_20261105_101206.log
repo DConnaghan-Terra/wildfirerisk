@@ -1,0 +1,28 @@
+[2026-11-05 10:12:06] WORKFLOW STARTED
+[2026-11-05 10:12:06] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 10:12:06] ------------------------------------------------------------
+[2026-11-05 10:12:06] Starting process: stage3_process.py
+
+AVAILABLE PROCESSING PROVIDERS
+--------------------------------------------------
+3d | QGIS (3D) | Active: True
+gdal | GDAL | Active: True
+grass | GRASS | Active: True
+model | Models | Active: True
+native | QGIS (native c++) | Active: True
+project | Project models | Active: True
+qgis | QGIS | Active: True
+script | Scripts | Active: True
+
+NEIGHBOUR ALGORITHMS
+--------------------------------------------------
+gdal:gridinversedistancenearestneighbor | Grid (IDW with nearest neighbor searching)
+gdal:gridnearestneighbor | Grid (Nearest neighbor)
+
+Application path not initialized
+
+[2026-11-05 10:12:09] SUCCESS: stage3_process.py
+[2026-11-05 10:12:09] ------------------------------------------------------------
+[2026-11-05 10:12:09] Successful processes: 1
+[2026-11-05 10:12:09] Failed processes: 0
+[2026-11-05 10:12:09] WORKFLOW COMPLETED SUCCESSFULLY

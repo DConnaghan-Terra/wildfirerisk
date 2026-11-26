@@ -1,0 +1,45 @@
+[2026-11-19 09:58:14] WORKFLOW STARTED
+[2026-11-19 09:58:14] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-19 09:58:14] ------------------------------------------------------------
+[2026-11-19 09:58:14] Starting process: stage4_process.py
+
+Processing epoch: 2001-20
+Created: kent_firerisk_stage4_ras_2001-20_divide.tif | Time: 2.9 seconds
+
+Processing epoch: 2021-40
+Created: kent_firerisk_stage4_ras_2021-40_divide.tif | Time: 2.7 seconds
+
+Processing epoch: 2041-60
+Created: kent_firerisk_stage4_ras_2041-60_divide.tif | Time: 2.6 seconds
+
+Processing epoch: 2061-80
+Created: kent_firerisk_stage4_ras_2061-80_divide.tif | Time: 2.6 seconds
+
+Stage 4 completed successfully. Time: 11.2 seconds
+
+[2026-11-19 09:58:26] SUCCESS: stage4_process.py
+[2026-11-19 09:58:26] ------------------------------------------------------------
+[2026-11-19 09:58:26] Starting process: stage5_process.py
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Processing: kent_firerisk_stage4_ras_2001-20.tif
+Created: kent_firerisk_stage5_ras_2001-20_reclassified.tif | Time: 2.2 seconds
+
+Processing: kent_firerisk_stage4_ras_2021-40.tif
+Created: kent_firerisk_stage5_ras_2021-40_reclassified.tif | Time: 1.8 seconds
+
+Processing: kent_firerisk_stage4_ras_2041-60.tif
+Created: kent_firerisk_stage5_ras_2041-60_reclassified.tif | Time: 2.1 seconds
+
+Processing: kent_firerisk_stage4_ras_2061-80.tif
+Created: kent_firerisk_stage5_ras_2061-80_reclassified.tif | Time: 2.0 seconds
+
+Stage 5 completed successfully. Time: 8.0 seconds
+
+[2026-11-19 09:58:35] SUCCESS: stage5_process.py
+[2026-11-19 09:58:35] ------------------------------------------------------------
+[2026-11-19 09:58:35] Successful processes: 2
+[2026-11-19 09:58:35] Failed processes: 0
+[2026-11-19 09:58:35] WORKFLOW COMPLETED SUCCESSFULLY

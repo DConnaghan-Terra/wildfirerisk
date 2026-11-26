@@ -1,0 +1,21 @@
+[2026-11-19 10:07:04] WORKFLOW STARTED
+[2026-11-19 10:07:04] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-19 10:07:04] ------------------------------------------------------------
+[2026-11-19 10:07:04] Starting process: stage5_process.py
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage5_process.py", line 117, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage5_process.py", line 48, in main
+    raise FileNotFoundError(SRC)
+FileNotFoundError: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\kent_firerisk_stage4_ras_2001-20.tif
+
+[2026-11-19 10:07:05] FAILED: stage5_process.py (exit code 1)
+[2026-11-19 10:07:05] Workflow stopped because a process failed.
+[2026-11-19 10:07:05] ------------------------------------------------------------
+[2026-11-19 10:07:05] Successful processes: 0
+[2026-11-19 10:07:05] Failed processes: 1
+[2026-11-19 10:07:05] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,16 @@
+[2026-11-05 09:25:31] WORKFLOW STARTED
+[2026-11-05 09:25:31] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 09:25:31] ------------------------------------------------------------
+[2026-11-05 09:25:31] Starting process: stage1_process.py
+
+STAGE 1 RASTER COPY
+--------------------------------------------------
+Source: gblcm2024_10m_fuel_reclass0.2.tif
+Output: kent_firerisk_stage1_ras_combined.tif
+Copy completed successfully.
+
+[2026-11-05 09:25:40] SUCCESS: stage1_process.py
+[2026-11-05 09:25:40] ------------------------------------------------------------
+[2026-11-05 09:25:40] Successful processes: 1
+[2026-11-05 09:25:40] Failed processes: 0
+[2026-11-05 09:25:40] WORKFLOW COMPLETED SUCCESSFULLY

@@ -1,0 +1,18 @@
+[2026-11-16 13:31:12] WORKFLOW STARTED
+[2026-11-16 13:31:12] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-16 13:31:12] ------------------------------------------------------------
+[2026-11-16 13:31:12] Starting process: stage4_process.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 120, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 45, in main
+    FWP_SRC = config.ACTI_DIR / f"kent_{fwp_epoch}_FW_p95_Median.tif"
+                                        ^^^^^^^^^
+NameError: name 'fwp_epoch' is not defined
+
+[2026-11-16 13:31:13] FAILED: stage4_process.py (exit code 1)
+[2026-11-16 13:31:13] Workflow stopped because a process failed.
+[2026-11-16 13:31:13] ------------------------------------------------------------
+[2026-11-16 13:31:13] Successful processes: 0
+[2026-11-16 13:31:13] Failed processes: 1
+[2026-11-16 13:31:13] WORKFLOW COMPLETED WITH ERRORS

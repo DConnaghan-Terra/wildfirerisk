@@ -1,0 +1,17 @@
+[2026-11-16 13:28:51] WORKFLOW STARTED
+[2026-11-16 13:28:51] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-16 13:28:51] ------------------------------------------------------------
+[2026-11-16 13:28:51] Starting process: stage4_process.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 117, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\0402_Processes\stage4_process.py", line 45, in main
+    raise FileNotFoundError(FWP_SRC)
+FileNotFoundError: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\kent_fwp95_2001-20_ras_metoffice.tif
+
+[2026-11-16 13:28:52] FAILED: stage4_process.py (exit code 1)
+[2026-11-16 13:28:52] Workflow stopped because a process failed.
+[2026-11-16 13:28:52] ------------------------------------------------------------
+[2026-11-16 13:28:52] Successful processes: 0
+[2026-11-16 13:28:52] Failed processes: 1
+[2026-11-16 13:28:52] WORKFLOW COMPLETED WITH ERRORS

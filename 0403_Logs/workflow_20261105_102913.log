@@ -1,0 +1,46 @@
+[2026-11-05 10:29:13] WORKFLOW STARTED
+[2026-11-05 10:29:13] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-05 10:29:13] ------------------------------------------------------------
+[2026-11-05 10:29:13] Starting process: stage3_process.py
+
+=== QGIS ENVIRONMENT ===
+
+QGIS_PREFIX_PATH: C:/PROGRA~1/QGIS34~1.14/apps/qgis-ltr
+
+GISBASE: None
+
+GRASS_PREFIX: None
+
+GRASS_VERSION: None
+
+GRASS_ADDON_BASE: None
+
+PATH: C:\PROGRA~1\QGIS34~1.14\apps\qgis-ltr\bin
+C:\PROGRA~1\QGIS34~1.14\apps\qt5\bin
+C:\PROGRA~1\QGIS34~1.14\apps\Python312\Scripts
+C:\PROGRA~1\QGIS34~1.14\bin
+C:\WINDOWS\system32
+C:\WINDOWS
+C:\WINDOWS\system32\WBem
+
+PYTHONPATH: C:\PROGRA~1\QGIS34~1.14\apps\qgis-ltr\python;
+
+=== QGIS PATHS ===
+Prefix: C:/PROGRA~1/QGIS34~1.14/apps/qgis-ltr
+Package data: C:/PROGRA~1/QGIS34~1.14/apps/qgis-ltr/.
+Library: C:/PROGRA~1/QGIS34~1.14/apps/qgis-ltr/lib/
+
+=== GRASS PROVIDER ===
+Provider: GRASS
+Active: True
+Algorithm count: 0
+
+=== END DIAGNOSTIC ===
+
+Application path not initialized
+
+[2026-11-05 10:29:15] SUCCESS: stage3_process.py
+[2026-11-05 10:29:15] ------------------------------------------------------------
+[2026-11-05 10:29:15] Successful processes: 1
+[2026-11-05 10:29:15] Failed processes: 0
+[2026-11-05 10:29:15] WORKFLOW COMPLETED SUCCESSFULLY
