@@ -1,0 +1,23 @@
+[2026-12-11 09:59:39] WORKFLOW STARTED
+[2026-12-11 09:59:39] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-11 09:59:39] Starting process: stage3_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+[WindowsPath('E:/Complete_Archive/01_Employment/02_Employers/21_TerraIQ/202610_Fire_Risk/01_Data/0103_Active/uk_firerisk_stage3p90-30m_ras_combined.tif'), WindowsPath('E:/Complete_Archive/01_Employment/02_Employers/21_TerraIQ/202610_Fire_Risk/01_Data/0103_Active/uk_firerisk_stage3p75-100m_ras_combined.tif'), WindowsPath('E:/Complete_Archive/01_Employment/02_Employers/21_TerraIQ/202610_Fire_Risk/01_Data/0103_Active/uk_firerisk_stage3p50-200m_ras_combined.tif')]
+
+Calculating cell-by-cell maximum...
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 227, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 209, in main
+    calculate_maximum(TEMP_RASTERS, FIRE_OUT)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 71, in calculate_maximum
+    raise RuntimeError("Temporary rasters do not share the same grid.")
+RuntimeError: Temporary rasters do not share the same grid.
+[2026-12-11 09:59:48] FAILED: stage3_process.py (exit code 3221225477)
+[2026-12-11 09:59:48] Workflow stopped because a process failed.
+[2026-12-11 09:59:48] Failed processes: 1
+[2026-12-11 09:59:48] WORKFLOW COMPLETED WITH ERRORS

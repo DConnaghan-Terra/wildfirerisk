@@ -1,0 +1,23 @@
+[2026-12-03 13:24:25] WORKFLOW STARTED
+[2026-12-03 13:24:25] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 13:24:25] Starting process: stage2_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+
+STAGE 2: VALIDATING OUTPUT
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 160, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 148, in main
+    validate_output()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 49, in validate_output
+    raise ValueError(f"Incorrect dimensions: {actual_size}")
+ValueError: Incorrect dimensions: (60113, 104990)
+[2026-12-03 13:39:17] FAILED: stage2_process.py (exit code 1)
+[2026-12-03 13:39:17] Workflow stopped because a process failed.
+[2026-12-03 13:39:17] Failed processes: 1
+[2026-12-03 13:39:17] WORKFLOW COMPLETED WITH ERRORS

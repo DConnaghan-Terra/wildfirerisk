@@ -1,0 +1,104 @@
+[2026-12-11 14:18:18] WORKFLOW STARTED
+[2026-12-11 14:18:18] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-11 14:18:18] Starting process: stage5_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Processing: uk_firerisk_stage4-2001-20_ras_divide.tif
+Raster dimensions: 60,113 x 104,990
+Processing in 2048 x 2048 windows
+Total windows: 1,560
+Progress: 100/1,560 (6.4%)
+Progress: 200/1,560 (12.8%)
+Progress: 300/1,560 (19.2%)
+Progress: 400/1,560 (25.6%)
+Progress: 500/1,560 (32.1%)
+Progress: 600/1,560 (38.5%)
+Progress: 700/1,560 (44.9%)
+Progress: 800/1,560 (51.3%)
+Progress: 900/1,560 (57.7%)
+Progress: 1,000/1,560 (64.1%)
+Progress: 1,100/1,560 (70.5%)
+Progress: 1,200/1,560 (76.9%)
+Progress: 1,300/1,560 (83.3%)
+Progress: 1,400/1,560 (89.7%)
+Progress: 1,500/1,560 (96.2%)
+Progress: 1,560/1,560 (100.0%)
+
+Created: uk_firerisk_stage5-2001-20_ras_reclassified.tif | Time: 172.2 seconds
+
+Processing: uk_firerisk_stage4-2021-40_ras_divide.tif
+Raster dimensions: 60,113 x 104,990
+Processing in 2048 x 2048 windows
+Total windows: 1,560
+Progress: 100/1,560 (6.4%)
+Progress: 200/1,560 (12.8%)
+Progress: 300/1,560 (19.2%)
+Progress: 400/1,560 (25.6%)
+Progress: 500/1,560 (32.1%)
+Progress: 600/1,560 (38.5%)
+Progress: 700/1,560 (44.9%)
+Progress: 800/1,560 (51.3%)
+Progress: 900/1,560 (57.7%)
+Progress: 1,000/1,560 (64.1%)
+Progress: 1,100/1,560 (70.5%)
+Progress: 1,200/1,560 (76.9%)
+Progress: 1,300/1,560 (83.3%)
+Progress: 1,400/1,560 (89.7%)
+Progress: 1,500/1,560 (96.2%)
+Progress: 1,560/1,560 (100.0%)
+
+Created: uk_firerisk_stage5-2021-40_ras_reclassified.tif | Time: 184.0 seconds
+
+Processing: uk_firerisk_stage4-2041-60_ras_divide.tif
+Raster dimensions: 60,113 x 104,990
+Processing in 2048 x 2048 windows
+Total windows: 1,560
+Progress: 100/1,560 (6.4%)
+Progress: 200/1,560 (12.8%)
+Progress: 300/1,560 (19.2%)
+Progress: 400/1,560 (25.6%)
+Progress: 500/1,560 (32.1%)
+Progress: 600/1,560 (38.5%)
+Progress: 700/1,560 (44.9%)
+Progress: 800/1,560 (51.3%)
+Progress: 900/1,560 (57.7%)
+Progress: 1,000/1,560 (64.1%)
+Progress: 1,100/1,560 (70.5%)
+Progress: 1,200/1,560 (76.9%)
+Progress: 1,300/1,560 (83.3%)
+Progress: 1,400/1,560 (89.7%)
+Progress: 1,500/1,560 (96.2%)
+Progress: 1,560/1,560 (100.0%)
+
+Created: uk_firerisk_stage5-2041-60_ras_reclassified.tif | Time: 181.5 seconds
+
+Processing: uk_firerisk_stage4-2061-80_ras_divide.tif
+Raster dimensions: 60,113 x 104,990
+Processing in 2048 x 2048 windows
+Total windows: 1,560
+Progress: 100/1,560 (6.4%)
+Progress: 200/1,560 (12.8%)
+Progress: 300/1,560 (19.2%)
+Progress: 400/1,560 (25.6%)
+Progress: 500/1,560 (32.1%)
+Progress: 600/1,560 (38.5%)
+Progress: 700/1,560 (44.9%)
+Progress: 800/1,560 (51.3%)
+Progress: 900/1,560 (57.7%)
+Progress: 1,000/1,560 (64.1%)
+Progress: 1,100/1,560 (70.5%)
+Progress: 1,200/1,560 (76.9%)
+Progress: 1,300/1,560 (83.3%)
+Progress: 1,400/1,560 (89.7%)
+Progress: 1,500/1,560 (96.2%)
+Progress: 1,560/1,560 (100.0%)
+
+Created: uk_firerisk_stage5-2061-80_ras_reclassified.tif | Time: 173.3 seconds
+
+Stage 5 completed successfully. Time: 711.1 seconds
+[2026-12-11 14:30:11] SUCCESS: stage5_process.py
+[2026-12-11 14:30:11] Failed processes: 0
+[2026-12-11 14:30:11] WORKFLOW COMPLETED SUCCESSFULLY

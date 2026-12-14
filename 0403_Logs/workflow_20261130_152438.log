@@ -1,0 +1,151 @@
+[2026-11-30 15:24:38] WORKFLOW STARTED
+[2026-11-30 15:24:38] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-30 15:24:38] Starting process: 010101_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory:  Cells_1-1km_ FWI-1km-RCP8_5\01_Data\0101_Original\010101 Fire weather\percentile-counts
+Output directory:  202610_Fire_Risk\01_Data\0103_Active
+Rasters found:     1
+Output dimensions: 60113 x 104990
+Output cell size:  10 m
+------------------------------------------------------------
+
+Processing: FWI_1km_percentile-count_2001-2020_mean_p95_1day-streak.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Dimensions:     656 x 1053
+
+SOURCE ORIENTATION
+Origin X:       0.0
+Pixel width:    1000.0
+Origin Y:       4000.0
+Pixel height:   1000.0
+Orientation:    South-up
+Source X range: 0.0 to 656000.0
+Source Y range: 4000.0 to 1057000.0
+
+SOURCE CRS CHECK
+Completed rows: 1,024 of 104,990
+Completed rows: 2,048 of 104,990
+Completed rows: 3,072 of 104,990
+Completed rows: 4,096 of 104,990
+Completed rows: 5,120 of 104,990
+Completed rows: 6,144 of 104,990
+Completed rows: 7,168 of 104,990
+Completed rows: 8,192 of 104,990
+Completed rows: 9,216 of 104,990
+Completed rows: 10,240 of 104,990
+Completed rows: 11,264 of 104,990
+Completed rows: 12,288 of 104,990
+Completed rows: 13,312 of 104,990
+Completed rows: 14,336 of 104,990
+Completed rows: 15,360 of 104,990
+Completed rows: 16,384 of 104,990
+Completed rows: 17,408 of 104,990
+Completed rows: 18,432 of 104,990
+Completed rows: 19,456 of 104,990
+Completed rows: 20,480 of 104,990
+Completed rows: 21,504 of 104,990
+Completed rows: 22,528 of 104,990
+Completed rows: 23,552 of 104,990
+Completed rows: 24,576 of 104,990
+Completed rows: 25,600 of 104,990
+Completed rows: 26,624 of 104,990
+Completed rows: 27,648 of 104,990
+Completed rows: 28,672 of 104,990
+Completed rows: 29,696 of 104,990
+Completed rows: 30,720 of 104,990
+Completed rows: 31,744 of 104,990
+Completed rows: 32,768 of 104,990
+Completed rows: 33,792 of 104,990
+Completed rows: 34,816 of 104,990
+Completed rows: 35,840 of 104,990
+Completed rows: 36,864 of 104,990
+Completed rows: 37,888 of 104,990
+Completed rows: 38,912 of 104,990
+Completed rows: 39,936 of 104,990
+Completed rows: 40,960 of 104,990
+Completed rows: 41,984 of 104,990
+Completed rows: 43,008 of 104,990
+Completed rows: 44,032 of 104,990
+Completed rows: 45,056 of 104,990
+Completed rows: 46,080 of 104,990
+Completed rows: 47,104 of 104,990
+Completed rows: 48,128 of 104,990
+Completed rows: 49,152 of 104,990
+Completed rows: 50,176 of 104,990
+Completed rows: 51,200 of 104,990
+Completed rows: 52,224 of 104,990
+Completed rows: 53,248 of 104,990
+Completed rows: 54,272 of 104,990
+Completed rows: 55,296 of 104,990
+Completed rows: 56,320 of 104,990
+Completed rows: 57,344 of 104,990
+Completed rows: 58,368 of 104,990
+Completed rows: 59,392 of 104,990
+Completed rows: 60,416 of 104,990
+Completed rows: 61,440 of 104,990
+Completed rows: 62,464 of 104,990
+Completed rows: 63,488 of 104,990
+Completed rows: 64,512 of 104,990
+Completed rows: 65,536 of 104,990
+Completed rows: 66,560 of 104,990
+Completed rows: 67,584 of 104,990
+Completed rows: 68,608 of 104,990
+Completed rows: 69,632 of 104,990
+Completed rows: 70,656 of 104,990
+Completed rows: 71,680 of 104,990
+Completed rows: 72,704 of 104,990
+Completed rows: 73,728 of 104,990
+Completed rows: 74,752 of 104,990
+Completed rows: 75,776 of 104,990
+Completed rows: 76,800 of 104,990
+Completed rows: 77,824 of 104,990
+Completed rows: 78,848 of 104,990
+Completed rows: 79,872 of 104,990
+Completed rows: 80,896 of 104,990
+Completed rows: 81,920 of 104,990
+Completed rows: 82,944 of 104,990
+Completed rows: 83,968 of 104,990
+Completed rows: 84,992 of 104,990
+Completed rows: 86,016 of 104,990
+Completed rows: 87,040 of 104,990
+Completed rows: 88,064 of 104,990
+Completed rows: 89,088 of 104,990
+Completed rows: 90,112 of 104,990
+Completed rows: 91,136 of 104,990
+Completed rows: 92,160 of 104,990
+Completed rows: 93,184 of 104,990
+Completed rows: 94,208 of 104,990
+Completed rows: 95,232 of 104,990
+Completed rows: 96,256 of 104,990
+Completed rows: 97,280 of 104,990
+Completed rows: 98,304 of 104,990
+Completed rows: 99,328 of 104,990
+Completed rows: 100,352 of 104,990
+Completed rows: 101,376 of 104,990
+Completed rows: 102,400 of 104,990
+Completed rows: 103,424 of 104,990
+Completed rows: 104,448 of 104,990
+Completed rows: 104,990 of 104,990
+Output created: eng-sco-wal_fwp95_2001-20_ras_metoffice.tif
+
+Validating output raster...
+  Dimensions: OK
+  Pixel size: OK
+  Extent:     OK
+  Data type:  Float32
+  NoData:     nan
+Validation successful.
+
+Checking source and output values...
+  Sampled values: OK
+Created: 1
+Data 010101: Completed successfully | Time: {elapsed:.1f} seconds
+
+------------------------------------------------------------
+[2026-11-30 15:28:14] SUCCESS: 010101_process.py
+[2026-11-30 15:28:14] Failed processes: 0
+[2026-11-30 15:28:14] WORKFLOW COMPLETED SUCCESSFULLY

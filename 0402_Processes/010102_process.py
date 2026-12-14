@@ -16,11 +16,11 @@ gdal.UseExceptions()
 # SETTINGS
 # --------------------------------------------------
 
-LCM_DIR = config.ORIG_DIR / "010102 Land cover" / "20261104"
-LCM_SRC = LCM_DIR / "gblcm2024_10m_clipped.tif"
+LCM_DIR = config.ORIG_DIR / "010102 Land cover"
+LCM_SRC = LCM_DIR / "gblcm2024_10m.tif"
 
-FUEL_TMP = config.WORK_DIR / "kent_land_cover_clip_intermediate.tif"
-FUEL_OUT = config.ACTI_DIR / "kent_fuel_reclass0-2_ras_ceh.tif"
+FUEL_TMP = config.WORK_DIR / "uk_land_cover_intermediate.tif"
+FUEL_OUT = config.ACTI_DIR / "uk_fuel_reclass0-2_ras_ceh.tif"
 
 NODATA = 255
 BLOCK_SIZE = 1024
@@ -62,9 +62,6 @@ def main():
         if not config.OVERWRITE:
             raise FileExistsError(FUEL_OUT)
         FUEL_OUT.unlink()
-
-##    if FUEL_TMP.exists():
-##        FUEL_TMP.unlink()
 
     # ----------------------------------------------
     # CLIP AND ALIGN SOURCE RASTER

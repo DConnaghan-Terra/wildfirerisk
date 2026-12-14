@@ -1,7 +1,6 @@
-# This is provided as tiles of varying coverage and size but within the UK
-# there is not one that covers all of Kent so firstly, merge relevant tiles
-# The data is rotated so needs to be aligned to the blank grid created in
-# 1) above as well as resampling to the 10m grid
+# This is provided as tiles of varying coverage and size but within the UK.
+# Merge all available tiles, then reproject and align to the configured
+# 10m grid and project extent.
 
 from pathlib import Path
 import sys
@@ -14,17 +13,17 @@ from osgeo import gdal, osr
 SCRI_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(SCRI_DIR))
 import config
+
 gdal.UseExceptions()
 
 # TREE COVER DENSITY SETTINGS
 TCD_DIR = config.ORIG_DIR / "010105 Copenicus"
-TCD_SRC = [
-    TCD_DIR / "CLMS_HRLVLCC_TCD_UK_20.tif",
-    TCD_DIR / "CLMS_HRLVLCC_TCD_UK_38.tif",
-]
 
-TCD_OUT = config.ACTI_DIR / "kent_treecover_density_ras_copernicus.tif"
-TCD_VRT = config.WORK_DIR / "kent_treecover_density_merge.vrt"
+# Automatically find all TIFF files in the source folder
+TCD_SRC = sorted(TCD_DIR.glob("*.tif"))
+
+TCD_OUT = config.ACTI_DIR / "uk_treecover_density_ras_copernicus.tif"
+TCD_VRT = config.WORK_DIR / "uk_treecover_density_merge.vrt"
 
 # OUTPUT SETTINGS
 TCD_WID = round((config.XMAX - config.XMIN) / config.GRID_SIZE)
@@ -40,9 +39,16 @@ def main():
     print("-" * 50)
 
     # CHECK INPUTS
+    if not TCD_DIR.exists():
+        raise FileNotFoundError(f"Source folder not found: {TCD_DIR}")
+
+    if not TCD_SRC:
+        raise FileNotFoundError(f"No TIFF files found in: {TCD_DIR}")
+
+    print(f"\nFound {len(TCD_SRC)} source TIFF files:")
+
     for TCD_IN in TCD_SRC:
-        if not TCD_IN.exists():
-            raise FileNotFoundError(f"Source raster not found: {TCD_IN}")
+        print(f"  {TCD_IN.name}")
 
     config.ACTI_DIR.mkdir(parents=True, exist_ok=True)
     config.WORK_DIR.mkdir(parents=True, exist_ok=True)
@@ -180,10 +186,10 @@ def main():
 
         if TCD_VRT.exists():
             TCD_VRT.unlink()
-
             print("Temporary VRT deleted.")
 
     print("\nPROCESS COMPLETED")
+
 
 # --------------------------------------------------
 # RUN SCRIPT

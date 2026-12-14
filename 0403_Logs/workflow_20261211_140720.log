@@ -1,0 +1,20 @@
+[2026-12-11 14:07:20] WORKFLOW STARTED
+[2026-12-11 14:07:20] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-11 14:07:20] Starting process: stage5_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Processing: uk_firerisk_stage4-2001-20_ras_divide.tif
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage5_process.py", line 117, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage5_process.py", line 61, in main
+    data = band.ReadAsArray().astype(np.float32)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy.core._exceptions._ArrayMemoryError: Unable to allocate 23.5 GiB for an array with shape (104990, 60113) and data type float32
+[2026-12-11 14:08:03] FAILED: stage5_process.py (exit code 1)
+[2026-12-11 14:08:03] Workflow stopped because a process failed.
+[2026-12-11 14:08:03] Failed processes: 1
+[2026-12-11 14:08:03] WORKFLOW COMPLETED WITH ERRORS

@@ -2,7 +2,7 @@
 # call "C:\Program Files\QGIS 3.40.14\bin\python-qgis-ltr.bat"
 # "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\
 # 202610_Fire_Risk\04_Scripts\wildfirerisk\run_workflow.py"
-
+# call "C:\Program Files\QGIS 3.40.14\bin\python-qgis-ltr.bat" "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\run_workflow.py"
 from datetime import datetime
 from pathlib import Path
 import subprocess

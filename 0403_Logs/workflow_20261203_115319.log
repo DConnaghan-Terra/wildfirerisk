@@ -1,0 +1,102 @@
+[2026-12-03 11:53:19] WORKFLOW STARTED
+[2026-12-03 11:53:19] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 11:53:19] Starting process: 010105_process.py
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+Warning 1: Value 255 in the source dataset has been changed to 254 in the destination dataset to avoid being treated as NoData. To avoid this, select a different NoData value for the destination dataset.
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+COPERNICUS TREE COVER DENSITY
+--------------------------------------------------
+
+Found 59 source TIFF files:
+  CLMS_HRLVLCC_TCD_UK_0.tif
+  CLMS_HRLVLCC_TCD_UK_1.tif
+  CLMS_HRLVLCC_TCD_UK_10.tif
+  CLMS_HRLVLCC_TCD_UK_11.tif
+  CLMS_HRLVLCC_TCD_UK_12.tif
+  CLMS_HRLVLCC_TCD_UK_13.tif
+  CLMS_HRLVLCC_TCD_UK_14.tif
+  CLMS_HRLVLCC_TCD_UK_15.tif
+  CLMS_HRLVLCC_TCD_UK_16.tif
+  CLMS_HRLVLCC_TCD_UK_17.tif
+  CLMS_HRLVLCC_TCD_UK_18.tif
+  CLMS_HRLVLCC_TCD_UK_19.tif
+  CLMS_HRLVLCC_TCD_UK_2.tif
+  CLMS_HRLVLCC_TCD_UK_20.tif
+  CLMS_HRLVLCC_TCD_UK_21.tif
+  CLMS_HRLVLCC_TCD_UK_22.tif
+  CLMS_HRLVLCC_TCD_UK_23.tif
+  CLMS_HRLVLCC_TCD_UK_24.tif
+  CLMS_HRLVLCC_TCD_UK_25.tif
+  CLMS_HRLVLCC_TCD_UK_26.tif
+  CLMS_HRLVLCC_TCD_UK_27.tif
+  CLMS_HRLVLCC_TCD_UK_28.tif
+  CLMS_HRLVLCC_TCD_UK_29.tif
+  CLMS_HRLVLCC_TCD_UK_3.tif
+  CLMS_HRLVLCC_TCD_UK_30.tif
+  CLMS_HRLVLCC_TCD_UK_31.tif
+  CLMS_HRLVLCC_TCD_UK_32.tif
+  CLMS_HRLVLCC_TCD_UK_33.tif
+  CLMS_HRLVLCC_TCD_UK_34.tif
+  CLMS_HRLVLCC_TCD_UK_35.tif
+  CLMS_HRLVLCC_TCD_UK_36.tif
+  CLMS_HRLVLCC_TCD_UK_37.tif
+  CLMS_HRLVLCC_TCD_UK_38.tif
+  CLMS_HRLVLCC_TCD_UK_39.tif
+  CLMS_HRLVLCC_TCD_UK_4.tif
+  CLMS_HRLVLCC_TCD_UK_40.tif
+  CLMS_HRLVLCC_TCD_UK_41.tif
+  CLMS_HRLVLCC_TCD_UK_42.tif
+  CLMS_HRLVLCC_TCD_UK_43.tif
+  CLMS_HRLVLCC_TCD_UK_44.tif
+  CLMS_HRLVLCC_TCD_UK_45.tif
+  CLMS_HRLVLCC_TCD_UK_46.tif
+  CLMS_HRLVLCC_TCD_UK_47.tif
+  CLMS_HRLVLCC_TCD_UK_48.tif
+  CLMS_HRLVLCC_TCD_UK_49.tif
+  CLMS_HRLVLCC_TCD_UK_5.tif
+  CLMS_HRLVLCC_TCD_UK_50.tif
+  CLMS_HRLVLCC_TCD_UK_51.tif
+  CLMS_HRLVLCC_TCD_UK_52.tif
+  CLMS_HRLVLCC_TCD_UK_53.tif
+  CLMS_HRLVLCC_TCD_UK_54.tif
+  CLMS_HRLVLCC_TCD_UK_55.tif
+  CLMS_HRLVLCC_TCD_UK_56.tif
+  CLMS_HRLVLCC_TCD_UK_57.tif
+  CLMS_HRLVLCC_TCD_UK_58.tif
+  CLMS_HRLVLCC_TCD_UK_6.tif
+  CLMS_HRLVLCC_TCD_UK_7.tif
+  CLMS_HRLVLCC_TCD_UK_8.tif
+  CLMS_HRLVLCC_TCD_UK_9.tif
+
+Merging source tiles...
+Merge completed.
+
+Reprojecting and aligning raster...
+Output created: uk_treecover_density_ras_copernicus.tif
+
+Validating output...
+  Dimensions: OK
+  Grid alignment: OK
+  CRS: EPSG:27700
+  Data type: Byte
+  NoData: 255
+
+Validation successful.
+Temporary VRT deleted.
+
+PROCESS COMPLETED
+[2026-12-03 11:57:46] SUCCESS: 010105_process.py
+[2026-12-03 11:57:46] Failed processes: 0
+[2026-12-03 11:57:46] WORKFLOW COMPLETED SUCCESSFULLY

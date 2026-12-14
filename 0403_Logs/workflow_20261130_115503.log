@@ -1,0 +1,39 @@
+[2026-11-30 11:55:03] WORKFLOW STARTED
+[2026-11-30 11:55:03] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-30 11:55:03] Starting process: 010101_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory:  202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+Output directory:  202610_Fire_Risk\01_Data\0103_Active
+Rasters found:     4
+Output dimensions: 64938 x 121110
+Output cell size:  10 m
+------------------------------------------------------------
+
+Processing: 2001-2020_FW_p95_Median.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Projection:     ''
+GeoTransform:   (-313869.47128374444, 2200.0, 0.0, -236938.2036644671, 0.0, 2200.0)
+Dimensions:     528 x 652
+Source X range: -313869.47128374444 to 847730.5287162556
+Source Y range: -236938.2036644671 to 1197461.7963355328
+
+SOURCE CRS CHECK
+
+FAILED: 2001-2020_FW_p95_Median.tif
+Reason: United Kngdom output extent extends beyond the source raster coverage.
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 459, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 433, in main
+    process_raster(FIRE_IN, FIRE_DST)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 179, in process_raster
+    raise ValueError(
+ValueError: United Kngdom output extent extends beyond the source raster coverage.
+[2026-11-30 11:55:05] FAILED: 010101_process.py (exit code 1)
+[2026-11-30 11:55:05] Workflow stopped because a process failed.
+[2026-11-30 11:55:05] Failed processes: 1
+[2026-11-30 11:55:05] WORKFLOW COMPLETED WITH ERRORS

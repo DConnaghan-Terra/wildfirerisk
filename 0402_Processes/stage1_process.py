@@ -1,6 +1,5 @@
 # 6.	Stage 1: Identify fuels
-# This is provided as tiles of varying coverage and size but within the UK,
-# there is not one that covers all of Kent so firstly, merge relevant tiles
+# Copy the re-processed land cover data, also the original but named correctly
 
 import sys
 import time
@@ -13,11 +12,11 @@ sys.path.insert(0, str(SCRI_DIR))
 import config
 
 # SOURCE AND OUTPUT
-#LCM_DIR = config.ORIG_DIR / "010102 Land cover" / "20261104"
-LCM_SRC = config.ACTI_DIR / "kent_fuel_reclass0-2_ras_ceh.tif"
-
-FIRE_OUT = config.RESU_DIR / "kent_firerisk_stage1_ras_copied.tif"
-
+LCM_DIR = config.ORIG_DIR / "010102 Land cover"
+LCM_SRC = LCM_DIR / "gblcm2024_10m.tif"
+LCM_OUT = config.ACTI_DIR / "uk_land_cover_ras_ceh.tif"
+RECLASS_SRC =config.ACTI_DIR / "uk_fuel_reclass0-2_ras_ceh.tif"
+RECLASS_OUT = config.RESU_DIR / "uk_firerisk_stage1_ras_copied.tif"
 # --------------------------------------------------
 # MAIN PROCESS
 # --------------------------------------------------
@@ -33,16 +32,26 @@ def main():
 
     config.RESU_DIR.mkdir(parents=True, exist_ok=True)
 
-    if FIRE_OUT.exists():
+    if LCM_OUT.exists():
         if config.OVERWRITE:
-            FIRE_OUT.unlink()
+            LCM_OUT.unlink()
         else:
-            raise FileExistsError(f"Output already exists: {FIRE_OUT}")
+            raise FileExistsError(f"Output already exists: {LCM_OUT}")
 
-    shutil.copy2(LCM_SRC, FIRE_OUT)
+    shutil.copy2(LCM_SRC, LCM_OUT)
+    print("\nSTAGE 1: Original Land Cover copied")
+
+    if RECLASS_OUT.exists():
+        if config.OVERWRITE:
+            RECLASS_OUT.unlink()
+        else:
+            raise FileExistsError(f"Output already exists: {RECLASS_OUT}")
+
+    shutil.copy2(RECLASS_SRC, RECLASS_OUT)
+    print("\nSTAGE 1: Reclassed Land Cover copied")
 
     elapsed = time.perf_counter() - start_time
-    print(f"Created: {FIRE_OUT.name}")
+    print(f"Created: {LCM_OUT.name}")
     print("Stage 1: Completed successfully | Time: {elapsed:.1f} seconds\n")
 
 # --------------------------------------------------

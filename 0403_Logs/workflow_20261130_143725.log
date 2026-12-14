@@ -1,0 +1,28 @@
+[2026-11-30 14:37:25] WORKFLOW STARTED
+[2026-11-30 14:37:25] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-30 14:37:25] Starting process: 010101_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory:  Cells_1-1km_ FWI-1km-RCP8_5\01_Data\0101_Original\010101 Fire weather
+Output directory:  202610_Fire_Risk\01_Data\0103_Active
+Rasters found:     1
+Output dimensions: 60113 x 104990
+Output cell size:  10 m
+------------------------------------------------------------
+
+FAILED: FWI_1km_2001-2020_mean_20_1day-streak.tif
+Reason: [WinError 32] The process cannot access the file because it is being used by another process: 'E:\\Complete_Archive\\01_Employment\\02_Employers\\21_TerraIQ\\202610_Fire_Risk\\01_Data\\0103_Active\\uk_fwp95_2001-20_ras_metoffice.tif'
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 479, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 452, in main
+    FIRE_DST.unlink()
+  File "C:\PROGRA~1\QGIS34~1.14\apps\Python312\Lib\pathlib.py", line 1342, in unlink
+    os.unlink(self)
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'E:\\Complete_Archive\\01_Employment\\02_Employers\\21_TerraIQ\\202610_Fire_Risk\\01_Data\\0103_Active\\uk_fwp95_2001-20_ras_metoffice.tif'
+[2026-11-30 14:37:26] FAILED: 010101_process.py (exit code 1)
+[2026-11-30 14:37:26] Workflow stopped because a process failed.
+[2026-11-30 14:37:26] Failed processes: 1
+[2026-11-30 14:37:26] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,23 @@
+[2026-11-30 15:34:00] WORKFLOW STARTED
+[2026-11-30 15:34:00] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-30 15:34:00] Starting process: 010101_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory:  Cells_1-1km_ FWI-1km-RCP8_5\01_Data\0101_Original\010101 Fire weather\percentile-counts
+Output directory:  202610_Fire_Risk\01_Data\0103_Active
+Rasters found:     5
+Output dimensions: 60113 x 104990
+Output cell size:  10 m
+------------------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 509, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 471, in main
+    raise ValueError(f"Unrecognised epoch in filename: {FIRE_IN.name}")
+ValueError: Unrecognised epoch in filename: FWI_1km_percentile-count_1981-2000_mean_p95_1day-streak.tif
+[2026-11-30 15:34:01] FAILED: 010101_process.py (exit code 1)
+[2026-11-30 15:34:01] Workflow stopped because a process failed.
+[2026-11-30 15:34:01] Failed processes: 1
+[2026-11-30 15:34:01] WORKFLOW COMPLETED WITH ERRORS

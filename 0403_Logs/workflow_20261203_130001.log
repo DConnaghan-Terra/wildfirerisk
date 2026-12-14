@@ -1,0 +1,18 @@
+[2026-12-03 13:00:01] WORKFLOW STARTED
+[2026-12-03 13:00:01] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 13:00:01] Starting process: stage2_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 160, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 99, in main
+    raise FileNotFoundError(f"Input raster not found: {src}")
+FileNotFoundError: Input raster not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\uk_land_cover_ras_ceh.tif
+[2026-12-03 13:00:03] FAILED: stage2_process.py (exit code 1)
+[2026-12-03 13:00:03] Workflow stopped because a process failed.
+[2026-12-03 13:00:03] Failed processes: 1
+[2026-12-03 13:00:03] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,27 @@
+[2026-12-11 13:14:02] WORKFLOW STARTED
+[2026-12-11 13:14:02] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-11 13:14:02] Starting process: stage3_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+[WindowsPath('E:/Complete_Archive/01_Employment/02_Employers/21_TerraIQ/202610_Fire_Risk/01_Data/0103_Active/sco_firerisk_stage3p50-200m_ras_combined.tif')]
+
+Calculating cell-by-cell maximum...
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 227, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 209, in main
+    calculate_maximum(TEMP_RASTERS, FIRE_OUT)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 52, in calculate_maximum
+    datasets = [gdal.Open(str(path)) for path in rasters]
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\PROGRA~1\QGIS34~1.14\apps\Python312\Lib\site-packages\osgeo\gdal.py", line 12912, in Open
+    return _gdal.Open(*args)
+           ^^^^^^^^^^^^^^^^^
+RuntimeError: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\sco_firerisk_stage3p50-200m_ras_combined.tif: No such file or directory
+[2026-12-11 13:14:18] FAILED: stage3_process.py (exit code 1)
+[2026-12-11 13:14:18] Workflow stopped because a process failed.
+[2026-12-11 13:14:18] Failed processes: 1
+[2026-12-11 13:14:18] WORKFLOW COMPLETED WITH ERRORS

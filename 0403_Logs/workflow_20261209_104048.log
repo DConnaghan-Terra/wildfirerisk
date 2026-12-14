@@ -1,0 +1,165 @@
+[2026-12-09 10:40:48] WORKFLOW STARTED
+[2026-12-09 10:40:49] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-09 10:40:49] Starting process: stage3_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Processing:     uk_firerisk_stage3p50-200m_ras_combined.tif
+Window size:    41
+Quantile:       0.5
+Running GRASS r.neighbors ...
+GRASS returned: uk_firerisk_stage3p50-200m_ras_combined.tif
+Created temporary raster | Time: 72197.8 seconds
+
+Calculating cell-by-cell maximum...
+Maximum calculation: 512 / 65,030 rows
+Maximum calculation: 1,024 / 65,030 rows
+Maximum calculation: 1,536 / 65,030 rows
+Maximum calculation: 2,048 / 65,030 rows
+Maximum calculation: 2,560 / 65,030 rows
+Maximum calculation: 3,072 / 65,030 rows
+Maximum calculation: 3,584 / 65,030 rows
+Maximum calculation: 4,096 / 65,030 rows
+Maximum calculation: 4,608 / 65,030 rows
+Maximum calculation: 5,120 / 65,030 rows
+Maximum calculation: 5,632 / 65,030 rows
+Maximum calculation: 6,144 / 65,030 rows
+Maximum calculation: 6,656 / 65,030 rows
+Maximum calculation: 7,168 / 65,030 rows
+Maximum calculation: 7,680 / 65,030 rows
+Maximum calculation: 8,192 / 65,030 rows
+Maximum calculation: 8,704 / 65,030 rows
+Maximum calculation: 9,216 / 65,030 rows
+Maximum calculation: 9,728 / 65,030 rows
+Maximum calculation: 10,240 / 65,030 rows
+Maximum calculation: 10,752 / 65,030 rows
+Maximum calculation: 11,264 / 65,030 rows
+Maximum calculation: 11,776 / 65,030 rows
+Maximum calculation: 12,288 / 65,030 rows
+Maximum calculation: 12,800 / 65,030 rows
+Maximum calculation: 13,312 / 65,030 rows
+Maximum calculation: 13,824 / 65,030 rows
+Maximum calculation: 14,336 / 65,030 rows
+Maximum calculation: 14,848 / 65,030 rows
+Maximum calculation: 15,360 / 65,030 rows
+Maximum calculation: 15,872 / 65,030 rows
+Maximum calculation: 16,384 / 65,030 rows
+Maximum calculation: 16,896 / 65,030 rows
+Maximum calculation: 17,408 / 65,030 rows
+Maximum calculation: 17,920 / 65,030 rows
+Maximum calculation: 18,432 / 65,030 rows
+Maximum calculation: 18,944 / 65,030 rows
+Maximum calculation: 19,456 / 65,030 rows
+Maximum calculation: 19,968 / 65,030 rows
+Maximum calculation: 20,480 / 65,030 rows
+Maximum calculation: 20,992 / 65,030 rows
+Maximum calculation: 21,504 / 65,030 rows
+Maximum calculation: 22,016 / 65,030 rows
+Maximum calculation: 22,528 / 65,030 rows
+Maximum calculation: 23,040 / 65,030 rows
+Maximum calculation: 23,552 / 65,030 rows
+Maximum calculation: 24,064 / 65,030 rows
+Maximum calculation: 24,576 / 65,030 rows
+Maximum calculation: 25,088 / 65,030 rows
+Maximum calculation: 25,600 / 65,030 rows
+Maximum calculation: 26,112 / 65,030 rows
+Maximum calculation: 26,624 / 65,030 rows
+Maximum calculation: 27,136 / 65,030 rows
+Maximum calculation: 27,648 / 65,030 rows
+Maximum calculation: 28,160 / 65,030 rows
+Maximum calculation: 28,672 / 65,030 rows
+Maximum calculation: 29,184 / 65,030 rows
+Maximum calculation: 29,696 / 65,030 rows
+Maximum calculation: 30,208 / 65,030 rows
+Maximum calculation: 30,720 / 65,030 rows
+Maximum calculation: 31,232 / 65,030 rows
+Maximum calculation: 31,744 / 65,030 rows
+Maximum calculation: 32,256 / 65,030 rows
+Maximum calculation: 32,768 / 65,030 rows
+Maximum calculation: 33,280 / 65,030 rows
+Maximum calculation: 33,792 / 65,030 rows
+Maximum calculation: 34,304 / 65,030 rows
+Maximum calculation: 34,816 / 65,030 rows
+Maximum calculation: 35,328 / 65,030 rows
+Maximum calculation: 35,840 / 65,030 rows
+Maximum calculation: 36,352 / 65,030 rows
+Maximum calculation: 36,864 / 65,030 rows
+Maximum calculation: 37,376 / 65,030 rows
+Maximum calculation: 37,888 / 65,030 rows
+Maximum calculation: 38,400 / 65,030 rows
+Maximum calculation: 38,912 / 65,030 rows
+Maximum calculation: 39,424 / 65,030 rows
+Maximum calculation: 39,936 / 65,030 rows
+Maximum calculation: 40,448 / 65,030 rows
+Maximum calculation: 40,960 / 65,030 rows
+Maximum calculation: 41,472 / 65,030 rows
+Maximum calculation: 41,984 / 65,030 rows
+Maximum calculation: 42,496 / 65,030 rows
+Maximum calculation: 43,008 / 65,030 rows
+Maximum calculation: 43,520 / 65,030 rows
+Maximum calculation: 44,032 / 65,030 rows
+Maximum calculation: 44,544 / 65,030 rows
+Maximum calculation: 45,056 / 65,030 rows
+Maximum calculation: 45,568 / 65,030 rows
+Maximum calculation: 46,080 / 65,030 rows
+Maximum calculation: 46,592 / 65,030 rows
+Maximum calculation: 47,104 / 65,030 rows
+Maximum calculation: 47,616 / 65,030 rows
+Maximum calculation: 48,128 / 65,030 rows
+Maximum calculation: 48,640 / 65,030 rows
+Maximum calculation: 49,152 / 65,030 rows
+Maximum calculation: 49,664 / 65,030 rows
+Maximum calculation: 50,176 / 65,030 rows
+Maximum calculation: 50,688 / 65,030 rows
+Maximum calculation: 51,200 / 65,030 rows
+Maximum calculation: 51,712 / 65,030 rows
+Maximum calculation: 52,224 / 65,030 rows
+Maximum calculation: 52,736 / 65,030 rows
+Maximum calculation: 53,248 / 65,030 rows
+Maximum calculation: 53,760 / 65,030 rows
+Maximum calculation: 54,272 / 65,030 rows
+Maximum calculation: 54,784 / 65,030 rows
+Maximum calculation: 55,296 / 65,030 rows
+Maximum calculation: 55,808 / 65,030 rows
+Maximum calculation: 56,320 / 65,030 rows
+Maximum calculation: 56,832 / 65,030 rows
+Maximum calculation: 57,344 / 65,030 rows
+Maximum calculation: 57,856 / 65,030 rows
+Maximum calculation: 58,368 / 65,030 rows
+Maximum calculation: 58,880 / 65,030 rows
+Maximum calculation: 59,392 / 65,030 rows
+Maximum calculation: 59,904 / 65,030 rows
+Maximum calculation: 60,416 / 65,030 rows
+Maximum calculation: 60,928 / 65,030 rows
+Maximum calculation: 61,440 / 65,030 rows
+Maximum calculation: 61,952 / 65,030 rows
+Maximum calculation: 62,464 / 65,030 rows
+Maximum calculation: 62,976 / 65,030 rows
+Maximum calculation: 63,488 / 65,030 rows
+Maximum calculation: 64,000 / 65,030 rows
+Maximum calculation: 64,512 / 65,030 rows
+Maximum calculation: 65,024 / 65,030 rows
+Maximum calculation: 65,030 / 65,030 rows
+Created final raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\uk_firerisk_stage3_ras_maximum.tif
+
+Stage 3: completed successfully | Time: 72314.0 seconds
+[2026-12-10 06:46:18] SUCCESS: stage3_process.py
+[2026-12-10 06:46:18] Starting process: stage4_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+Starting Stage 4...
+
+Processing epoch: 2001-20
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage4_process.py", line 130, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage4_process.py", line 124, in main
+    process_epoch(epoch)
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage4_process.py", line 27, in process_epoch
+    raise FileNotFoundError(f"FWP95 input not found: {fwp_in}")
+FileNotFoundError: FWP95 input not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\uk_fwp95_2001-20_ras_metoffice.tif
+[2026-12-10 06:46:23] FAILED: stage4_process.py (exit code 1)
+[2026-12-10 06:46:23] Workflow stopped because a process failed.
+[2026-12-10 06:46:23] Failed processes: 1
+[2026-12-10 06:46:23] WORKFLOW COMPLETED WITH ERRORS

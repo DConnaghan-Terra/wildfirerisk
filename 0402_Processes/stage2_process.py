@@ -21,11 +21,11 @@ from qgis.core import QgsApplication, QgsRasterLayer, QgsProject
 from osgeo import gdal, osr
 
 # INPUTS AND OUTPUT
-FIRE_SRC = config.RESU_DIR / "kent_firerisk_stage1_ras_copied.tif"
-TREE_SRC = config.ACTI_DIR / "kent_treecover_density_ras_copernicus.tif"
-LCM_SRC  = config.ACTI_DIR / "kent_land_cover_ras_ceh.tif"
+FIRE_SRC = config.RESU_DIR / "uk_firerisk_stage1_ras_copied.tif"
+TREE_SRC = config.ACTI_DIR / "uk_treecover_density_ras_copernicus.tif"
+LCM_SRC  = config.ACTI_DIR / "uk_land_cover_ras_ceh.tif"
 
-FIRE_OUT = config.RESU_DIR / "kent_firerisk_stage2_ras_combined.tif"
+FIRE_OUT = config.RESU_DIR / "uk_firerisk_stage2_ras_combined.tif"
 
 # --------------------------------------------------
 # VALIDATE OUTPUT
@@ -42,7 +42,10 @@ def validate_output():
         raise RuntimeError("Output raster could not be opened.")
 
     # DIMENSIONS
-    expected_size = (10300, 6300)
+    expected_size = (
+        int(round((config.XMAX - config.XMIN) / config.GRID_SIZE)),
+        int(round((config.YMAX - config.YMIN) / config.GRID_SIZE))
+    )
     actual_size = (ds.RasterXSize, ds.RasterYSize)
 
     if actual_size != expected_size:
@@ -96,7 +99,7 @@ def main():
 
     for src in (FIRE_SRC, TREE_SRC, LCM_SRC):
         if not src.exists():
-            raise FileNotFoundError(f"Input raster not found: {FIRE_SRC}")
+            raise FileNotFoundError(f"Input raster not found: {src}")
 
     if FIRE_OUT.exists():
         if config.OVERWRITE:
@@ -115,9 +118,9 @@ def main():
             f"QGIS prefix not found: {config.QGIS_PREFIX}"
         )
 
-    fire = QgsRasterLayer(str(FIRE_SRC), "kent_firerisk_stage1_ras_combined")
-    tree = QgsRasterLayer(str(TREE_SRC), "kent_treecover_density_ras_ceh")
-    lcm  = QgsRasterLayer(str(LCM_SRC),  "kent_land_cover_ras_ceh")
+    fire = QgsRasterLayer(str(FIRE_SRC), "uk_firerisk_stage1_ras_combined")
+    tree = QgsRasterLayer(str(TREE_SRC), "uk_treecover_density_ras_copernicus")
+    lcm  = QgsRasterLayer(str(LCM_SRC),  "uk_land_cover_ras_ceh")
 
     project = QgsProject.instance()
 
@@ -127,10 +130,10 @@ def main():
         project.addMapLayer(layer)
 
     expr = (
-        '"kent_firerisk_stage1_ras_combined@1" + '
-        '((("kent_land_cover_ras_ceh@1" = 20) OR '
-        '("kent_land_cover_ras_ceh@1" = 21)) * '
-        '("kent_treecover_density_ras_ceh@1" * 0.01))'
+        '"uk_firerisk_stage1_ras_combined@1" + '
+        '((("uk_land_cover_ras_ceh@1" = 20) OR '
+        '("uk_land_cover_ras_ceh@1" = 21)) * '
+        '("uk_treecover_density_ras_copernicus@1" * 0.01))'
     )
 
     processing.run("native:rastercalc", {
@@ -148,7 +151,7 @@ def main():
     validate_output()
     elapsed = time.perf_counter() - start_time
     print(f"Created: {FIRE_OUT.name}")
-    print("Stage 2: Completed successfully | Time: {elapsed:.1f} seconds\n")
+    print(f"Stage 2: Completed successfully | Time: {elapsed:.1f} seconds\n")
 
     app.exitQgis()
 

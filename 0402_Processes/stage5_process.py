@@ -25,6 +25,37 @@ CLASSES = [
 ]
 
 NODATA = -9999
+OUTPUT_NODATA = 255
+
+# Processing window size
+CHUNK_SIZE = 2048
+
+# --------------------------------------------------
+# RECLASSIFICATION FUNCTION
+# --------------------------------------------------
+
+def reclassify(data, src_nodata):
+
+    # Initialise output as NoData
+    result = np.full(data.shape, OUTPUT_NODATA, dtype=np.uint8)
+
+    # Identify valid pixels
+    valid = np.isfinite(data)
+
+    if src_nodata is not None:
+        valid &= data != src_nodata
+
+    # Apply reclassification
+    for minimum, maximum, value in CLASSES:
+
+        if maximum == 9999:
+            mask = valid & (data >= minimum) & (data <= maximum)
+        else:
+            mask = valid & (data >= minimum) & (data < maximum)
+
+        result[mask] = value
+
+    return result
 
 # --------------------------------------------------
 # MAIN PROCESS
@@ -41,8 +72,8 @@ def main():
 
         step_start = time.perf_counter()
 
-        SRC = config.RESU_DIR / f"kent_firerisk_stage4-{epoch}_ras_divide.tif"
-        OUT = config.RESU_DIR / f"kent_firerisk_stage5-{epoch}_ras_reclassified.tif"
+        SRC = config.RESU_DIR / f"uk_firerisk_stage4-{epoch}_ras_divide.tif"
+        OUT = config.RESU_DIR / f"uk_firerisk_stage5-{epoch}_ras_reclassified.tif"
 
         if not SRC.exists():
             raise FileNotFoundError(SRC)
@@ -55,59 +86,121 @@ def main():
 
         print(f"\nProcessing: {SRC.name}")
 
-        src = gdal.Open(str(SRC))
+        # Open source raster
+        src = gdal.Open(str(SRC), gdal.GA_ReadOnly)
+
+        if src is None:
+            raise RuntimeError(f"Could not open raster: {SRC}")
+
         band = src.GetRasterBand(1)
 
-        data = band.ReadAsArray().astype(np.float32)
+        cols = src.RasterXSize
+        rows = src.RasterYSize
+
         src_nodata = band.GetNoDataValue()
 
-        # Initialise output as NoData
-        result = np.full(data.shape, NODATA, dtype=np.float32)
-
-        valid = np.isfinite(data)
-
-        if src_nodata is not None:
-            valid &= data != src_nodata
-
-        # Apply reclassification
-        for minimum, maximum, value in CLASSES:
-
-            if maximum == 9999:
-                mask = valid & (data >= minimum) & (data <= maximum)
-            else:
-                mask = valid & (data >= minimum) & (data < maximum)
-
-            result[mask] = value
-
-        # Create output
+        # Create output raster
         driver = gdal.GetDriverByName("GTiff")
+
         out = driver.Create(
             str(OUT),
-            src.RasterXSize,
-            src.RasterYSize,
+            cols,
+            rows,
             1,
             gdal.GDT_Byte,
-            options=["COMPRESS=LZW", "TILED=YES"]
+            options=[
+                "COMPRESS=LZW",
+                "TILED=YES",
+                "BIGTIFF=IF_SAFER"
+            ]
         )
+
+        if out is None:
+            raise RuntimeError(f"Could not create output: {OUT}")
 
         out.SetGeoTransform(src.GetGeoTransform())
         out.SetProjection(src.GetProjection())
 
         out_band = out.GetRasterBand(1)
-        out_band.SetNoDataValue(255)
-        out_band.WriteArray(
-            np.where(result == NODATA, 255, result).astype(np.uint8)
+        out_band.SetNoDataValue(OUTPUT_NODATA)
+
+        # Calculate total number of windows
+        total_windows = (
+            ((cols + CHUNK_SIZE - 1) // CHUNK_SIZE)
+            *
+            ((rows + CHUNK_SIZE - 1) // CHUNK_SIZE)
         )
+
+        window_count = 0
+
+        print(f"Raster dimensions: {cols:,} x {rows:,}")
+        print(f"Processing in {CHUNK_SIZE} x {CHUNK_SIZE} windows")
+        print(f"Total windows: {total_windows:,}")
+
+        # Process raster in windows
+        for y in range(0, rows, CHUNK_SIZE):
+
+            for x in range(0, cols, CHUNK_SIZE):
+
+                width = min(CHUNK_SIZE, cols - x)
+                height = min(CHUNK_SIZE, rows - y)
+
+                # Read source window
+                data = band.ReadAsArray(
+                    x,
+                    y,
+                    width,
+                    height
+                )
+
+                # Reclassify window
+                result = reclassify(data, src_nodata)
+
+                # Write directly to output
+                out_band.WriteArray(
+                    result,
+                    x, y
+                )
+
+                window_count += 1
+
+                # Progress reporting
+                if window_count % 100 == 0 or window_count == total_windows:
+                    progress = (window_count / total_windows) * 100
+
+                    print(
+                        f"Progress: {window_count:,}/{total_windows:,} "
+                        f"({progress:.1f}%)",
+                        end="\r"
+                    )
+
+                # Release arrays
+                del data
+                del result
+
+        print()
+
+        # Finalise output
         out_band.FlushCache()
+        out.FlushCache()
 
         out = None
+        band = None
         src = None
 
         elapsed = time.perf_counter() - step_start
-        print(f"Created: {OUT.name} | Time: {elapsed:.1f} seconds")
+
+        print(
+            f"Created: {OUT.name} | "
+            f"Time: {elapsed:.1f} seconds"
+        )
 
     elapsed = time.perf_counter() - start_time
-    print(f"\nStage 5 completed successfully. Time: {elapsed:.1f} seconds")
+
+    print(
+        f"\nStage 5 completed successfully. "
+        f"Time: {elapsed:.1f} seconds"
+    )
 
 # --------------------------------------------------
 # RUN SCRIPT

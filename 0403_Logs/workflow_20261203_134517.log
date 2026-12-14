@@ -1,0 +1,24 @@
+[2026-12-03 13:45:17] WORKFLOW STARTED
+[2026-12-03 13:45:17] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 13:45:17] Starting process: stage2_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 2: RASTER CALCULATION
+--------------------------------------------------
+
+STAGE 2: VALIDATING OUTPUT
+--------------------------------------------------
+Dimensions:   (60113, 104990)
+CRS:          EPSG:27700
+Pixel size:   10.0 m
+Data type:    Float32
+NoData value: -3.4028234663852886e+38
+All structural checks passed
+
+Created: uk_firerisk_stage2_ras_combined.tif
+Stage 2: Completed successfully | Time: 853.1 seconds
+
+[2026-12-03 13:59:33] SUCCESS: stage2_process.py
+[2026-12-03 13:59:33] Failed processes: 0
+[2026-12-03 13:59:33] WORKFLOW COMPLETED SUCCESSFULLY

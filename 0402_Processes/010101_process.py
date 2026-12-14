@@ -1,5 +1,5 @@
-# Take the Fire Weather days data which covers the UK and clip to the Kent MBR,
-# there is an issue that the pixel anchor points are bottom left when should be
+# Take the Fire Weather days data which covers the UK and clip to the United Kingdom
+# MBR, there is an issue that the pixel anchor points are bottom left when should be
 # top left. The data has a 2.2km cell size but we need it to 10m. Resample the
 # data while also giving option to change Co-ordinate system and anchor to the
 # blank Kent raster
@@ -7,6 +7,7 @@
 
 from pathlib import Path
 import sys
+import time
 import numpy as np
 from osgeo import gdal
 
@@ -20,8 +21,8 @@ sys.path.insert(0, str(SCRI_DIR))
 import config
 
 # FIRE WEATHER SETTINGS
-FIRE_DIR = config.ORIG_DIR / "010101 Fire weather"
-FIRE_SRC = sorted(FIRE_DIR.glob("*_FW_p95_Median.tif"))
+FIRE_DIR = config.ORIG_DIR / "010101 Fire weather" / "percentile-counts"
+FIRE_SRC = sorted(FIRE_DIR.glob("FWI_1km_*_20*_p95*streak.tif"))
 FIRE_OUT = config.ACTI_DIR
 EPOCH_MAP = {
     "2001-2020": "2001-20",
@@ -48,34 +49,39 @@ def process_raster(FIRE_IN, FIRE_DST):
         str(FIRE_IN),
         gdal.GA_ReadOnly
     )
-    print("\nSOURCE SPATIAL DIAGNOSTICS")
-    print(f"Projection:     {FIRE_DS.GetProjection()!r}")
-    print(f"GeoTransform:   {FIRE_DS.GetGeoTransform()}")
-    print(f"Dimensions:     {FIRE_DS.RasterXSize} x {FIRE_DS.RasterYSize}")
-
-    FIRE_GEO = FIRE_DS.GetGeoTransform()
-
-    FIRE_XEND = FIRE_GEO[0] + FIRE_DS.RasterXSize * FIRE_GEO[1]
-    FIRE_YEND = FIRE_GEO[3] + FIRE_DS.RasterYSize * FIRE_GEO[5]
-
-    print(f"Source X range: {min(FIRE_GEO[0], FIRE_XEND)} to {max(FIRE_GEO[0], FIRE_XEND)}")
-    print(f"Source Y range: {min(FIRE_GEO[3], FIRE_YEND)} to {max(FIRE_GEO[3], FIRE_YEND)}")
-    print("\nSOURCE CRS CHECK")
-
-    FIRE_WKT = FIRE_DS.GetProjection()
 
     if FIRE_DS is None:
         raise RuntimeError(
             f"Unable to open source raster: {FIRE_IN}"
         )
 
+    print("\nSOURCE SPATIAL DIAGNOSTICS")
+    print(f"Dimensions:     {FIRE_DS.RasterXSize} x {FIRE_DS.RasterYSize}")
+
+    # READ SOURCE GRID SETTINGS
+    FIRE_GEO = FIRE_DS.GetGeoTransform()
+
+    print("\nSOURCE ORIENTATION")
+    print(f"Origin X:       {FIRE_GEO[0]}")
+    print(f"Pixel width:    {FIRE_GEO[1]}")
+    print(f"Origin Y:       {FIRE_GEO[3]}")
+    print(f"Pixel height:   {FIRE_GEO[5]}")
+    print(f"Orientation:    "
+          f"{'North-up' if FIRE_GEO[5] < 0 else 'South-up'}")
+
+    FIRE_XEND = FIRE_GEO[0] + FIRE_DS.RasterXSize * FIRE_GEO[1]
+    FIRE_YEND = FIRE_GEO[3] + FIRE_DS.RasterYSize * FIRE_GEO[5]
+
+    print(f"Source X range: {min(FIRE_GEO[0], FIRE_XEND)} to {max(FIRE_GEO[0], FIRE_XEND)}")
+    print(f"Source Y range: {min(FIRE_GEO[3], FIRE_YEND)} to {max(FIRE_GEO[3], FIRE_YEND)}")
+
+    print("\nSOURCE CRS CHECK")
+    FIRE_WKT = FIRE_DS.GetProjection()
+
     FIRE_BND = FIRE_DS.GetRasterBand(1)
 
     FIRE_SRC_WID = FIRE_DS.RasterXSize
     FIRE_SRC_HGT = FIRE_DS.RasterYSize
-
-    # READ SOURCE GRID SETTINGS
-    FIRE_GEO = FIRE_DS.GetGeoTransform()
 
     FIRE_XORG = FIRE_GEO[0]
     FIRE_XSIZ = FIRE_GEO[1]
@@ -161,6 +167,7 @@ def process_raster(FIRE_IN, FIRE_DST):
             (FIRE_NOR - FIRE_YORG) / FIRE_YSIZ
         ).astype(np.int64)
 
+        # New code starts to deal with source data that doesn't fall within UK MBR
         for FIRE_X in range(0, FIRE_WID, FIRE_BLK):
             FIRE_WID_BLK = min(FIRE_BLK, FIRE_WID - FIRE_X)
             FIRE_COL = (FIRE_X + np.arange(FIRE_WID_BLK) + 0.5 )
@@ -169,57 +176,60 @@ def process_raster(FIRE_IN, FIRE_DST):
                 (FIRE_EAS - FIRE_XORG) / FIRE_XSIZ
             ).astype(np.int64)
 
-            # CHECK SOURCE COVERAGE
-            if (
-                FIRE_SRC_X.min() < 0 or
-                FIRE_SRC_X.max() >= FIRE_SRC_WID or
-                FIRE_SRC_Y.min() < 0 or
-                FIRE_SRC_Y.max() >= FIRE_SRC_HGT
-            ):
-                raise ValueError(
-                    "Kent output extent extends beyond "
-                    "the source raster coverage."
-                )
 
-            # READ REQUIRED SOURCE WINDOW
-            FIRE_X0 = int(FIRE_SRC_X.min())
-            FIRE_Y0 = int(FIRE_SRC_Y.min())
-
-            FIRE_X1 = int(FIRE_SRC_X.max()) + 1
-            FIRE_Y1 = int(FIRE_SRC_Y.max()) + 1
-
-            FIRE_ARR = FIRE_BND.ReadAsArray(
-                FIRE_X0, FIRE_Y0,
-                FIRE_X1 - FIRE_X0, FIRE_Y1 - FIRE_Y0
+            # IDENTIFY SOURCE CELLS WITHIN COVERAGE
+            FIRE_COL_VALID = np.flatnonzero(
+                (FIRE_SRC_X >= 0) & (FIRE_SRC_X < FIRE_SRC_WID)
+            )
+            FIRE_ROW_VALID = np.flatnonzero(
+                (FIRE_SRC_Y >= 0) & (FIRE_SRC_Y < FIRE_SRC_HGT)
             )
 
-            if FIRE_ARR is None:
-                raise RuntimeError(
-                    "Unable to read source raster block."
+            # INITIALISE OUTPUT BLOCK TO NODATA
+            FIRE_RES = np.full(
+                (FIRE_HGT_BLK, FIRE_WID_BLK),
+                FIRE_NOD,
+                dtype=np.float32
+            )
+
+            # READ AND POPULATE WHERE SOURCE DATA EXISTS
+            if len(FIRE_COL_VALID) and len(FIRE_ROW_VALID):
+
+                FIRE_X_VALID = FIRE_SRC_X[FIRE_COL_VALID]
+                FIRE_Y_VALID = FIRE_SRC_Y[FIRE_ROW_VALID]
+
+                FIRE_X0 = int(FIRE_X_VALID.min())
+                FIRE_Y0 = int(FIRE_Y_VALID.min())
+                FIRE_X1 = int(FIRE_X_VALID.max()) + 1
+                FIRE_Y1 = int(FIRE_Y_VALID.max()) + 1
+
+                FIRE_ARR = FIRE_BND.ReadAsArray(
+                    FIRE_X0, FIRE_Y0,
+                    FIRE_X1 - FIRE_X0,
+                    FIRE_Y1 - FIRE_Y0
                 )
 
-            # MAP SOURCE VALUES TO OUTPUT CELLS
-            FIRE_COL_IDX = FIRE_SRC_X - FIRE_X0
-            FIRE_ROW_IDX = FIRE_SRC_Y - FIRE_Y0
+                if FIRE_ARR is None:
+                    raise RuntimeError(
+                        "Unable to read source raster block."
+                    )
 
-            FIRE_RES = FIRE_ARR[
-                np.ix_(
-                    FIRE_ROW_IDX,
-                    FIRE_COL_IDX
-                )
-            ].astype(np.float32, copy=True)
+                FIRE_COL_IDX = FIRE_X_VALID - FIRE_X0
+                FIRE_ROW_IDX = FIRE_Y_VALID - FIRE_Y0
 
-            # PRESERVE SOURCE NODATA
-            if FIRE_BND.GetNoDataValue() is not None:
+                FIRE_VAL = FIRE_ARR[
+                    np.ix_(FIRE_ROW_IDX, FIRE_COL_IDX)
+                ].astype(np.float32, copy=False)
 
                 FIRE_RES[
-                    FIRE_RES == np.float32(FIRE_NOD)
-                ] = np.float32(FIRE_NOD)
+                    np.ix_(FIRE_ROW_VALID, FIRE_COL_VALID)
+                ] = FIRE_VAL
 
             # WRITE OUTPUT BLOCK
             FIRE_OUT_BND.WriteArray(
                 FIRE_RES, FIRE_X, FIRE_Y
             )
+        # New code ends to deal with source data that doesn't fall within UK MBR
 
         print(
             f"Completed rows: "
@@ -287,7 +297,21 @@ def validate_raster(FIRE_DST):
     print("Validation successful.")
 
 # --------------------------------------------------
-# VAIDATE VALUES
+# NO DATA CHECK
+# --------------------------------------------------
+
+def is_nodata(FIRE_VAL, FIRE_NOD):
+
+    if FIRE_NOD is None:
+        return False
+
+    if np.isnan(FIRE_NOD):
+        return np.isnan(FIRE_VAL)
+
+    return FIRE_VAL == FIRE_NOD
+
+# --------------------------------------------------
+# VALIDATE VALUES
 # --------------------------------------------------
 
 def validate_values(FIRE_IN, FIRE_DST):
@@ -336,6 +360,7 @@ def validate_values(FIRE_IN, FIRE_DST):
             config.YMAX - (FIRE_Y + 0.5) * config.GRID_SIZE
         )
 
+        # New code starts to deal with source data that doesn't fall within UK MBR
         # CORRESPONDING SOURCE PIXEL
         FIRE_SRC_X = int(np.floor(
             (FIRE_EAS - FIRE_XORG) / FIRE_XSIZ
@@ -345,20 +370,43 @@ def validate_values(FIRE_IN, FIRE_DST):
             (FIRE_NOR - FIRE_YORG) / FIRE_YSIZ
         ))
 
-        FIRE_SRC_VAL = FIRE_SRC_BND.ReadAsArray(
-            FIRE_SRC_X, FIRE_SRC_Y, 1, 1
-        )[0, 0]
-
         FIRE_OUT_VAL = FIRE_OUT_BND.ReadAsArray(
             FIRE_X, FIRE_Y, 1, 1
         )[0, 0]
 
-        # COMPARE VALUES
-        if FIRE_NOD is not None and FIRE_SRC_VAL == FIRE_NOD:
+        # CHECK SOURCE COVERAGE
+        if not (
+            0 <= FIRE_SRC_X < FIRE_SRC_DS.RasterXSize
+            and 0 <= FIRE_SRC_Y < FIRE_SRC_DS.RasterYSize
+        ):
+            FIRE_OUT_NOD = FIRE_OUT_BND.GetNoDataValue()
 
-            if FIRE_OUT_VAL != FIRE_NOD:
+            if not is_nodata(FIRE_OUT_VAL, FIRE_OUT_NOD):
                 raise ValueError(
-                    f"NoData mismatch at {FIRE_X}, {FIRE_Y}"
+                    f"Expected NoData outside source coverage "
+                    f"at {FIRE_X}, {FIRE_Y}: "
+                    f"output={FIRE_OUT_VAL}, "
+                    f"NoData={FIRE_OUT_NOD}"
+                )
+
+            continue
+
+        # READ SOURCE VALUE
+        FIRE_SRC_VAL = FIRE_SRC_BND.ReadAsArray(
+            FIRE_SRC_X, FIRE_SRC_Y, 1, 1
+        )[0, 0]
+
+        # COMPARE VALUES
+        if is_nodata(FIRE_SRC_VAL, FIRE_NOD):
+
+            if not is_nodata(
+                FIRE_OUT_VAL,
+                FIRE_OUT_BND.GetNoDataValue()
+            ):
+                raise ValueError(
+                    f"NoData mismatch at {FIRE_X}, {FIRE_Y}: "
+                    f"source={FIRE_SRC_VAL}, "
+                    f"output={FIRE_OUT_VAL}"
                 )
 
         elif FIRE_SRC_VAL != FIRE_OUT_VAL:
@@ -382,6 +430,8 @@ def validate_values(FIRE_IN, FIRE_DST):
 
 def main():
 
+    start_time = time.perf_counter()
+
     # CHECK SOURCE DIRECTORY
     if not FIRE_DIR.exists():
         raise FileNotFoundError(
@@ -398,15 +448,12 @@ def main():
 
     print("\nFIRE WEATHER PROCESSING")
     print("-" * 60)
-    project_path = Path("202610_Fire_Risk") / FIRE_DIR.relative_to(config.PROJ_DIR)
-    print(f"Source directory:  {project_path}")
-    output_path = Path("202610_Fire_Risk") / FIRE_OUT.relative_to(config.PROJ_DIR)
-    print(f"Output directory:  {output_path}")
+    print(f"Source directory:  {FIRE_DIR}")
+    print(f"Output directory:  {FIRE_OUT}")
     print(f"Rasters found:     {len(FIRE_SRC)}")
     print(f"Output dimensions: {FIRE_WID} x {FIRE_HGT}")
     print(f"Output cell size:  {config.GRID_SIZE} m")
     print("-" * 60)
-    del project_path, output_path
 
     # PROCESS RASTERS
     FIRE_OK = 0
@@ -420,7 +467,7 @@ def main():
         if FIRE_EPO is None:
             raise ValueError(f"Unrecognised epoch in filename: {FIRE_IN.name}")
 
-        FIRE_NAM = f"kent_fwp95_{FIRE_EPO}_ras_metoffice.tif"
+        FIRE_NAM = f"eng-sco-wal_fwp95_{FIRE_EPO}_ras_metoffice.tif"
         FIRE_DST = FIRE_OUT / FIRE_NAM
 
         try:
@@ -444,9 +491,9 @@ def main():
                 raise
 
     # PROCESSING SUMMARY
-    print("\n" + "-" * 60)
-    print("FIRE WEATHER PROCESSING COMPLETED")
-    print(f"Successful: {FIRE_OK}")
+    elapsed = time.perf_counter() - start_time
+    print(f"Created: {FIRE_OK}")
+    print(f"Data 010101: Completed successfully | Time: {elapsed:.1f} seconds\n")
     if FIRE_FAIL >= 1:
         print(f"Failed: {FIRE_FAIL}")
     print("-" * 60)

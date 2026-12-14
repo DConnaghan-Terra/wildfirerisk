@@ -1,0 +1,13 @@
+[2026-12-03 13:14:19] WORKFLOW STARTED
+[2026-12-03 13:14:19] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 13:14:19] Starting process: stage1_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage1_process.py", line 16, in <module>
+    LCM_SRC = config.LCM_DIR / "gblcm2024_10m.tif"
+              ^^^^^^^^^^^^^^
+AttributeError: module 'config' has no attribute 'LCM_DIR'. Did you mean: 'ACTI_DIR'?
+[2026-12-03 13:14:19] FAILED: stage1_process.py (exit code 1)
+[2026-12-03 13:14:19] Workflow stopped because a process failed.
+[2026-12-03 13:14:19] Failed processes: 1
+[2026-12-03 13:14:19] WORKFLOW COMPLETED WITH ERRORS

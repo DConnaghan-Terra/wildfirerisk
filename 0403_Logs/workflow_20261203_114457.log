@@ -1,0 +1,42 @@
+[2026-12-03 11:44:57] WORKFLOW STARTED
+[2026-12-03 11:44:57] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 11:44:57] Starting process: 010103_process.py
+Warning 1: Layer 'effis_uk_clipped' has been declared with non-Z geometry type MultiPolygon, but it does contain geometries with Z. Setting the Z=2 hint into gpkg_geometry_columns
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+EFFIS UK POLYGON PROCESSING
+------------------------------------------------------------
+
+OUTPUT GRID
+Extent:      54000, 7300, 655130, 1057200
+Resolution:  10 m
+Width:       60,113
+Height:      104,990
+Pixel count: 6,311,263,870
+
+READING UK ADMINISTRATIVE BOUNDARY
+Boundary features used: 1
+
+CLIPPING EFFIS POLYGONS TO UK BOUNDARY
+Available fields: ['id', 'FIREDATE', 'FINALDATE', 'LASTUPDATE', 'COUNTRY', 'PROVINCE', 'COMMUNE', 'AREA_HA', 'BROADLEA', 'CONIFER', 'MIXED', 'SCLEROPH', 'TRANSIT', 'OTHERNATLC', 'AGRIAREAS', 'ARTIFSURF', 'OTHERLC', 'PERCNA2K', 'CLASS']
+EFFIS candidate features within UK/MBR envelope: 2,681
+Processed 1,000 candidates; written 1,000
+Processed 2,000 candidates; written 2,000
+Candidates processed: 2,681
+Clipped features written: 2,681
+Features skipped: 0
+
+RASTERISING CLIPPED EFFIS POLYGONS
+Rasterisation completed.
+
+VALIDATING OUTPUT
+Dimensions: 60,113 x 104,990
+Data type:  Int32
+NoData:     0.0
+Attribute:  AREA_HA -> EFFIS_VAL
+
+Output created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\uk_modis_fires_ras_effis.tif
+PROCESS COMPLETED SUCCESSFULLY | 46.3 seconds
+[2026-12-03 11:45:48] SUCCESS: 010103_process.py
+[2026-12-03 11:45:48] Failed processes: 0
+[2026-12-03 11:45:48] WORKFLOW COMPLETED SUCCESSFULLY

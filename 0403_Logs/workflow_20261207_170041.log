@@ -1,0 +1,19 @@
+[2026-12-07 17:00:41] WORKFLOW STARTED
+[2026-12-07 17:00:41] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-07 17:00:41] Starting process: stage3_process.py
+Application path not initialized
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Processing:     uk_firerisk_stage3p75-100m_ras_combined.tif
+Window size:    21
+Quantile:       0.75
+Running GRASS r.neighbors ...
+GRASS returned: uk_firerisk_stage3p75-100m_ras_combined.tif
+Created temporary raster | Time: 28483.6 seconds
+Processing:     uk_firerisk_stage3p50-200m_ras_combined.tif
+Window size:    41
+Quantile:       0.5
+Running GRASS r.neighbors ...
+^C

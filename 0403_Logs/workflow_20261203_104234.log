@@ -1,0 +1,28 @@
+[2026-12-03 10:42:34] WORKFLOW STARTED
+[2026-12-03 10:42:35] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 10:42:35] Starting process: 010103_process.py
+Warning 1: A geometry of type MULTIPOLYGON is inserted into layer modis.ba.poly of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type.
+Warning 1: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010103_Effis\modis.ba.poly.shp contains polygon(s) with rings with invalid winding order. Autocorrecting them, but that shapefile should be corrected using ogr2ogr for example.
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+EFFIS POLYGON PROCESSING
+--------------------------------------------------
+
+DEFINING UK 10M GRID
+Extent:      54000, 7300, 655130, 1057200
+Resolution:  10 m
+Width:       60,113
+Height:      104,990
+
+PREPARING EFFIS VECTOR
+Available fields: ['id', 'FIREDATE', 'FINALDATE', 'LASTUPDATE', 'COUNTRY', 'PROVINCE', 'COMMUNE', 'AREA_HA', 'BROADLEA', 'CONIFER', 'MIXED', 'SCLEROPH', 'TRANSIT', 'OTHERNATLC', 'AGRIAREAS', 'ARTIFSURF', 'OTHERLC', 'PERCNA2K', 'CLASS']
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010103_process.py", line 432, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010103_process.py", line 173, in main
+    raise ValueError(
+ValueError: Attribute 'AREA_HA' must be numeric.
+[2026-12-03 10:44:23] FAILED: 010103_process.py (exit code 1)
+[2026-12-03 10:44:23] Workflow stopped because a process failed.
+[2026-12-03 10:44:23] Failed processes: 1
+[2026-12-03 10:44:23] WORKFLOW COMPLETED WITH ERRORS

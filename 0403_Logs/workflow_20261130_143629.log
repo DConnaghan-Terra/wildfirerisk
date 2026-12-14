@@ -1,0 +1,14 @@
+[2026-11-30 14:36:29] WORKFLOW STARTED
+[2026-11-30 14:36:29] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-11-30 14:36:29] Starting process: 010101_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 479, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010101_process.py", line 412, in main
+    raise FileNotFoundError(
+FileNotFoundError: No fire weather rasters found in: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather
+[2026-11-30 14:36:30] FAILED: 010101_process.py (exit code 1)
+[2026-11-30 14:36:30] Workflow stopped because a process failed.
+[2026-11-30 14:36:30] Failed processes: 1
+[2026-11-30 14:36:30] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,17 @@
+[2026-12-03 10:38:51] WORKFLOW STARTED
+[2026-12-03 10:38:51] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 10:38:51] Starting process: 010103_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+EFFIS POLYGON PROCESSING
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010103_process.py", line 434, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\010103_process.py", line 65, in main
+    raise FileNotFoundError(path)
+FileNotFoundError: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\uk_admin_boundary_ras_ons.gpkg
+[2026-12-03 10:38:52] FAILED: 010103_process.py (exit code 1)
+[2026-12-03 10:38:52] Workflow stopped because a process failed.
+[2026-12-03 10:38:52] Failed processes: 1
+[2026-12-03 10:38:52] WORKFLOW COMPLETED WITH ERRORS

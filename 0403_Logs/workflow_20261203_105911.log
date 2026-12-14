@@ -1,0 +1,7 @@
+[2026-12-03 10:59:11] WORKFLOW STARTED
+[2026-12-03 10:59:11] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 10:59:11] Starting process: 010103_process.py
+Warning 1: A geometry of type MULTIPOLYGON is inserted into layer modis.ba.poly of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type.
+Warning 1: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010103_Effis\modis.ba.poly.shp contains polygon(s) with rings with invalid winding order. Autocorrecting them, but that shapefile should be corrected using ogr2ogr for example.
+Warning 1: A geometry of type MULTIPOLYGON is inserted into layer modis.ba.poly of geometry type POLYGON, which is not normally allowed by the GeoPackage specification, but the driver will however do it. To create a conformant GeoPackage, if using ogr2ogr, the -nlt option can be used to override the layer geometry type. This warning will no longer be emitted for this combination of layer and feature geometry type.
+^C

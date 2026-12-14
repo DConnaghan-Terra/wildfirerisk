@@ -137,15 +137,15 @@ def main():
     print("\nSTAGE 3 ZONES OF INFLUENCE")
     print("-" * 50)
 
-    FIRE_IN = config.RESU_DIR / "kent_firerisk_stage2_ras_combined.tif"
+    FIRE_IN = config.RESU_DIR / "uk_firerisk_stage2_ras_combined.tif"
 
     OUTPUTS = [
-        ("kent_firerisk_stage3p90-30m_ras_combined.tif", 7, 0.90),
-        ("kent_firerisk_stage3p75-100m_ras_combined.tif", 21, 0.75),
-        ("kent_firerisk_stage3p50-200m_ras_combined.tif", 41, 0.50),
+        ("uk_firerisk_stage3p90-30m_ras_combined.tif", 7, 0.90),
+        ("uk_firerisk_stage3p75-100m_ras_combined.tif", 21, 0.75),
+        ("uk_firerisk_stage3p50-200m_ras_combined.tif", 41, 0.50),
     ]
 
-    FIRE_OUT = config.RESU_DIR / "kent_firerisk_stage3_ras_maximum.tif"
+    FIRE_OUT = config.RESU_DIR / "uk_firerisk_stage3_ras_maximum.tif"
 
     if not FIRE_IN.exists():
         raise FileNotFoundError(FIRE_IN)
@@ -155,7 +155,7 @@ def main():
     TEMP_RASTERS = [
         config.ACTI_DIR / filename for filename, _, _ in OUTPUTS
     ]
-
+    print(TEMP_RASTERS)
     try:
 
         # Run the three neighbourhood calculations
@@ -163,40 +163,40 @@ def main():
 
             step_start = time.perf_counter()
 
-            if temp_path.exists():
-                if not config.OVERWRITE:
-                    raise FileExistsError(temp_path)
-                temp_path.unlink()
-
-            print(f"Processing:     {filename}", flush=True)
-            print(f"Window size:    {size}", flush=True)
-            print(f"Quantile:       {quantile}", flush=True)
-            print("Running GRASS r.neighbors ...", flush=True)
-
-            result = processing.run("grass:r.neighbors", {
-                    "input": str(FIRE_IN),
-                    "selection": None,
-                    "method": 15,
-                    "size": size,
-                    "gauss": None,
-                    "quantile": quantile,
-                    "-c": False,
-                    "-a": False,
-                    "weight": "",
-                    "output": str(temp_path),
-                    "GRASS_REGION_PARAMETER": (
-                        f"{config.XMIN},{config.XMAX},"
-                        f"{config.YMIN},{config.YMAX}"
-                    ),
-                    "GRASS_REGION_CELLSIZE_PARAMETER": config.GRID_SIZE,
-                })
-            print(f"GRASS returned: {filename}", flush=True)
-
-            if not temp_path.exists():
-                raise RuntimeError(f"Output not created: {temp_path}")
-
-            elapsed = time.perf_counter() - step_start
-            print(f"Created temporary raster | Time: {elapsed:.1f} seconds")
+##            if temp_path.exists():
+##                if not config.OVERWRITE:
+##                    raise FileExistsError(temp_path)
+##                temp_path.unlink()
+##
+##            print(f"Processing:     {filename}", flush=True)
+##            print(f"Window size:    {size}", flush=True)
+##            print(f"Quantile:       {quantile}", flush=True)
+##            print("Running GRASS r.neighbors ...", flush=True)
+##
+##            result = processing.run("grass:r.neighbors", {
+##                    "input": str(FIRE_IN),
+##                    "selection": None,
+##                    "method": 15,
+##                    "size": size,
+##                    "gauss": None,
+##                    "quantile": quantile,
+##                    "-c": False,
+##                    "-a": False,
+##                    "weight": "",
+##                    "output": str(temp_path),
+##                    "GRASS_REGION_PARAMETER": (
+##                        f"{config.XMIN},{config.XMAX},"
+##                        f"{config.YMIN},{config.YMAX}"
+##                    ),
+##                    "GRASS_REGION_CELLSIZE_PARAMETER": config.GRID_SIZE,
+##                })
+##            print(f"GRASS returned: {filename}", flush=True)
+##
+##            if not temp_path.exists():
+##                raise RuntimeError(f"Output not created: {temp_path}")
+##
+##            elapsed = time.perf_counter() - step_start
+##            print(f"Created temporary raster | Time: {elapsed:.1f} seconds")
 
         # Calculate maximum across the three temporary rasters
         print("\nCalculating cell-by-cell maximum...", flush=True)

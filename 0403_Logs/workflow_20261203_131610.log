@@ -1,0 +1,17 @@
+[2026-12-03 13:16:10] WORKFLOW STARTED
+[2026-12-03 13:16:10] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 13:16:10] Starting process: stage1_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+STAGE 1: RASTER COPY
+--------------------------------------------------
+
+STAGE 1: Original Land Cover copied
+
+STAGE 1: Reclassed Land Cover copied
+Created: uk_land_cover_ras_copied.tif
+Stage 1: Completed successfully | Time: {elapsed:.1f} seconds
+
+[2026-12-03 13:17:26] SUCCESS: stage1_process.py
+[2026-12-03 13:17:26] Failed processes: 0
+[2026-12-03 13:17:26] WORKFLOW COMPLETED SUCCESSFULLY

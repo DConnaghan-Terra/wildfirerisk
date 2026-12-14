@@ -1,0 +1,28 @@
+[2026-12-03 10:33:34] WORKFLOW STARTED
+[2026-12-03 10:33:34] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-03 10:33:34] Starting process: 010105_process.py
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+
+COPERNICUS TREE COVER DENSITY
+--------------------------------------------------
+
+Merging source tiles...
+Merge completed.
+
+Reprojecting and aligning raster...
+Output created: kent_treecover_density_ras_copernicus.tif
+
+Validating output...
+  Dimensions: OK
+  Grid alignment: OK
+  CRS: EPSG:27700
+  Data type: Byte
+  NoData: 255
+
+Validation successful.
+Temporary VRT deleted.
+
+PROCESS COMPLETED
+[2026-12-03 10:33:43] SUCCESS: 010105_process.py
+[2026-12-03 10:33:43] Failed processes: 0
+[2026-12-03 10:33:43] WORKFLOW COMPLETED SUCCESSFULLY
