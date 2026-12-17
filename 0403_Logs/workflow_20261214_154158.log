@@ -1,0 +1,6 @@
+[2026-12-14 15:41:58] WORKFLOW STARTED
+[2026-12-14 15:41:58] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 15:41:58] ERROR: Process not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_benchmark_grass_numba_scipys.py
+[2026-12-14 15:41:58] Workflow stopped because a process failed.
+[2026-12-14 15:41:58] Failed processes: 1
+[2026-12-14 15:41:58] WORKFLOW COMPLETED WITH ERRORS

@@ -1,0 +1,34 @@
+[2026-12-17 09:06:45] WORKFLOW STARTED
+[2026-12-17 09:06:45] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-17 09:06:45] Starting process: 010101_process.py
+
+FIRE WEATHER PROCESSING
+------------------------------------------------------------
+Source directory:  E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0101_Original\010101 Fire weather\percentile-counts
+Output directory:  E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active
+Rasters found:     4
+Output dimensions: 60113 x 104990
+Output cell size:  10 m
+------------------------------------------------------------
+
+Processing: FWI_1km_percentile-count_2001-2020_mean_p95_1day-streak.tif
+
+SOURCE SPATIAL DIAGNOSTICS
+Dimensions:     656 x 1053
+
+SOURCE ORIENTATION
+Origin X:       0.0
+Pixel width:    1000.0
+Origin Y:       4000.0
+Pixel height:   1000.0
+Orientation:    South-up
+Source X range: 0.0 to 656000.0
+Source Y range: 4000.0 to 1057000.0
+
+SOURCE CRS CHECK
+Completed rows: 1,024 of 104,990
+Completed rows: 2,048 of 104,990
+Completed rows: 3,072 of 104,990
+Completed rows: 4,096 of 104,990
+Completed rows: 5,120 of 104,990
+Completed rows: 6,144 of 104,990

@@ -1,0 +1,32 @@
+[2026-12-14 17:16:51] WORKFLOW STARTED
+[2026-12-14 17:16:51] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 17:16:51] Starting process: stage3_process.py
+Test location pixel offsets:
+TEST_XOFF: 39227
+TEST_YOFF: 84597
+
+STAGE 3 - 1000 x 1000 BENCHMARK
+==================================================
+
+STEP 1 - SELECTING TEST AREA
+Raster dimensions: 60,113 x 104,990
+Test window: 1006 x 1006
+Pixel offset: X=39227, Y=84597
+Valid cells: 1,012,034
+NoData/invalid cells: 2
+Valid percentage: 99.99980%
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_test_input_1006x1006.tif
+
+STEP 2 - INITIALISING GRASS
+QGIS and GRASS initialised.
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 655, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 624, in main
+    grass_time = run_grass(processing, input_path,
+                                       ^^^^^^^^^^
+NameError: name 'input_path' is not defined
+[2026-12-14 17:16:55] FAILED: stage3_process.py (exit code 1)
+[2026-12-14 17:16:55] Workflow stopped because a process failed.
+[2026-12-14 17:16:55] Failed processes: 1
+[2026-12-14 17:16:55] WORKFLOW COMPLETED WITH ERRORS

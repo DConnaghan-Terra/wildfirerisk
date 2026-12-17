@@ -1,13 +1,15 @@
+# call "C:\Program Files\QGIS 3.40.14\bin\python-qgis-ltr.bat" "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\run_workflow.py"
+
 from pathlib import Path
 
 # =========================================================
 # PROJECT DIRECTORIES
 # =========================================================
 
-PROJ_DIR = Path(__file__).resolve().parent.parent
+PROJ_DIR = Path(__file__).resolve().parents[2]
 
 DATA_DIR = PROJ_DIR / "01_Data"
-SCRI_DIR = PROJ_DIR / "04_Scripts"
+SCRI_DIR = PROJ_DIR / "04_Scripts" / "wildfirerisk"
 
 ORIG_DIR = DATA_DIR / "0101_Original"
 WORK_DIR = DATA_DIR / "0102_Working"
@@ -32,10 +34,10 @@ QGIS_PREFIX = QGIS_DIR / "apps" / "qgis-ltr"
 
 OUT_CRS = "EPSG:27700"
 
-XMIN = 540000
-XMAX = 643000
-YMIN = 116000
-YMAX = 179000
+XMIN = 54000
+XMAX = 655130
+YMIN = 7300
+YMAX = 1057200
 
 GRID_SIZE = 10
 
@@ -56,6 +58,7 @@ PROCESS_LIST = [
 #                "010105_process.py",
 #                "stage1_process.py",
 #                "stage2_process.py",
-                "stage3_process.py",
-                "stage4_process.py",
-                "stage5_process.py",]
+#                "stage3_process.py",
+#                "stage4_process.py",
+                "stage5_process.py",
+                ]

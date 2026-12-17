@@ -6,6 +6,7 @@
 from datetime import datetime
 from pathlib import Path
 import subprocess
+import os
 import sys
 
 import config
@@ -49,6 +50,9 @@ def run_process(proc_file, log_file):
         str(proc_path)
     ]
 
+    env = os.environ.copy()
+    env["PYTHONUNBUFFERED"] = "1"
+
     try:
         with subprocess.Popen(
             command,
@@ -58,7 +62,8 @@ def run_process(proc_file, log_file):
             text=True,
             encoding="utf-8",
             errors="replace",
-            bufsize=1
+            bufsize=1,
+            env=env
         ) as process:
 
             with open(log_file, "a", encoding="utf-8") as log:

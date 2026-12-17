@@ -1,0 +1,66 @@
+[2026-12-14 15:40:02] WORKFLOW STARTED
+[2026-12-14 15:40:06] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 15:40:06] Starting process: stage3_process.py
+Test location pixel offsets:
+TEST_XOFF: 39227
+TEST_YOFF: 84597
+
+STAGE 3 - 1000 x 1000 BENCHMARK
+==================================================
+
+STEP 1 - SELECTING TEST AREA
+Raster dimensions: 60,113 x 104,990
+Test window: 1006 x 1006
+Pixel offset: X=39227, Y=84597
+Valid cells: 1,012,034
+NoData/invalid cells: 2
+Valid percentage: 99.99980%
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_test_input_1006x1006.tif
+
+STEP 2 - INITIALISING GRASS
+QGIS and GRASS initialised.
+
+STEP 3 - RUNNING GRASS METHOD
+GRASS processing time: 2.76 seconds
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_grass_90p_1000x1000.tif
+
+STEP 4 - RUNNING SCIPY METHOD
+Input dimensions: (1006, 1006)
+Window: 7 x 7
+Percentile: 90
+NoData cells: 2
+SciPy processing time: 76.46 seconds
+Created: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_scipy_90p_1000x1000.tif
+
+STEP 5 - COMPARING RESULTS
+
+STAGE 3 BENCHMARK REPORT
+==================================================
+Input: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\uk_firerisk_stage2_ras_combined.tif
+Test dimensions: 1000 x 1000
+Window: 7 x 7
+Percentile: 90
+
+Valid comparison cells: 999,998
+Exact matching cells: 999,998
+Mismatching cells: 0
+Matching percentage: 100.00000000%
+Maximum absolute difference: 0.0
+Mean absolute difference: 0.0
+
+GRASS output: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_grass_90p_1000x1000.tif
+SciPy output: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_scipy_90p_1000x1000.tif
+Difference raster: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0102_Working\stage3_benchmark_1000\stage3_difference_1000x1000.tif
+==================================================
+
+PROCESSING TIME COMPARISON
+--------------------------------------------------
+GRASS: 2.76 seconds
+SciPy: 76.46 seconds
+Speed improvement: 0.04x
+Total benchmark time: 81.42 seconds
+
+BENCHMARK COMPLETED SUCCESSFULLY
+[2026-12-14 15:41:29] SUCCESS: stage3_process.py
+[2026-12-14 15:41:29] Failed processes: 0
+[2026-12-14 15:41:29] WORKFLOW COMPLETED SUCCESSFULLY

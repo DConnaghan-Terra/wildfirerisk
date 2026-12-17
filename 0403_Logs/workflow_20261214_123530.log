@@ -1,0 +1,28 @@
+[2026-12-14 12:35:30] WORKFLOW STARTED
+[2026-12-14 12:35:30] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 12:35:30] Starting process: stage3_process.py
+Registering GRASS Processing provider...
+
+REGISTERED PROCESSING PROVIDERS:
+Provider: 3d | Active: True
+Provider: gdal | Active: True
+Provider: grass | Active: True
+Provider: model | Active: True
+Provider: native | Active: True
+Provider: project | Active: True
+Provider: qgis | Active: True
+Provider: script | Active: True
+
+GRASS-RELATED ALGORITHMS:
+gdal:gridinversedistancenearestneighbor
+gdal:gridnearestneighbor
+QGIS initialised successfully.
+Processing algorithms available: 379
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 123, in <module>
+    raise RuntimeError("GRASS r.neighbors algorithm is unavailable.")
+RuntimeError: GRASS r.neighbors algorithm is unavailable.
+[2026-12-14 12:35:32] FAILED: stage3_process.py (exit code 1)
+[2026-12-14 12:35:32] Workflow stopped because a process failed.
+[2026-12-14 12:35:32] Failed processes: 1
+[2026-12-14 12:35:32] WORKFLOW COMPLETED WITH ERRORS

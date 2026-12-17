@@ -11,7 +11,7 @@ import config
 
 gdal.UseExceptions()
 
-FIRE_IN = config.RESU_DIR / "kent_firerisk_stage3_ras_maximum.tif"
+FIRE_IN = config.RESU_DIR / "uk_firerisk_stage3_ras_maximum.tif"
 
 EPOCHS = ["2001-20", "2021-40", "2041-60", "2061-80"]
 
@@ -20,8 +20,8 @@ BLOCK_SIZE = 1024
 
 
 def process_epoch(epoch):
-    fwp_in = config.ACTI_DIR / f"kent_fwp95_{epoch}_ras_metoffice.tif"
-    fire_out = config.RESU_DIR / f"kent_firerisk_stage4-{epoch}_ras_divide.tif"
+    fwp_in = config.ACTI_DIR / f"uk_fwp95_{epoch}_ras_metoffice.tif"
+    fire_out = config.RESU_DIR / f"uk_firerisk_stage4-{epoch}_ras_divide.tif"
 
     if not fwp_in.is_file():
         raise FileNotFoundError(f"FWP95 input not found: {fwp_in}")

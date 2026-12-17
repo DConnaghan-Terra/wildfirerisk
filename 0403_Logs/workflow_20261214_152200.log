@@ -1,0 +1,27 @@
+[2026-12-14 15:22:00] WORKFLOW STARTED
+[2026-12-14 15:22:00] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 15:22:00] Starting process: stage3_process.py
+Test location pixel offsets:
+TEST_XOFF: 39227
+TEST_YOFF: 84597
+
+STAGE 3 - 1000 x 1000 BENCHMARK
+==================================================
+
+STEP 1 - SELECTING TEST AREA
+Raster dimensions: 60,113 x 104,990
+Test window: 1006 x 1006
+Pixel offset: X=39227, Y=84597
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 537, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 501, in main
+    prepare_test_area()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 196, in prepare_test_area
+    raise RuntimeError(
+RuntimeError: Test area contains 2 NoData/invalid cells.
+Choose a different TEST_XOFF and TEST_YOFF within the UK interior.
+[2026-12-14 15:22:04] FAILED: stage3_process.py (exit code 1)
+[2026-12-14 15:22:04] Workflow stopped because a process failed.
+[2026-12-14 15:22:04] Failed processes: 1
+[2026-12-14 15:22:04] WORKFLOW COMPLETED WITH ERRORS

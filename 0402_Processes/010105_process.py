@@ -23,8 +23,8 @@ TCD_SRC = [
     TCD_DIR / "CLMS_HRLVLCC_TCD_UK_38.tif",
 ]
 
-TCD_OUT = config.ACTI_DIR / "kent_treecover_density_ras_copernicus.tif"
-TCD_VRT = config.WORK_DIR / "kent_treecover_density_merge.vrt"
+TCD_OUT = config.ACTI_DIR / "uk_treecover_density_ras_copernicus.tif"
+TCD_VRT = config.WORK_DIR / "uk_treecover_density_merge.vrt"
 
 # OUTPUT SETTINGS
 TCD_WID = round((config.XMAX - config.XMIN) / config.GRID_SIZE)

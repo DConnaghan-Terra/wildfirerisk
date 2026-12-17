@@ -1,0 +1,11 @@
+[2026-12-14 15:42:41] WORKFLOW STARTED
+[2026-12-14 15:42:41] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 15:42:41] Starting process: stage3_benchmark_grass_numba_scipy.py
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_benchmark_grass_numba_scipy.py", line 29, in <module>
+    import config
+ModuleNotFoundError: No module named 'config'
+[2026-12-14 15:42:42] FAILED: stage3_benchmark_grass_numba_scipy.py (exit code 1)
+[2026-12-14 15:42:42] Workflow stopped because a process failed.
+[2026-12-14 15:42:42] Failed processes: 1
+[2026-12-14 15:42:42] WORKFLOW COMPLETED WITH ERRORS

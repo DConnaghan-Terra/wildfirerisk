@@ -1,0 +1,12 @@
+[2026-12-14 10:05:41] WORKFLOW STARTED
+[2026-12-14 10:05:41] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 10:05:41] Starting process: stage1_process.py
+
+STAGE 1: RASTER COPY
+--------------------------------------------------
+Created: uk_firerisk_stage1_ras_copied.tif
+Stage 1: Completed successfully | Time: {elapsed:.1f} seconds
+
+[2026-12-14 10:05:51] SUCCESS: stage1_process.py
+[2026-12-14 10:05:51] Failed processes: 0
+[2026-12-14 10:05:51] WORKFLOW COMPLETED SUCCESSFULLY

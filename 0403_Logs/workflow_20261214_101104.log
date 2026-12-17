@@ -1,0 +1,62 @@
+[2026-12-14 10:11:04] WORKFLOW STARTED
+[2026-12-14 10:11:04] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 10:11:05] Starting process: stage2_process.py
+Application path not initialized
+
+RASTER DIAGNOSTICS
+-----------------------------------------------------------------
+
+Stage 1 Fire
+  File size:   0.177 GB
+  Dimensions:  60113 x 104990
+  Bands:       1
+  Geotransform:(54000.0, 10.0, 0.0, 1057200.0, 0.0, -10.0)
+  Projection:  PROJCS["OSGB36 / British National Grid",GEOGCS["OSGB36",DATUM["Ordnance_Survey_o
+  Band 1:
+    Data type: Byte
+    NoData:    255.0
+    Block size:[512, 512]
+  Compression: DEFLATE
+
+Tree Cover
+  File size:   0.271 GB
+  Dimensions:  60113 x 104990
+  Bands:       1
+  Geotransform:(54000.0, 10.0, 0.0, 1057200.0, 0.0, -10.0)
+  Projection:  PROJCS["OSGB36 / British National Grid",GEOGCS["OSGB36",DATUM["Ordnance_Survey_o
+  Band 1:
+    Data type: Byte
+    NoData:    255.0
+    Block size:[512, 512]
+  Compression: DEFLATE
+
+Land Cover
+  File size:   2.483 GB
+  Dimensions:  70000 x 130000
+  Bands:       2
+  Geotransform:(0.0, 10.0, 0.0, 1300000.0, 0.0, -10.0)
+  Projection:  PROJCS["OSGB36 / British National Grid",GEOGCS["OSGB36",DATUM["Ordnance_Survey_o
+  Band 1:
+    Data type: Byte
+    NoData:    None
+    Block size:[70000, 1]
+  Band 2:
+    Data type: Byte
+    NoData:    None
+    Block size:[70000, 1]
+  Compression: DEFLATE
+
+Stage 2 Output
+  File size:   25.248 GB
+  Dimensions:  60113 x 104990
+  Bands:       1
+  Geotransform:(54000.0, 10.0, 0.0, 1057200.0, 0.0, -10.0)
+  Projection:  PROJCS["OSGB36 / British National Grid",GEOGCS["OSGB36",DATUM["Ordnance_Survey_o
+  Band 1:
+    Data type: Float32
+    NoData:    -3.4028234663852886e+38
+    Block size:[60113, 1]
+  Compression: None
+[2026-12-14 10:11:16] SUCCESS: stage2_process.py
+[2026-12-14 10:11:16] Failed processes: 0
+[2026-12-14 10:11:16] WORKFLOW COMPLETED SUCCESSFULLY

@@ -1,0 +1,13 @@
+[2026-12-14 12:32:19] WORKFLOW STARTED
+[2026-12-14 12:32:19] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 12:32:19] Starting process: stage3_process.py
+QGIS initialised successfully.
+Processing algorithms available: 379
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 75, in <module>
+    raise RuntimeError("GRASS r.neighbors algorithm is unavailable.")
+RuntimeError: GRASS r.neighbors algorithm is unavailable.
+[2026-12-14 12:32:21] FAILED: stage3_process.py (exit code 1)
+[2026-12-14 12:32:21] Workflow stopped because a process failed.
+[2026-12-14 12:32:21] Failed processes: 1
+[2026-12-14 12:32:21] WORKFLOW COMPLETED WITH ERRORS

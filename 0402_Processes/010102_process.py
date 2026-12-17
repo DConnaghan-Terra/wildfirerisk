@@ -63,9 +63,6 @@ def main():
             raise FileExistsError(FUEL_OUT)
         FUEL_OUT.unlink()
 
-##    if FUEL_TMP.exists():
-##        FUEL_TMP.unlink()
-
     # ----------------------------------------------
     # CLIP AND ALIGN SOURCE RASTER
     # ----------------------------------------------

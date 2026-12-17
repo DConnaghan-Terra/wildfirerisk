@@ -1,6 +1,6 @@
 # 6.	Stage 1: Identify fuels
 # This is provided as tiles of varying coverage and size but within the UK,
-# there is not one that covers all of Kent so firstly, merge relevant tiles
+# there is not one that covers all of uk so firstly, merge relevant tiles
 
 import sys
 import time
@@ -13,10 +13,9 @@ sys.path.insert(0, str(SCRI_DIR))
 import config
 
 # SOURCE AND OUTPUT
-#LCM_DIR = config.ORIG_DIR / "010102 Land cover" / "20261104"
-LCM_SRC = config.ACTI_DIR / "kent_fuel_reclass0-2_ras_ceh.tif"
+LCM_SRC = config.ACTI_DIR / "uk_fuel_reclass0-2_ras_ceh.tif"
 
-FIRE_OUT = config.RESU_DIR / "kent_firerisk_stage1_ras_copied.tif"
+FIRE_OUT = config.RESU_DIR / "uk_firerisk_stage1_ras_copied.tif"
 
 # --------------------------------------------------
 # MAIN PROCESS
@@ -43,7 +42,7 @@ def main():
 
     elapsed = time.perf_counter() - start_time
     print(f"Created: {FIRE_OUT.name}")
-    print("Stage 1: Completed successfully | Time: {elapsed:.1f} seconds\n")
+    print(f"Stage 1: Completed successfully | Time: {elapsed:.1f} seconds\n")
 
 # --------------------------------------------------
 # RUN SCRIPT

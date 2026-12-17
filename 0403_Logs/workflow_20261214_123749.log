@@ -1,0 +1,32 @@
+[2026-12-14 12:37:49] WORKFLOW STARTED
+[2026-12-14 12:37:49] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 12:37:49] Starting process: stage3_process.py
+
+GRASS PROVIDER DIAGNOSTICS:
+Provider ID: grass
+Provider name: GRASS
+Provider active: True
+Algorithm count: 0
+
+Provider methods:
+['Flag', 'FlagCompatibleWithVirtualRaster', 'FlagDeemphasiseSearchResults', 'Flags', 'addAlgorithm', 'algorithm', 'algorithms', 'algorithmsLoaded', 'blockSignals', 'canBeActivated', 'childEvent', 'children', 'connectNotify', 'customEvent', 'defaultPointCloudFileExtension', 'defaultRasterFileExtension', 'defaultVectorFileExtension', 'defaultVectorTileFileExtension', 'deleteLater', 'destroyed', 'disconnect', 'disconnectNotify', 'dumpObjectInfo', 'dumpObjectTree', 'dynamicPropertyNames', 'event', 'eventFilter', 'findChild', 'findChildren', 'flags', 'helpId', 'icon', 'id', 'inherits', 'installEventFilter', 'isActive', 'isSignalConnected', 'isSupportedOutputValue', 'isWidgetType', 'isWindowType', 'killTimer', 'load', 'loadAlgorithms', 'longName', 'metaObject', 'moveToThread', 'name', 'objectName', 'objectNameChanged', 'parent', 'parse_algorithms', 'property', 'pyqtConfigure', 'receivers', 'refreshAlgorithms', 'removeEventFilter', 'sender', 'senderSignalIndex', 'setObjectName', 'setParent', 'setProperty', 'signalsBlocked', 'startTimer', 'staticMetaObject', 'supportedOutputPointCloudLayerExtensions', 'supportedOutputRasterLayerExtensions', 'supportedOutputTableExtensions', 'supportedOutputVectorLayerExtensions', 'supportedOutputVectorTileLayerExtensions', 'supportsNonFileBasedOutput', 'svgIconPath', 'thread', 'timerEvent', 'tr', 'unload', 'versionInfo', 'warningMessage']
+
+Loaded algorithms:
+
+GRASS ENVIRONMENT:
+GISBASE = None
+PATH = C:\PROGRA~1\QGIS34~1.14\apps\qgis-ltr\bin;C:\PROGRA~1\QGIS34~1.14\apps\qt5\bin;C:\PROGRA~1\QGIS34~1.14\apps\Python312\Scripts;C:\PROGRA~1\QGIS34~1.14\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32\WBem
+PYTHONPATH = C:\PROGRA~1\QGIS34~1.14\apps\qgis-ltr\python;
+GRASS_PREFIX = None
+GRASS_ADDON_BASE = None
+
+GRASS INSTALLATION:
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage3_process.py", line 109, in <module>
+    print(f"GRASS_DIR exists: {GRASS_DIR.exists()}", flush=True)
+                               ^^^^^^^^^
+NameError: name 'GRASS_DIR' is not defined
+[2026-12-14 12:37:52] FAILED: stage3_process.py (exit code 1)
+[2026-12-14 12:37:52] Workflow stopped because a process failed.
+[2026-12-14 12:37:52] Failed processes: 1
+[2026-12-14 12:37:52] WORKFLOW COMPLETED WITH ERRORS

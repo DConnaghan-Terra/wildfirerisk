@@ -1,0 +1,18 @@
+[2026-12-14 11:57:03] WORKFLOW STARTED
+[2026-12-14 11:57:03] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 11:57:03] Starting process: stage2_process.py
+============================================================
+WILDFIRE RISK - STAGE 2
+============================================================
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 484, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 451, in main
+    check_input_files()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage2_process.py", line 78, in check_input_files
+    raise FileExistsError(
+FileExistsError: Temporary output already exists: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\uk_firerisk_stage2_ras_combined_temp.tif
+[2026-12-14 11:57:04] FAILED: stage2_process.py (exit code 1)
+[2026-12-14 11:57:04] Workflow stopped because a process failed.
+[2026-12-14 11:57:04] Failed processes: 1
+[2026-12-14 11:57:04] WORKFLOW COMPLETED WITH ERRORS

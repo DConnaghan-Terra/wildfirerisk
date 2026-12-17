@@ -1,0 +1,16 @@
+[2026-12-14 10:04:14] WORKFLOW STARTED
+[2026-12-14 10:04:14] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 10:04:14] Starting process: stage1_process.py
+
+STAGE 1: RASTER COPY
+--------------------------------------------------
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage1_process.py", line 52, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage1_process.py", line 31, in main
+    raise FileNotFoundError(f"Source raster not found: {LCM_SRC}")
+FileNotFoundError: Source raster not found: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0103_Active\uk_fuel_reclass0-2_ras_ceh.tif
+[2026-12-14 10:04:14] FAILED: stage1_process.py (exit code 1)
+[2026-12-14 10:04:14] Workflow stopped because a process failed.
+[2026-12-14 10:04:14] Failed processes: 1
+[2026-12-14 10:04:14] WORKFLOW COMPLETED WITH ERRORS

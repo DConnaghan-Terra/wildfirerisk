@@ -1,0 +1,19 @@
+[2026-12-17 09:46:29] WORKFLOW STARTED
+[2026-12-17 09:46:29] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-17 09:46:29] Starting process: stage5_process.py
+
+STAGE 5 RECLASSIFICATION
+--------------------------------------------------
+
+Processing: UK_firerisk_stage4-2001-20_ras_divide.tif
+Traceback (most recent call last):
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage5_process.py", line 117, in <module>
+    main()
+  File "E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\04_Scripts\wildfirerisk\0402_Processes\stage5_process.py", line 67, in main
+    valid = np.isfinite(data)
+            ^^^^^^^^^^^^^^^^^
+numpy.core._exceptions._ArrayMemoryError: Unable to allocate 5.88 GiB for an array with shape (104990, 60113) and data type bool
+[2026-12-17 09:49:59] FAILED: stage5_process.py (exit code 1)
+[2026-12-17 09:49:59] Workflow stopped because a process failed.
+[2026-12-17 09:49:59] Failed processes: 1
+[2026-12-17 09:49:59] WORKFLOW COMPLETED WITH ERRORS

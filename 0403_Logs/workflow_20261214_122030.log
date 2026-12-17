@@ -1,0 +1,11 @@
+[2026-12-14 12:20:30] WORKFLOW STARTED
+[2026-12-14 12:20:34] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 12:20:34] Starting process: stage3_process.py
+Application path not initialized
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Processing:     uk_firerisk_stage3p90-30m_ras_combined.tif
+Window size:    7
+Quantile:       0.9
+Running GRASS r.neighbors ...

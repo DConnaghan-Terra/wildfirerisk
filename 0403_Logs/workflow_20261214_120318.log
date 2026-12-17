@@ -1,0 +1,234 @@
+[2026-12-14 12:03:18] WORKFLOW STARTED
+[2026-12-14 12:03:18] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 12:03:18] Starting process: stage2_process.py
+============================================================
+WILDFIRE RISK - STAGE 2
+============================================================
+Removing previous temporary output: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\uk_firerisk_stage2_ras_combined_temp.tif
+
+Reference raster:
+Dimensions: 60113 x 104990
+Geotransform: (54000.0, 10.0, 0.0, 1057200.0, 0.0, -10.0)
+
+Preparing cropped land-cover raster...
+Land-cover crop complete.
+
+Calculating Stage 2...
+Progress: 118/24308 blocks (0.5%) | Elapsed: 0.0 minutes
+Progress: 236/24308 blocks (1.0%) | Elapsed: 0.0 minutes
+Progress: 354/24308 blocks (1.5%) | Elapsed: 0.1 minutes
+Progress: 472/24308 blocks (1.9%) | Elapsed: 0.1 minutes
+Progress: 590/24308 blocks (2.4%) | Elapsed: 0.1 minutes
+Progress: 708/24308 blocks (2.9%) | Elapsed: 0.1 minutes
+Progress: 826/24308 blocks (3.4%) | Elapsed: 0.2 minutes
+Progress: 944/24308 blocks (3.9%) | Elapsed: 0.2 minutes
+Progress: 1062/24308 blocks (4.4%) | Elapsed: 0.2 minutes
+Progress: 1180/24308 blocks (4.9%) | Elapsed: 0.2 minutes
+Progress: 1298/24308 blocks (5.3%) | Elapsed: 0.2 minutes
+Progress: 1416/24308 blocks (5.8%) | Elapsed: 0.3 minutes
+Progress: 1534/24308 blocks (6.3%) | Elapsed: 0.3 minutes
+Progress: 1652/24308 blocks (6.8%) | Elapsed: 0.3 minutes
+Progress: 1770/24308 blocks (7.3%) | Elapsed: 0.3 minutes
+Progress: 1888/24308 blocks (7.8%) | Elapsed: 0.4 minutes
+Progress: 2006/24308 blocks (8.3%) | Elapsed: 0.4 minutes
+Progress: 2124/24308 blocks (8.7%) | Elapsed: 0.4 minutes
+Progress: 2242/24308 blocks (9.2%) | Elapsed: 0.4 minutes
+Progress: 2360/24308 blocks (9.7%) | Elapsed: 0.5 minutes
+Progress: 2478/24308 blocks (10.2%) | Elapsed: 0.5 minutes
+Progress: 2596/24308 blocks (10.7%) | Elapsed: 0.5 minutes
+Progress: 2714/24308 blocks (11.2%) | Elapsed: 0.5 minutes
+Progress: 2832/24308 blocks (11.7%) | Elapsed: 0.6 minutes
+Progress: 2950/24308 blocks (12.1%) | Elapsed: 0.6 minutes
+Progress: 3068/24308 blocks (12.6%) | Elapsed: 0.6 minutes
+Progress: 3186/24308 blocks (13.1%) | Elapsed: 0.6 minutes
+Progress: 3304/24308 blocks (13.6%) | Elapsed: 0.7 minutes
+Progress: 3422/24308 blocks (14.1%) | Elapsed: 0.7 minutes
+Progress: 3540/24308 blocks (14.6%) | Elapsed: 0.7 minutes
+Progress: 3658/24308 blocks (15.0%) | Elapsed: 0.7 minutes
+Progress: 3776/24308 blocks (15.5%) | Elapsed: 0.8 minutes
+Progress: 3894/24308 blocks (16.0%) | Elapsed: 0.8 minutes
+Progress: 4012/24308 blocks (16.5%) | Elapsed: 0.8 minutes
+Progress: 4130/24308 blocks (17.0%) | Elapsed: 0.8 minutes
+Progress: 4248/24308 blocks (17.5%) | Elapsed: 0.9 minutes
+Progress: 4366/24308 blocks (18.0%) | Elapsed: 0.9 minutes
+Progress: 4484/24308 blocks (18.4%) | Elapsed: 0.9 minutes
+Progress: 4602/24308 blocks (18.9%) | Elapsed: 0.9 minutes
+Progress: 4720/24308 blocks (19.4%) | Elapsed: 1.0 minutes
+Progress: 4838/24308 blocks (19.9%) | Elapsed: 1.0 minutes
+Progress: 4956/24308 blocks (20.4%) | Elapsed: 1.0 minutes
+Progress: 5074/24308 blocks (20.9%) | Elapsed: 1.1 minutes
+Progress: 5192/24308 blocks (21.4%) | Elapsed: 1.1 minutes
+Progress: 5310/24308 blocks (21.8%) | Elapsed: 1.1 minutes
+Progress: 5428/24308 blocks (22.3%) | Elapsed: 1.1 minutes
+Progress: 5546/24308 blocks (22.8%) | Elapsed: 1.2 minutes
+Progress: 5664/24308 blocks (23.3%) | Elapsed: 1.2 minutes
+Progress: 5782/24308 blocks (23.8%) | Elapsed: 1.2 minutes
+Progress: 5900/24308 blocks (24.3%) | Elapsed: 1.3 minutes
+Progress: 6018/24308 blocks (24.8%) | Elapsed: 1.3 minutes
+Progress: 6136/24308 blocks (25.2%) | Elapsed: 1.3 minutes
+Progress: 6254/24308 blocks (25.7%) | Elapsed: 1.3 minutes
+Progress: 6372/24308 blocks (26.2%) | Elapsed: 1.4 minutes
+Progress: 6490/24308 blocks (26.7%) | Elapsed: 1.4 minutes
+Progress: 6608/24308 blocks (27.2%) | Elapsed: 1.4 minutes
+Progress: 6726/24308 blocks (27.7%) | Elapsed: 1.5 minutes
+Progress: 6844/24308 blocks (28.2%) | Elapsed: 1.5 minutes
+Progress: 6962/24308 blocks (28.6%) | Elapsed: 1.5 minutes
+Progress: 7080/24308 blocks (29.1%) | Elapsed: 1.5 minutes
+Progress: 7198/24308 blocks (29.6%) | Elapsed: 1.6 minutes
+Progress: 7316/24308 blocks (30.1%) | Elapsed: 1.6 minutes
+Progress: 7434/24308 blocks (30.6%) | Elapsed: 1.6 minutes
+Progress: 7552/24308 blocks (31.1%) | Elapsed: 1.6 minutes
+Progress: 7670/24308 blocks (31.6%) | Elapsed: 1.7 minutes
+Progress: 7788/24308 blocks (32.0%) | Elapsed: 1.7 minutes
+Progress: 7906/24308 blocks (32.5%) | Elapsed: 1.7 minutes
+Progress: 8024/24308 blocks (33.0%) | Elapsed: 1.8 minutes
+Progress: 8142/24308 blocks (33.5%) | Elapsed: 1.8 minutes
+Progress: 8260/24308 blocks (34.0%) | Elapsed: 1.8 minutes
+Progress: 8378/24308 blocks (34.5%) | Elapsed: 1.8 minutes
+Progress: 8496/24308 blocks (35.0%) | Elapsed: 1.9 minutes
+Progress: 8614/24308 blocks (35.4%) | Elapsed: 1.9 minutes
+Progress: 8732/24308 blocks (35.9%) | Elapsed: 1.9 minutes
+Progress: 8850/24308 blocks (36.4%) | Elapsed: 1.9 minutes
+Progress: 8968/24308 blocks (36.9%) | Elapsed: 2.0 minutes
+Progress: 9086/24308 blocks (37.4%) | Elapsed: 2.0 minutes
+Progress: 9204/24308 blocks (37.9%) | Elapsed: 2.0 minutes
+Progress: 9322/24308 blocks (38.3%) | Elapsed: 2.1 minutes
+Progress: 9440/24308 blocks (38.8%) | Elapsed: 2.1 minutes
+Progress: 9558/24308 blocks (39.3%) | Elapsed: 2.1 minutes
+Progress: 9676/24308 blocks (39.8%) | Elapsed: 2.1 minutes
+Progress: 9794/24308 blocks (40.3%) | Elapsed: 2.2 minutes
+Progress: 9912/24308 blocks (40.8%) | Elapsed: 2.2 minutes
+Progress: 10030/24308 blocks (41.3%) | Elapsed: 2.2 minutes
+Progress: 10148/24308 blocks (41.7%) | Elapsed: 2.3 minutes
+Progress: 10266/24308 blocks (42.2%) | Elapsed: 2.3 minutes
+Progress: 10384/24308 blocks (42.7%) | Elapsed: 2.3 minutes
+Progress: 10502/24308 blocks (43.2%) | Elapsed: 2.3 minutes
+Progress: 10620/24308 blocks (43.7%) | Elapsed: 2.4 minutes
+Progress: 10738/24308 blocks (44.2%) | Elapsed: 2.4 minutes
+Progress: 10856/24308 blocks (44.7%) | Elapsed: 2.4 minutes
+Progress: 10974/24308 blocks (45.1%) | Elapsed: 2.4 minutes
+Progress: 11092/24308 blocks (45.6%) | Elapsed: 2.5 minutes
+Progress: 11210/24308 blocks (46.1%) | Elapsed: 2.5 minutes
+Progress: 11328/24308 blocks (46.6%) | Elapsed: 2.5 minutes
+Progress: 11446/24308 blocks (47.1%) | Elapsed: 2.5 minutes
+Progress: 11564/24308 blocks (47.6%) | Elapsed: 2.6 minutes
+Progress: 11682/24308 blocks (48.1%) | Elapsed: 2.6 minutes
+Progress: 11800/24308 blocks (48.5%) | Elapsed: 2.6 minutes
+Progress: 11918/24308 blocks (49.0%) | Elapsed: 2.7 minutes
+Progress: 12036/24308 blocks (49.5%) | Elapsed: 2.7 minutes
+Progress: 12154/24308 blocks (50.0%) | Elapsed: 2.7 minutes
+Progress: 12272/24308 blocks (50.5%) | Elapsed: 2.7 minutes
+Progress: 12390/24308 blocks (51.0%) | Elapsed: 2.8 minutes
+Progress: 12508/24308 blocks (51.5%) | Elapsed: 2.8 minutes
+Progress: 12626/24308 blocks (51.9%) | Elapsed: 2.8 minutes
+Progress: 12744/24308 blocks (52.4%) | Elapsed: 2.9 minutes
+Progress: 12862/24308 blocks (52.9%) | Elapsed: 2.9 minutes
+Progress: 12980/24308 blocks (53.4%) | Elapsed: 2.9 minutes
+Progress: 13098/24308 blocks (53.9%) | Elapsed: 2.9 minutes
+Progress: 13216/24308 blocks (54.4%) | Elapsed: 3.0 minutes
+Progress: 13334/24308 blocks (54.9%) | Elapsed: 3.0 minutes
+Progress: 13452/24308 blocks (55.3%) | Elapsed: 3.0 minutes
+Progress: 13570/24308 blocks (55.8%) | Elapsed: 3.0 minutes
+Progress: 13688/24308 blocks (56.3%) | Elapsed: 3.1 minutes
+Progress: 13806/24308 blocks (56.8%) | Elapsed: 3.1 minutes
+Progress: 13924/24308 blocks (57.3%) | Elapsed: 3.1 minutes
+Progress: 14042/24308 blocks (57.8%) | Elapsed: 3.1 minutes
+Progress: 14160/24308 blocks (58.3%) | Elapsed: 3.2 minutes
+Progress: 14278/24308 blocks (58.7%) | Elapsed: 3.2 minutes
+Progress: 14396/24308 blocks (59.2%) | Elapsed: 3.2 minutes
+Progress: 14514/24308 blocks (59.7%) | Elapsed: 3.3 minutes
+Progress: 14632/24308 blocks (60.2%) | Elapsed: 3.3 minutes
+Progress: 14750/24308 blocks (60.7%) | Elapsed: 3.3 minutes
+Progress: 14868/24308 blocks (61.2%) | Elapsed: 3.3 minutes
+Progress: 14986/24308 blocks (61.7%) | Elapsed: 3.4 minutes
+Progress: 15104/24308 blocks (62.1%) | Elapsed: 3.4 minutes
+Progress: 15222/24308 blocks (62.6%) | Elapsed: 3.4 minutes
+Progress: 15340/24308 blocks (63.1%) | Elapsed: 3.5 minutes
+Progress: 15458/24308 blocks (63.6%) | Elapsed: 3.5 minutes
+Progress: 15576/24308 blocks (64.1%) | Elapsed: 3.5 minutes
+Progress: 15694/24308 blocks (64.6%) | Elapsed: 3.6 minutes
+Progress: 15812/24308 blocks (65.0%) | Elapsed: 3.6 minutes
+Progress: 15930/24308 blocks (65.5%) | Elapsed: 3.6 minutes
+Progress: 16048/24308 blocks (66.0%) | Elapsed: 3.7 minutes
+Progress: 16166/24308 blocks (66.5%) | Elapsed: 3.7 minutes
+Progress: 16284/24308 blocks (67.0%) | Elapsed: 3.7 minutes
+Progress: 16402/24308 blocks (67.5%) | Elapsed: 3.7 minutes
+Progress: 16520/24308 blocks (68.0%) | Elapsed: 3.8 minutes
+Progress: 16638/24308 blocks (68.4%) | Elapsed: 3.8 minutes
+Progress: 16756/24308 blocks (68.9%) | Elapsed: 3.8 minutes
+Progress: 16874/24308 blocks (69.4%) | Elapsed: 3.9 minutes
+Progress: 16992/24308 blocks (69.9%) | Elapsed: 3.9 minutes
+Progress: 17110/24308 blocks (70.4%) | Elapsed: 3.9 minutes
+Progress: 17228/24308 blocks (70.9%) | Elapsed: 4.0 minutes
+Progress: 17346/24308 blocks (71.4%) | Elapsed: 4.0 minutes
+Progress: 17464/24308 blocks (71.8%) | Elapsed: 4.1 minutes
+Progress: 17582/24308 blocks (72.3%) | Elapsed: 4.1 minutes
+Progress: 17700/24308 blocks (72.8%) | Elapsed: 4.1 minutes
+Progress: 17818/24308 blocks (73.3%) | Elapsed: 4.2 minutes
+Progress: 17936/24308 blocks (73.8%) | Elapsed: 4.2 minutes
+Progress: 18054/24308 blocks (74.3%) | Elapsed: 4.2 minutes
+Progress: 18172/24308 blocks (74.8%) | Elapsed: 4.3 minutes
+Progress: 18290/24308 blocks (75.2%) | Elapsed: 4.3 minutes
+Progress: 18408/24308 blocks (75.7%) | Elapsed: 4.3 minutes
+Progress: 18526/24308 blocks (76.2%) | Elapsed: 4.4 minutes
+Progress: 18644/24308 blocks (76.7%) | Elapsed: 4.4 minutes
+Progress: 18762/24308 blocks (77.2%) | Elapsed: 4.4 minutes
+Progress: 18880/24308 blocks (77.7%) | Elapsed: 4.5 minutes
+Progress: 18998/24308 blocks (78.2%) | Elapsed: 4.5 minutes
+Progress: 19116/24308 blocks (78.6%) | Elapsed: 4.6 minutes
+Progress: 19234/24308 blocks (79.1%) | Elapsed: 4.6 minutes
+Progress: 19352/24308 blocks (79.6%) | Elapsed: 4.6 minutes
+Progress: 19470/24308 blocks (80.1%) | Elapsed: 4.7 minutes
+Progress: 19588/24308 blocks (80.6%) | Elapsed: 4.7 minutes
+Progress: 19706/24308 blocks (81.1%) | Elapsed: 4.7 minutes
+Progress: 19824/24308 blocks (81.6%) | Elapsed: 4.8 minutes
+Progress: 19942/24308 blocks (82.0%) | Elapsed: 4.8 minutes
+Progress: 20060/24308 blocks (82.5%) | Elapsed: 4.9 minutes
+Progress: 20178/24308 blocks (83.0%) | Elapsed: 4.9 minutes
+Progress: 20296/24308 blocks (83.5%) | Elapsed: 4.9 minutes
+Progress: 20414/24308 blocks (84.0%) | Elapsed: 5.0 minutes
+Progress: 20532/24308 blocks (84.5%) | Elapsed: 5.0 minutes
+Progress: 20650/24308 blocks (85.0%) | Elapsed: 5.0 minutes
+Progress: 20768/24308 blocks (85.4%) | Elapsed: 5.1 minutes
+Progress: 20886/24308 blocks (85.9%) | Elapsed: 5.1 minutes
+Progress: 21004/24308 blocks (86.4%) | Elapsed: 5.1 minutes
+Progress: 21122/24308 blocks (86.9%) | Elapsed: 5.2 minutes
+Progress: 21240/24308 blocks (87.4%) | Elapsed: 5.2 minutes
+Progress: 21358/24308 blocks (87.9%) | Elapsed: 5.3 minutes
+Progress: 21476/24308 blocks (88.3%) | Elapsed: 5.3 minutes
+Progress: 21594/24308 blocks (88.8%) | Elapsed: 5.4 minutes
+Progress: 21712/24308 blocks (89.3%) | Elapsed: 5.4 minutes
+Progress: 21830/24308 blocks (89.8%) | Elapsed: 5.5 minutes
+Progress: 21948/24308 blocks (90.3%) | Elapsed: 5.5 minutes
+Progress: 22066/24308 blocks (90.8%) | Elapsed: 5.6 minutes
+Progress: 22184/24308 blocks (91.3%) | Elapsed: 5.6 minutes
+Progress: 22302/24308 blocks (91.7%) | Elapsed: 5.6 minutes
+Progress: 22420/24308 blocks (92.2%) | Elapsed: 5.7 minutes
+Progress: 22538/24308 blocks (92.7%) | Elapsed: 5.7 minutes
+Progress: 22656/24308 blocks (93.2%) | Elapsed: 5.7 minutes
+Progress: 22774/24308 blocks (93.7%) | Elapsed: 5.8 minutes
+Progress: 22892/24308 blocks (94.2%) | Elapsed: 5.8 minutes
+Progress: 23010/24308 blocks (94.7%) | Elapsed: 5.8 minutes
+Progress: 23128/24308 blocks (95.1%) | Elapsed: 5.9 minutes
+Progress: 23246/24308 blocks (95.6%) | Elapsed: 5.9 minutes
+Progress: 23364/24308 blocks (96.1%) | Elapsed: 5.9 minutes
+Progress: 23482/24308 blocks (96.6%) | Elapsed: 6.0 minutes
+Progress: 23600/24308 blocks (97.1%) | Elapsed: 6.0 minutes
+Progress: 23718/24308 blocks (97.6%) | Elapsed: 6.0 minutes
+Progress: 23836/24308 blocks (98.1%) | Elapsed: 6.1 minutes
+Progress: 23954/24308 blocks (98.5%) | Elapsed: 6.1 minutes
+Progress: 24072/24308 blocks (99.0%) | Elapsed: 6.1 minutes
+Progress: 24190/24308 blocks (99.5%) | Elapsed: 6.1 minutes
+Progress: 24308/24308 blocks (100.0%) | Elapsed: 6.2 minutes
+
+Stage 2 calculation complete in 6.17 minutes.
+
+Validating Stage 2 output...
+
+Stage 2 output created successfully:
+E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk\01_Data\0104_Results\uk_firerisk_stage2_ras_combined.tif
+
+Total Stage 2 runtime: 8.12 minutes.
+[2026-12-14 12:11:26] SUCCESS: stage2_process.py
+[2026-12-14 12:11:26] Failed processes: 0
+[2026-12-14 12:11:26] WORKFLOW COMPLETED SUCCESSFULLY

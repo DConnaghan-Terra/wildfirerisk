@@ -1,0 +1,663 @@
+[2026-12-14 12:38:26] WORKFLOW STARTED
+[2026-12-14 12:38:26] Project: E:\Complete_Archive\01_Employment\02_Employers\21_TerraIQ\202610_Fire_Risk
+[2026-12-14 12:38:26] Starting process: stage3_process.py
+
+GRASS PROVIDER DIAGNOSTICS:
+Provider ID: grass
+Provider name: GRASS
+Provider active: True
+Algorithm count: 307
+
+Provider methods:
+['Flag', 'FlagCompatibleWithVirtualRaster', 'FlagDeemphasiseSearchResults', 'Flags', 'addAlgorithm', 'algorithm', 'algorithms', 'algorithmsLoaded', 'blockSignals', 'canBeActivated', 'childEvent', 'children', 'connectNotify', 'customEvent', 'defaultPointCloudFileExtension', 'defaultRasterFileExtension', 'defaultVectorFileExtension', 'defaultVectorTileFileExtension', 'deleteLater', 'destroyed', 'disconnect', 'disconnectNotify', 'dumpObjectInfo', 'dumpObjectTree', 'dynamicPropertyNames', 'event', 'eventFilter', 'findChild', 'findChildren', 'flags', 'helpId', 'icon', 'id', 'inherits', 'installEventFilter', 'isActive', 'isSignalConnected', 'isSupportedOutputValue', 'isWidgetType', 'isWindowType', 'killTimer', 'load', 'loadAlgorithms', 'longName', 'metaObject', 'moveToThread', 'name', 'objectName', 'objectNameChanged', 'parent', 'parse_algorithms', 'property', 'pyqtConfigure', 'receivers', 'refreshAlgorithms', 'removeEventFilter', 'sender', 'senderSignalIndex', 'setObjectName', 'setParent', 'setProperty', 'signalsBlocked', 'startTimer', 'staticMetaObject', 'supportedOutputPointCloudLayerExtensions', 'supportedOutputRasterLayerExtensions', 'supportedOutputTableExtensions', 'supportedOutputVectorLayerExtensions', 'supportedOutputVectorTileLayerExtensions', 'supportsNonFileBasedOutput', 'svgIconPath', 'thread', 'timerEvent', 'tr', 'unload', 'versionInfo', 'warningMessage']
+
+Loaded algorithms:
+grass:g.extension.list | g.extension.list
+grass:g.extension.manage | g.extension.manage
+grass:g.version | g.version
+grass:i.albedo | i.albedo
+grass:i.aster.toar | i.aster.toar
+grass:i.atcorr | i.atcorr
+grass:i.biomass | i.biomass
+grass:i.cca | i.cca
+grass:i.cluster | i.cluster
+grass:i.colors.enhance | i.colors.enhance
+grass:i.eb.eta | i.eb.eta
+grass:i.eb.evapfr | i.eb.evapfr
+grass:i.eb.hsebal01.coords | i.eb.hsebal01.coords
+grass:i.eb.netrad | i.eb.netrad
+grass:i.eb.soilheatflux | i.eb.soilheatflux
+grass:i.emissivity | i.emissivity
+grass:i.evapo.mh | i.evapo.mh
+grass:i.evapo.pm | i.evapo.pm
+grass:i.evapo.pt | i.evapo.pt
+grass:i.evapo.time | i.evapo.time
+grass:i.fft | i.fft
+grass:i.gensig | i.gensig
+grass:i.gensigset | i.gensigset
+grass:i.group | i.group
+grass:i.his.rgb | i.his.rgb
+grass:i.ifft | i.ifft
+grass:i.image.mosaic | i.image.mosaic
+grass:i.in.spotvgt | i.in.spotvgt
+grass:i.landsat.acca | i.landsat.acca
+grass:i.landsat.toar | i.landsat.toar
+grass:i.maxlik | i.maxlik
+grass:i.modis.qc | i.modis.qc
+grass:i.oif | i.oif
+grass:i.pansharpen | i.pansharpen
+grass:i.pca | i.pca
+grass:i.rgb.his | i.rgb.his
+grass:i.segment | i.segment
+grass:i.smap | i.smap
+grass:i.tasscap | i.tasscap
+grass:i.topo.coor.ill | i.topo.coor.ill
+grass:i.topo.corr | i.topo.corr
+grass:i.vi | i.vi
+grass:i.zc | i.zc
+grass:m.cogo | m.cogo
+grass:nviz | nviz
+grass:r.basins.fill | r.basins.fill
+grass:r.blend.combine | r.blend.combine
+grass:r.blend.rgb | r.blend.rgb
+grass:r.buffer | r.buffer
+grass:r.buffer.lowmem | r.buffer.lowmem
+grass:r.carve | r.carve
+grass:r.category | r.category
+grass:r.category.out | r.category.out
+grass:r.circle | r.circle
+grass:r.clump | r.clump
+grass:r.coin | r.coin
+grass:r.colors | r.colors
+grass:r.colors.out | r.colors.out
+grass:r.colors.stddev | r.colors.stddev
+grass:r.composite | r.composite
+grass:r.contour | r.contour
+grass:r.cost | r.cost
+grass:r.covar | r.covar
+grass:r.cross | r.cross
+grass:r.describe | r.describe
+grass:r.distance | r.distance
+grass:r.drain | r.drain
+grass:r.fill.dir | r.fill.dir
+grass:r.fill.stats | r.fill.stats
+grass:r.fillnulls | r.fillnulls
+grass:r.flow | r.flow
+grass:r.geomorphon | r.geomorphon
+grass:r.grow | r.grow
+grass:r.grow.distance | r.grow.distance
+grass:r.gwflow | r.gwflow
+grass:r.his | r.his
+grass:r.horizon | r.horizon
+grass:r.horizon.height | r.horizon.height
+grass:r.in.lidar | r.in.lidar
+grass:r.in.lidar.info | r.in.lidar.info
+grass:r.info | r.info
+grass:r.kappa | r.kappa
+grass:r.lake | r.lake
+grass:r.latlong | r.latlong
+grass:r.li.cwed | r.li.cwed
+grass:r.li.cwed.ascii | r.li.cwed.ascii
+grass:r.li.dominance | r.li.dominance
+grass:r.li.dominance.ascii | r.li.dominance.ascii
+grass:r.li.edgedensity | r.li.edgedensity
+grass:r.li.edgedensity.ascii | r.li.edgedensity.ascii
+grass:r.li.mpa | r.li.mpa
+grass:r.li.mpa.ascii | r.li.mpa.ascii
+grass:r.li.mps | r.li.mps
+grass:r.li.mps.ascii | r.li.mps.ascii
+grass:r.li.padcv | r.li.padcv
+grass:r.li.padcv.ascii | r.li.padcv.ascii
+grass:r.li.padrange | r.li.padrange
+grass:r.li.padrange.ascii | r.li.padrange.ascii
+grass:r.li.padsd | r.li.padsd
+grass:r.li.padsd.ascii | r.li.padsd.ascii
+grass:r.li.patchdensity | r.li.patchdensity
+grass:r.li.patchdensity.ascii | r.li.patchdensity.ascii
+grass:r.li.patchnum | r.li.patchnum
+grass:r.li.patchnum.ascii | r.li.patchnum.ascii
+grass:r.li.pielou | r.li.pielou
+grass:r.li.pielou.ascii | r.li.pielou.ascii
+grass:r.li.renyi | r.li.renyi
+grass:r.li.renyi.ascii | r.li.renyi.ascii
+grass:r.li.richness | r.li.richness
+grass:r.li.richness.ascii | r.li.richness.ascii
+grass:r.li.shannon | r.li.shannon
+grass:r.li.shannon.ascii | r.li.shannon.ascii
+grass:r.li.shape | r.li.shape
+grass:r.li.shape.ascii | r.li.shape.ascii
+grass:r.li.simpson | r.li.simpson
+grass:r.li.simpson.ascii | r.li.simpson.ascii
+grass:r.mapcalc.simple | r.mapcalc.simple
+grass:r.mask.rast | r.mask.rast
+grass:r.mask.vect | r.mask.vect
+grass:r.mfilter | r.mfilter
+grass:r.mode | r.mode
+grass:r.neighbors | r.neighbors
+grass:r.null | r.null
+grass:r.out.ascii | r.out.ascii
+grass:r.out.gridatb | r.out.gridatb
+grass:r.out.mat | r.out.mat
+grass:r.out.mpeg | r.out.mpeg
+grass:r.out.png | r.out.png
+grass:r.out.pov | r.out.pov
+grass:r.out.ppm | r.out.ppm
+grass:r.out.ppm3 | r.out.ppm3
+grass:r.out.vrml | r.out.vrml
+grass:r.out.vtk | r.out.vtk
+grass:r.out.xyz | r.out.xyz
+grass:r.param.scale | r.param.scale
+grass:r.patch | r.patch
+grass:r.path | r.path
+grass:r.path.coordinate.txt | r.path.coordinate.txt
+grass:r.plane | r.plane
+grass:r.profile | r.profile
+grass:r.proj | r.proj
+grass:r.quant | r.quant
+grass:r.quantile | r.quantile
+grass:r.quantile.plain | r.quantile.plain
+grass:r.random | r.random
+grass:r.random.cells | r.random.cells
+grass:r.random.surface | r.random.surface
+grass:r.reclass | r.reclass
+grass:r.reclass.area | r.reclass.area
+grass:r.recode | r.recode
+grass:r.regression.line | r.regression.line
+grass:r.regression.multi | r.regression.multi
+grass:r.relief | r.relief
+grass:r.relief.scaling | r.relief.scaling
+grass:r.report | r.report
+grass:r.resamp.bspline | r.resamp.bspline
+grass:r.resamp.filter | r.resamp.filter
+grass:r.resamp.interp | r.resamp.interp
+grass:r.resamp.rst | r.resamp.rst
+grass:r.resamp.stats | r.resamp.stats
+grass:r.resample | r.resample
+grass:r.rescale | r.rescale
+grass:r.rescale.eq | r.rescale.eq
+grass:r.rgb | r.rgb
+grass:r.ros | r.ros
+grass:r.series | r.series
+grass:r.series.accumulate | r.series.accumulate
+grass:r.series.interp | r.series.interp
+grass:r.shade | r.shade
+grass:r.sim.sediment | r.sim.sediment
+grass:r.sim.water | r.sim.water
+grass:r.slope.aspect | r.slope.aspect
+grass:r.solute.transport | r.solute.transport
+grass:r.spread | r.spread
+grass:r.spreadpath | r.spreadpath
+grass:r.statistics | r.statistics
+grass:r.stats | r.stats
+grass:r.stats.quantile.out | r.stats.quantile.out
+grass:r.stats.quantile.rast | r.stats.quantile.rast
+grass:r.stats.zonal | r.stats.zonal
+grass:r.stream.extract | r.stream.extract
+grass:r.sun.incidout | r.sun.incidout
+grass:r.sun.insoltime | r.sun.insoltime
+grass:r.sunhours | r.sunhours
+grass:r.sunmask.datetime | r.sunmask.datetime
+grass:r.sunmask.position | r.sunmask.position
+grass:r.surf.area | r.surf.area
+grass:r.surf.contour | r.surf.contour
+grass:r.surf.fractal | r.surf.fractal
+grass:r.surf.gauss | r.surf.gauss
+grass:r.surf.idw | r.surf.idw
+grass:r.surf.random | r.surf.random
+grass:r.terraflow | r.terraflow
+grass:r.texture | r.texture
+grass:r.thin | r.thin
+grass:r.tile | r.tile
+grass:r.tileset | r.tileset
+grass:r.to.vect | r.to.vect
+grass:r.topidx | r.topidx
+grass:r.topmodel | r.topmodel
+grass:r.topmodel.topidxstats | r.topmodel.topidxstats
+grass:r.transect | r.transect
+grass:r.univar | r.univar
+grass:r.uslek | r.uslek
+grass:r.usler | r.usler
+grass:r.viewshed | r.viewshed
+grass:r.volume | r.volume
+grass:r.walk.coords | r.walk.coords
+grass:r.walk.points | r.walk.points
+grass:r.walk.rast | r.walk.rast
+grass:r.water.outlet | r.water.outlet
+grass:r.watershed | r.watershed
+grass:r.what.color | r.what.color
+grass:r.what.coords | r.what.coords
+grass:r.what.points | r.what.points
+grass:v.buffer | v.buffer
+grass:v.build.check | v.build.check
+grass:v.build.polylines | v.build.polylines
+grass:v.class | v.class
+grass:v.clean | v.clean
+grass:v.cluster | v.cluster
+grass:v.db.select | v.db.select
+grass:v.decimate | v.decimate
+grass:v.delaunay | v.delaunay
+grass:v.dissolve | v.dissolve
+grass:v.distance | v.distance
+grass:v.drape | v.drape
+grass:v.edit | v.edit
+grass:v.extract | v.extract
+grass:v.extrude | v.extrude
+grass:v.generalize | v.generalize
+grass:v.hull | v.hull
+grass:v.in.ascii | v.in.ascii
+grass:v.in.dxf | v.in.dxf
+grass:v.in.e00 | v.in.e00
+grass:v.in.geonames | v.in.geonames
+grass:v.in.lidar | v.in.lidar
+grass:v.in.lines | v.in.lines
+grass:v.in.mapgen | v.in.mapgen
+grass:v.in.wfs | v.in.wfs
+grass:v.info | v.info
+grass:v.kcv | v.kcv
+grass:v.kernel.rast | v.kernel.rast
+grass:v.kernel.vector | v.kernel.vector
+grass:v.lidar.correction | v.lidar.correction
+grass:v.lidar.edgedetection | v.lidar.edgedetection
+grass:v.lidar.growing | v.lidar.growing
+grass:v.mkgrid | v.mkgrid
+grass:v.neighbors | v.neighbors
+grass:v.net | v.net
+grass:v.net.alloc | v.net.alloc
+grass:v.net.allpairs | v.net.allpairs
+grass:v.net.bridge | v.net.bridge
+grass:v.net.centrality | v.net.centrality
+grass:v.net.components | v.net.components
+grass:v.net.connectivity | v.net.connectivity
+grass:v.net.distance | v.net.distance
+grass:v.net.flow | v.net.flow
+grass:v.net.iso | v.net.iso
+grass:v.net.nreport | v.net.nreport
+grass:v.net.path | v.net.path
+grass:v.net.report | v.net.report
+grass:v.net.salesman | v.net.salesman
+grass:v.net.spanningtree | v.net.spanningtree
+grass:v.net.steiner | v.net.steiner
+grass:v.net.timetable | v.net.timetable
+grass:v.net.visibility | v.net.visibility
+grass:v.normal | v.normal
+grass:v.out.ascii | v.out.ascii
+grass:v.out.dxf | v.out.dxf
+grass:v.out.postgis | v.out.postgis
+grass:v.out.pov | v.out.pov
+grass:v.out.svg | v.out.svg
+grass:v.out.vtk | v.out.vtk
+grass:v.outlier | v.outlier
+grass:v.overlay | v.overlay
+grass:v.pack | v.pack
+grass:v.parallel | v.parallel
+grass:v.patch | v.patch
+grass:v.perturb | v.perturb
+grass:v.proj | v.proj
+grass:v.qcount | v.qcount
+grass:v.random | v.random
+grass:v.rast.stats | v.rast.stats
+grass:v.reclass | v.reclass
+grass:v.rectify | v.rectify
+grass:v.report | v.report
+grass:v.sample | v.sample
+grass:v.segment | v.segment
+grass:v.select | v.select
+grass:v.split | v.split
+grass:v.surf.bspline | v.surf.bspline
+grass:v.surf.idw | v.surf.idw
+grass:v.surf.rst | v.surf.rst
+grass:v.surf.rst.cvdev | v.surf.rst.cvdev
+grass:v.to.3d | v.to.3d
+grass:v.to.lines | v.to.lines
+grass:v.to.points | v.to.points
+grass:v.to.rast | v.to.rast
+grass:v.transform | v.transform
+grass:v.type | v.type
+grass:v.univar | v.univar
+grass:v.vect.stats | v.vect.stats
+grass:v.voronoi | v.voronoi
+grass:v.voronoi.skeleton | v.voronoi.skeleton
+grass:v.what.rast | v.what.rast
+grass:v.what.vect | v.what.vect
+
+GRASS ENVIRONMENT:
+GISBASE = C:\Program Files\QGIS 3.40.14\apps\grass\grass84
+PATH = C:\Program Files\QGIS 3.40.14\apps\qgis-ltr\bin;C:\Program Files\QGIS 3.40.14\apps\grass\grass84\lib;C:\Program Files\QGIS 3.40.14\apps\grass\grass84\bin;C:\PROGRA~1\QGIS34~1.14\apps\qgis-ltr\bin;C:\PROGRA~1\QGIS34~1.14\apps\qt5\bin;C:\PROGRA~1\QGIS34~1.14\apps\Python312\Scripts;C:\PROGRA~1\QGIS34~1.14\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32\WBem
+PYTHONPATH = C:\PROGRA~1\QGIS34~1.14\apps\qgis-ltr\python;
+GRASS_PREFIX = None
+GRASS_ADDON_BASE = None
+
+GRASS INSTALLATION:
+GRASS_DIR exists: True
+GRASS_DIR: C:\Program Files\QGIS 3.40.14\apps\grass\grass84
+Registering GRASS Processing provider...
+
+REGISTERED PROCESSING PROVIDERS:
+Provider: 3d | Active: True
+Provider: gdal | Active: True
+Provider: grass | Active: True
+Provider: model | Active: True
+Provider: native | Active: True
+Provider: project | Active: True
+Provider: qgis | Active: True
+Provider: script | Active: True
+
+GRASS-RELATED ALGORITHMS:
+gdal:gridinversedistancenearestneighbor
+gdal:gridnearestneighbor
+grass:g.extension.list
+grass:g.extension.manage
+grass:g.version
+grass:i.albedo
+grass:i.aster.toar
+grass:i.atcorr
+grass:i.biomass
+grass:i.cca
+grass:i.cluster
+grass:i.colors.enhance
+grass:i.eb.eta
+grass:i.eb.evapfr
+grass:i.eb.hsebal01.coords
+grass:i.eb.netrad
+grass:i.eb.soilheatflux
+grass:i.emissivity
+grass:i.evapo.mh
+grass:i.evapo.pm
+grass:i.evapo.pt
+grass:i.evapo.time
+grass:i.fft
+grass:i.gensig
+grass:i.gensigset
+grass:i.group
+grass:i.his.rgb
+grass:i.ifft
+grass:i.image.mosaic
+grass:i.in.spotvgt
+grass:i.landsat.acca
+grass:i.landsat.toar
+grass:i.maxlik
+grass:i.modis.qc
+grass:i.oif
+grass:i.pansharpen
+grass:i.pca
+grass:i.rgb.his
+grass:i.segment
+grass:i.smap
+grass:i.tasscap
+grass:i.topo.coor.ill
+grass:i.topo.corr
+grass:i.vi
+grass:i.zc
+grass:m.cogo
+grass:nviz
+grass:r.basins.fill
+grass:r.blend.combine
+grass:r.blend.rgb
+grass:r.buffer
+grass:r.buffer.lowmem
+grass:r.carve
+grass:r.category
+grass:r.category.out
+grass:r.circle
+grass:r.clump
+grass:r.coin
+grass:r.colors
+grass:r.colors.out
+grass:r.colors.stddev
+grass:r.composite
+grass:r.contour
+grass:r.cost
+grass:r.covar
+grass:r.cross
+grass:r.describe
+grass:r.distance
+grass:r.drain
+grass:r.fill.dir
+grass:r.fill.stats
+grass:r.fillnulls
+grass:r.flow
+grass:r.geomorphon
+grass:r.grow
+grass:r.grow.distance
+grass:r.gwflow
+grass:r.his
+grass:r.horizon
+grass:r.horizon.height
+grass:r.in.lidar
+grass:r.in.lidar.info
+grass:r.info
+grass:r.kappa
+grass:r.lake
+grass:r.latlong
+grass:r.li.cwed
+grass:r.li.cwed.ascii
+grass:r.li.dominance
+grass:r.li.dominance.ascii
+grass:r.li.edgedensity
+grass:r.li.edgedensity.ascii
+grass:r.li.mpa
+grass:r.li.mpa.ascii
+grass:r.li.mps
+grass:r.li.mps.ascii
+grass:r.li.padcv
+grass:r.li.padcv.ascii
+grass:r.li.padrange
+grass:r.li.padrange.ascii
+grass:r.li.padsd
+grass:r.li.padsd.ascii
+grass:r.li.patchdensity
+grass:r.li.patchdensity.ascii
+grass:r.li.patchnum
+grass:r.li.patchnum.ascii
+grass:r.li.pielou
+grass:r.li.pielou.ascii
+grass:r.li.renyi
+grass:r.li.renyi.ascii
+grass:r.li.richness
+grass:r.li.richness.ascii
+grass:r.li.shannon
+grass:r.li.shannon.ascii
+grass:r.li.shape
+grass:r.li.shape.ascii
+grass:r.li.simpson
+grass:r.li.simpson.ascii
+grass:r.mapcalc.simple
+grass:r.mask.rast
+grass:r.mask.vect
+grass:r.mfilter
+grass:r.mode
+grass:r.neighbors
+grass:r.null
+grass:r.out.ascii
+grass:r.out.gridatb
+grass:r.out.mat
+grass:r.out.mpeg
+grass:r.out.png
+grass:r.out.pov
+grass:r.out.ppm
+grass:r.out.ppm3
+grass:r.out.vrml
+grass:r.out.vtk
+grass:r.out.xyz
+grass:r.param.scale
+grass:r.patch
+grass:r.path
+grass:r.path.coordinate.txt
+grass:r.plane
+grass:r.profile
+grass:r.proj
+grass:r.quant
+grass:r.quantile
+grass:r.quantile.plain
+grass:r.random
+grass:r.random.cells
+grass:r.random.surface
+grass:r.reclass
+grass:r.reclass.area
+grass:r.recode
+grass:r.regression.line
+grass:r.regression.multi
+grass:r.relief
+grass:r.relief.scaling
+grass:r.report
+grass:r.resamp.bspline
+grass:r.resamp.filter
+grass:r.resamp.interp
+grass:r.resamp.rst
+grass:r.resamp.stats
+grass:r.resample
+grass:r.rescale
+grass:r.rescale.eq
+grass:r.rgb
+grass:r.ros
+grass:r.series
+grass:r.series.accumulate
+grass:r.series.interp
+grass:r.shade
+grass:r.sim.sediment
+grass:r.sim.water
+grass:r.slope.aspect
+grass:r.solute.transport
+grass:r.spread
+grass:r.spreadpath
+grass:r.statistics
+grass:r.stats
+grass:r.stats.quantile.out
+grass:r.stats.quantile.rast
+grass:r.stats.zonal
+grass:r.stream.extract
+grass:r.sun.incidout
+grass:r.sun.insoltime
+grass:r.sunhours
+grass:r.sunmask.datetime
+grass:r.sunmask.position
+grass:r.surf.area
+grass:r.surf.contour
+grass:r.surf.fractal
+grass:r.surf.gauss
+grass:r.surf.idw
+grass:r.surf.random
+grass:r.terraflow
+grass:r.texture
+grass:r.thin
+grass:r.tile
+grass:r.tileset
+grass:r.to.vect
+grass:r.topidx
+grass:r.topmodel
+grass:r.topmodel.topidxstats
+grass:r.transect
+grass:r.univar
+grass:r.uslek
+grass:r.usler
+grass:r.viewshed
+grass:r.volume
+grass:r.walk.coords
+grass:r.walk.points
+grass:r.walk.rast
+grass:r.water.outlet
+grass:r.watershed
+grass:r.what.color
+grass:r.what.coords
+grass:r.what.points
+grass:v.buffer
+grass:v.build.check
+grass:v.build.polylines
+grass:v.class
+grass:v.clean
+grass:v.cluster
+grass:v.db.select
+grass:v.decimate
+grass:v.delaunay
+grass:v.dissolve
+grass:v.distance
+grass:v.drape
+grass:v.edit
+grass:v.extract
+grass:v.extrude
+grass:v.generalize
+grass:v.hull
+grass:v.in.ascii
+grass:v.in.dxf
+grass:v.in.e00
+grass:v.in.geonames
+grass:v.in.lidar
+grass:v.in.lines
+grass:v.in.mapgen
+grass:v.in.wfs
+grass:v.info
+grass:v.kcv
+grass:v.kernel.rast
+grass:v.kernel.vector
+grass:v.lidar.correction
+grass:v.lidar.edgedetection
+grass:v.lidar.growing
+grass:v.mkgrid
+grass:v.neighbors
+grass:v.net
+grass:v.net.alloc
+grass:v.net.allpairs
+grass:v.net.bridge
+grass:v.net.centrality
+grass:v.net.components
+grass:v.net.connectivity
+grass:v.net.distance
+grass:v.net.flow
+grass:v.net.iso
+grass:v.net.nreport
+grass:v.net.path
+grass:v.net.report
+grass:v.net.salesman
+grass:v.net.spanningtree
+grass:v.net.steiner
+grass:v.net.timetable
+grass:v.net.visibility
+grass:v.normal
+grass:v.out.ascii
+grass:v.out.dxf
+grass:v.out.postgis
+grass:v.out.pov
+grass:v.out.svg
+grass:v.out.vtk
+grass:v.outlier
+grass:v.overlay
+grass:v.pack
+grass:v.parallel
+grass:v.patch
+grass:v.perturb
+grass:v.proj
+grass:v.qcount
+grass:v.random
+grass:v.rast.stats
+grass:v.reclass
+grass:v.rectify
+grass:v.report
+grass:v.sample
+grass:v.segment
+grass:v.select
+grass:v.split
+grass:v.surf.bspline
+grass:v.surf.idw
+grass:v.surf.rst
+grass:v.surf.rst.cvdev
+grass:v.to.3d
+grass:v.to.lines
+grass:v.to.points
+grass:v.to.rast
+grass:v.transform
+grass:v.type
+grass:v.univar
+grass:v.vect.stats
+grass:v.voronoi
+grass:v.voronoi.skeleton
+grass:v.what.rast
+grass:v.what.vect
+QGIS initialised successfully.
+Processing algorithms available: 686
+
+STAGE 3 ZONES OF INFLUENCE
+--------------------------------------------------
+Processing:     uk_firerisk_stage3p90-30m_ras_combined.tif
+Window size:    7
+Quantile:       0.9
+Running GRASS r.neighbors ...
